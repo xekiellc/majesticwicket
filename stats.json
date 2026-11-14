@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-14T18:59:15.324Z",
+  "lastUpdated": "2026-11-14T23:44:52.215Z",
   "recentMatches": [
     {
       "id": "48c5e2f6-e4e4-4c45-b4b8-4ec66635a835",
@@ -974,6 +974,37 @@
       "matchEnded": true
     },
     {
+      "id": "f27075e3-6957-4e29-a50e-a15ac0d61205",
+      "name": "Sydney Sixers Women vs Melbourne Renegades Women, 23rd Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Melbourne Renegades Women opt to bowl",
+      "venue": "North Sydney Oval, Sydney",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T00:00:00",
+      "teams": [
+        "Sydney Sixers Women",
+        "Melbourne Renegades Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades Women",
+          "shortname": "MR-W",
+          "img": "https://g.cricapi.com/iapi/2655-638040167731668168.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers Women",
+          "shortname": "SS-W",
+          "img": "https://g.cricapi.com/iapi/2626-638040170781201689.webp?w=48"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
       "id": "cd6be6bf-bc28-4c48-bf80-a27cb68d59c9",
       "name": "Perth Scorchers Women vs Adelaide Strikers Women, 22nd Match, Womens Big Bash League 2026",
       "matchType": "t20",
@@ -1054,51 +1085,6 @@
           "w": 0,
           "o": 5.4,
           "inning": "Brisbane Heat Women Inning 1"
-        }
-      ],
-      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "2643e1b7-5921-4c4f-8805-32a3defbae85",
-      "name": "Melbourne Renegades Women vs Sydney Sixers Women, 20th Match, Womens Big Bash League 2026",
-      "matchType": "t20",
-      "status": "Sydney Sixers Women won by 11 runs",
-      "venue": "Junction Oval, Melbourne",
-      "date": "2026-11-12",
-      "dateTimeGMT": "2026-11-12T08:10:00",
-      "teams": [
-        "Melbourne Renegades Women",
-        "Sydney Sixers Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Melbourne Renegades Women",
-          "shortname": "MR-W",
-          "img": "https://g.cricapi.com/iapi/2655-638040167731668168.webp?w=48"
-        },
-        {
-          "name": "Sydney Sixers Women",
-          "shortname": "SS-W",
-          "img": "https://g.cricapi.com/iapi/2626-638040170781201689.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 140,
-          "w": 6,
-          "o": 20,
-          "inning": "sydney sixers women Inning 1"
-        },
-        {
-          "r": 129,
-          "w": 10,
-          "o": 20,
-          "inning": "Melbourne Renegades Women,Sydney Sixers Women Inning 1"
         }
       ],
       "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
