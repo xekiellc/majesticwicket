@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-14T23:44:52.215Z",
+  "lastUpdated": "2026-11-15T09:00:06.880Z",
   "recentMatches": [
     {
       "id": "48c5e2f6-e4e4-4c45-b4b8-4ec66635a835",
@@ -272,6 +272,88 @@
       "matchEnded": true
     },
     {
+      "id": "f2ccd740-e51f-4cdc-bf0a-fe5c86005503",
+      "name": "South Africa vs Bangladesh, 1st Test, Bangladesh tour of South Africa, 2026",
+      "status": "Day 1: 1st Session - Bangladesh opt to bat",
+      "venue": "The Wanderers Stadium, Johannesburg",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T07:30:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 29,
+          "w": 3,
+          "o": 11.5,
+          "inning": "bangladesh Inning 1"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "224357e5-a0a8-4394-bacb-45b5a330ca20",
+      "name": "Australia vs England, 2nd ODI, England tour of Australia, 2026",
+      "status": "Australia need 302 runs",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T03:30:00",
+      "teams": [
+        "Australia",
+        "England"
+      ],
+      "teamInfo": [
+        {
+          "name": "Australia",
+          "shortname": "AUS",
+          "img": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=48"
+        },
+        {
+          "name": "England",
+          "shortname": "ENG",
+          "img": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 355,
+          "w": 6,
+          "o": 50,
+          "inning": "England Inning 1"
+        },
+        {
+          "r": 54,
+          "w": 4,
+          "o": 12.5,
+          "inning": "Australia Inning 1"
+        }
+      ],
+      "series_id": "9c385594-20fe-4d3d-b2bb-df4de8e043bc",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
       "id": "558f2771-a71f-4328-b84e-6ecf5b0eb18d",
       "name": "Australia vs England, 1st ODI, England tour of Australia, 2026",
       "status": "Australia won by 7 wkts",
@@ -447,6 +529,50 @@
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "a1ba201b-941e-4b34-a1e7-8f057e6c1dcb",
+      "name": "West Indies A vs England Lions, 4th Unofficial ODI, England Lions tour of West Indies, 2026",
+      "status": "England Lions won by 80 runs",
+      "venue": "Warner Park, Basseterre, St Kitts",
+      "date": "2026-11-14",
+      "dateTimeGMT": "2026-11-14T18:00:00",
+      "teams": [
+        "West Indies A",
+        "England Lions"
+      ],
+      "teamInfo": [
+        {
+          "name": "England Lions",
+          "shortname": "ENGL",
+          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
+        },
+        {
+          "name": "West Indies A",
+          "shortname": "WIA",
+          "img": "https://g.cricapi.com/iapi/100-637877077978319234.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 330,
+          "w": 10,
+          "o": 49.2,
+          "inning": "england lions Inning 1"
+        },
+        {
+          "r": 250,
+          "w": 10,
+          "o": 44.2,
+          "inning": "West Indies A,England Lions Inning 1"
+        }
+      ],
+      "series_id": "de4e4745-dcbb-42bd-8254-ebf28f10d449",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -970,127 +1096,6 @@
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "f27075e3-6957-4e29-a50e-a15ac0d61205",
-      "name": "Sydney Sixers Women vs Melbourne Renegades Women, 23rd Match, Womens Big Bash League 2026",
-      "matchType": "t20",
-      "status": "Melbourne Renegades Women opt to bowl",
-      "venue": "North Sydney Oval, Sydney",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
-      "teams": [
-        "Sydney Sixers Women",
-        "Melbourne Renegades Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Melbourne Renegades Women",
-          "shortname": "MR-W",
-          "img": "https://g.cricapi.com/iapi/2655-638040167731668168.webp?w=48"
-        },
-        {
-          "name": "Sydney Sixers Women",
-          "shortname": "SS-W",
-          "img": "https://g.cricapi.com/iapi/2626-638040170781201689.webp?w=48"
-        }
-      ],
-      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
-      "fantasyEnabled": false,
-      "bbbEnabled": false,
-      "hasSquad": true,
-      "matchStarted": false,
-      "matchEnded": false
-    },
-    {
-      "id": "cd6be6bf-bc28-4c48-bf80-a27cb68d59c9",
-      "name": "Perth Scorchers Women vs Adelaide Strikers Women, 22nd Match, Womens Big Bash League 2026",
-      "matchType": "t20",
-      "status": "Adelaide Strikers Women won by 51 runs",
-      "venue": "W.A.C.A. Ground, Perth",
-      "date": "2026-11-14",
-      "dateTimeGMT": "2026-11-14T08:10:00",
-      "teams": [
-        "Perth Scorchers Women",
-        "Adelaide Strikers Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Adelaide Strikers Women",
-          "shortname": "AS-W",
-          "img": "https://g.cricapi.com/iapi/2645-638040168980778527.webp?w=48"
-        },
-        {
-          "name": "Perth Scorchers Women",
-          "shortname": "PS-W",
-          "img": "https://g.cricapi.com/iapi/2656-638040167042932787.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 202,
-          "w": 4,
-          "o": 20,
-          "inning": "adelaide strikers women Inning 1"
-        },
-        {
-          "r": 151,
-          "w": 9,
-          "o": 20,
-          "inning": "Perth Scorchers Women,Adelaide Strikers Women Inning 1"
-        }
-      ],
-      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "94adaed4-2917-43c6-9990-eee50849a7dc",
-      "name": "Hobart Hurricanes Women vs Brisbane Heat Women, 21st Match, Womens Big Bash League 2026",
-      "matchType": "t20",
-      "status": "Brisbane Heat Women won by 10 wkts",
-      "venue": "Bellerive Oval, Hobart",
-      "date": "2026-11-14",
-      "dateTimeGMT": "2026-11-14T04:40:00",
-      "teams": [
-        "Hobart Hurricanes Women",
-        "Brisbane Heat Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Brisbane Heat Women",
-          "shortname": "BH-W",
-          "img": "https://g.cricapi.com/iapi/2625-638040173617905942.webp?w=48"
-        },
-        {
-          "name": "Hobart Hurricanes Women",
-          "shortname": "HB-W",
-          "img": "https://g.cricapi.com/iapi/2635-638040172943294988.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 86,
-          "w": 10,
-          "o": 17.5,
-          "inning": "Hobart Hurricanes Women Inning 1"
-        },
-        {
-          "r": 88,
-          "w": 0,
-          "o": 5.4,
-          "inning": "Brisbane Heat Women Inning 1"
-        }
-      ],
-      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     }
