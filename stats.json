@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15T15:02:38.870Z",
+  "lastUpdated": "2026-11-15T19:39:05.114Z",
   "recentMatches": [
     {
       "id": "48c5e2f6-e4e4-4c45-b4b8-4ec66635a835",
@@ -182,99 +182,9 @@
       "matchEnded": true
     },
     {
-      "id": "e2f98e6f-8267-433a-a915-f4d4b3b73ad0",
-      "name": "Namibia Women vs United States of America Women, 10th Match, Womens Victoria T20I Series, 2026",
-      "matchType": "t20",
-      "status": "United States of America Women won by 1 wkt",
-      "venue": "Entebbe Cricket Oval, Entebbe",
-      "date": "2026-11-11",
-      "dateTimeGMT": "2026-11-11T11:00:00",
-      "teams": [
-        "Namibia Women",
-        "United States of America Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Namibia Women",
-          "shortname": "NAMW",
-          "img": "https://g.cricapi.com/iapi/1128-637877082812217889.webp?w=48"
-        },
-        {
-          "name": "United States of America Women",
-          "shortname": "USW",
-          "img": "https://g.cricapi.com/iapi/93-637877085206398451.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 96,
-          "w": 9,
-          "o": 20,
-          "inning": "Namibia Women Inning 1"
-        },
-        {
-          "r": 97,
-          "w": 9,
-          "o": 19.5,
-          "inning": "United States of America Women Inning 1"
-        }
-      ],
-      "series_id": "6e1cdeda-f551-467c-a8d6-c66f14bf170b",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "41a2b361-72c1-43a8-919a-eb7f68e50ef0",
-      "name": "Uganda Women vs Rwanda Women, 9th Match, Womens Victoria T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Rwanda Women won by 18 runs   -  Match reduced to 18 overs due to rain",
-      "venue": "Entebbe Cricket Oval, Entebbe",
-      "date": "2026-11-11",
-      "dateTimeGMT": "2026-11-11T06:30:00",
-      "teams": [
-        "Uganda Women",
-        "Rwanda Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Rwanda Women",
-          "shortname": "RW",
-          "img": "https://g.cricapi.com/iapi/4218-638101636238742992.webp?w=48"
-        },
-        {
-          "name": "Uganda Women",
-          "shortname": "UGAW",
-          "img": "https://g.cricapi.com/iapi/1135-637877086844153505.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 92,
-          "w": 5,
-          "o": 18,
-          "inning": "Rwanda Women Inning 1"
-        },
-        {
-          "r": 74,
-          "w": 6,
-          "o": 18,
-          "inning": "Uganda Women Inning 1"
-        }
-      ],
-      "series_id": "6e1cdeda-f551-467c-a8d6-c66f14bf170b",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
       "id": "f2ccd740-e51f-4cdc-bf0a-fe5c86005503",
       "name": "South Africa vs Bangladesh, 1st Test, Bangladesh tour of South Africa, 2026",
-      "status": "Day 1: 3rd Session - Bangladesh opt to bat",
+      "status": "Day 1: Stumps - Bangladesh opt to bat",
       "venue": "The Wanderers Stadium, Johannesburg",
       "date": "2026-11-15",
       "dateTimeGMT": "2026-11-15T07:30:00",
@@ -296,9 +206,9 @@
       ],
       "score": [
         {
-          "r": 300,
-          "w": 5,
-          "o": 78,
+          "r": 327,
+          "w": 6,
+          "o": 84,
           "inning": "bangladesh Inning 1"
         }
       ],
@@ -577,46 +487,45 @@
       "matchEnded": true
     },
     {
-      "id": "191f8d98-f583-47aa-bd09-38f7f52a36c7",
-      "name": "West Indies A vs England Lions, 3rd Unofficial ODI, England Lions tour of West Indies, 2026",
-      "status": "England Lions won by 6 wkts",
-      "venue": "Conaree Sports Club, Basseterre, St Kitts",
-      "date": "2026-11-11",
-      "dateTimeGMT": "2026-11-11T13:30:00",
+      "id": "3175e662-c49e-4cfa-8743-5d1940c91e08",
+      "name": "United Tigers vs Yas Lions, 21st Match, Abu Dhabi T10 League 2026",
+      "matchType": "t20",
+      "status": "Yas Lions won by 8 wkts",
+      "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T16:00:00",
       "teams": [
-        "West Indies A",
-        "England Lions"
+        "United Tigers",
+        "Yas Lions"
       ],
       "teamInfo": [
         {
-          "name": "England Lions",
-          "shortname": "ENGL",
-          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
+          "name": "United Tigers",
+          "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "West Indies A",
-          "shortname": "WIA",
-          "img": "https://g.cricapi.com/iapi/100-637877077978319234.webp?w=48"
+          "name": "Yas Lions",
+          "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 273,
-          "w": 9,
-          "o": 50,
-          "inning": "west indies a Inning 1"
+          "r": 88,
+          "w": 10,
+          "o": 8.4,
+          "inning": "united tigers Inning 1"
         },
         {
-          "r": 274,
-          "w": 4,
-          "o": 44.3,
-          "inning": "West Indies A,England Lions Inning 1"
+          "r": 90,
+          "w": 2,
+          "o": 6,
+          "inning": "United Tigers,Yas Lions Inning 1"
         }
       ],
-      "series_id": "de4e4745-dcbb-42bd-8254-ebf28f10d449",
+      "series_id": "83667cc0-52ec-4a0f-83b4-59afc75c804c",
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": true,
+      "hasSquad": false,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -624,7 +533,7 @@
       "id": "82d50082-2904-4ffc-8a2a-b4a2f82461bb",
       "name": "Emirates Eagles vs UAE Bulls, 20th Match, Abu Dhabi T10 League 2026",
       "matchType": "t20",
-      "status": "UAE Bulls need 102 runs in 52 balls",
+      "status": "Emirates Eagles won by 9 runs",
       "venue": "Sheikh Zayed Stadium, Abu Dhabi",
       "date": "2026-11-15",
       "dateTimeGMT": "2026-11-15T13:45:00",
@@ -650,9 +559,9 @@
           "inning": "emirates eagles Inning 1"
         },
         {
-          "r": 22,
-          "w": 0,
-          "o": 1.2,
+          "r": 114,
+          "w": 8,
+          "o": 10,
           "inning": "Emirates Eagles,UAE Bulls Inning 1"
         }
       ],
@@ -661,7 +570,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "cc699368-6fb5-4dce-b95f-5b62a373689e",
@@ -965,92 +874,6 @@
       "matchEnded": true
     },
     {
-      "id": "a370e183-65df-43dd-83d0-ff872ca35eab",
-      "name": "Arabian Aces vs Yas Lions, 12th Match, Abu Dhabi T10 League 2026",
-      "matchType": "t10",
-      "status": "Yas Lions won by 29 runs",
-      "venue": "Sheikh Zayed Stadium, Abu Dhabi",
-      "date": "2026-11-11",
-      "dateTimeGMT": "2026-11-11T16:00:00",
-      "teams": [
-        "Arabian Aces",
-        "Yas Lions"
-      ],
-      "teamInfo": [
-        {
-          "name": "Arabian Aces",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Yas Lions",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 132,
-          "w": 5,
-          "o": 10,
-          "inning": "Yas Lions Inning 1"
-        },
-        {
-          "r": 103,
-          "w": 7,
-          "o": 10,
-          "inning": "Arabian Aces Inning 1"
-        }
-      ],
-      "series_id": "83667cc0-52ec-4a0f-83b4-59afc75c804c",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "3482d510-ad84-4730-a5c9-85431352162f",
-      "name": "Royal Desert Champions vs UAE Bulls, 11th Match, Abu Dhabi T10 League 2026",
-      "matchType": "t10",
-      "status": "Royal Desert Champions won by 6 wkts",
-      "venue": "Sheikh Zayed Stadium, Abu Dhabi",
-      "date": "2026-11-11",
-      "dateTimeGMT": "2026-11-11T13:45:00",
-      "teams": [
-        "Royal Desert Champions",
-        "UAE Bulls"
-      ],
-      "teamInfo": [
-        {
-          "name": "Royal Desert Champions",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Uae Bulls",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 123,
-          "w": 7,
-          "o": 10,
-          "inning": "UAE Bulls Inning 1"
-        },
-        {
-          "r": 124,
-          "w": 4,
-          "o": 9.1,
-          "inning": "Royal Desert Champions Inning 1"
-        }
-      ],
-      "series_id": "83667cc0-52ec-4a0f-83b4-59afc75c804c",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
       "id": "988a1f39-fe03-4f32-817b-5322885c90b5",
       "name": "Pakistan U19 vs India U19, Final, ACC Mens U19 Asia Cup 2026",
       "matchType": "odi",
@@ -1092,6 +915,186 @@
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "d1b15e05-287b-4a51-a115-2e6ea555f783",
+      "name": "Afghanistan U19 vs India U19, Semi Final 2 (B1 v A2), ACC Mens U19 Asia Cup 2026",
+      "matchType": "odi",
+      "status": "India U19 won by 8 wkts",
+      "venue": "Al Amerat Cricket Ground (Ministry Turf 2), Al Amerat",
+      "date": "2026-11-12",
+      "dateTimeGMT": "2026-11-12T05:00:00",
+      "teams": [
+        "Afghanistan U19",
+        "India U19"
+      ],
+      "teamInfo": [
+        {
+          "name": "Afghanistan U19",
+          "shortname": "AF19",
+          "img": "https://g.cricapi.com/iapi/1-637877075587179422.webp?w=48"
+        },
+        {
+          "name": "India U19",
+          "shortname": "IN19",
+          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 227,
+          "w": 8,
+          "o": 50,
+          "inning": "afghanistan u19 Inning 1"
+        },
+        {
+          "r": 230,
+          "w": 2,
+          "o": 36.5,
+          "inning": "Afghanistan U19,India U19 Inning 1"
+        }
+      ],
+      "series_id": "d1cd3983-e0d2-4abd-87dc-4b122cc48481",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "b8a5db46-e867-432c-b24f-46539d720c3c",
+      "name": "Pakistan U19 vs Bangladesh U19, Semi Final 1 (A1 v B2), ACC Mens U19 Asia Cup 2026",
+      "matchType": "odi",
+      "status": "Pakistan U19 won by 9 wkts",
+      "venue": "Al Amerat Cricket Ground (Ministry Turf 1), Al Amerat",
+      "date": "2026-11-12",
+      "dateTimeGMT": "2026-11-12T05:00:00",
+      "teams": [
+        "Pakistan U19",
+        "Bangladesh U19"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh U19",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "Pakistan U19",
+          "shortname": "PK19",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 138,
+          "w": 10,
+          "o": 31.4,
+          "inning": "bangladesh u19 Inning 1"
+        },
+        {
+          "r": 141,
+          "w": 1,
+          "o": 21.5,
+          "inning": "Pakistan U19,Bangladesh U19 Inning 1"
+        }
+      ],
+      "series_id": "d1cd3983-e0d2-4abd-87dc-4b122cc48481",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "f27075e3-6957-4e29-a50e-a15ac0d61205",
+      "name": "Sydney Sixers Women vs Melbourne Renegades Women, 23rd Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Melbourne Renegades Women won by 2 wkts",
+      "venue": "North Sydney Oval, Sydney",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T00:00:00",
+      "teams": [
+        "Sydney Sixers Women",
+        "Melbourne Renegades Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades Women",
+          "shortname": "MR-W",
+          "img": "https://g.cricapi.com/iapi/2655-638040167731668168.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers Women",
+          "shortname": "SS-W",
+          "img": "https://g.cricapi.com/iapi/2626-638040170781201689.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 152,
+          "w": 6,
+          "o": 20,
+          "inning": "Sydney Sixers Women Inning 1"
+        },
+        {
+          "r": 156,
+          "w": 8,
+          "o": 20,
+          "inning": "Melbourne Renegades Women Inning 1"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "cd6be6bf-bc28-4c48-bf80-a27cb68d59c9",
+      "name": "Perth Scorchers Women vs Adelaide Strikers Women, 22nd Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Adelaide Strikers Women won by 51 runs",
+      "venue": "W.A.C.A. Ground, Perth",
+      "date": "2026-11-14",
+      "dateTimeGMT": "2026-11-14T08:10:00",
+      "teams": [
+        "Perth Scorchers Women",
+        "Adelaide Strikers Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers Women",
+          "shortname": "AS-W",
+          "img": "https://g.cricapi.com/iapi/2645-638040168980778527.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers Women",
+          "shortname": "PS-W",
+          "img": "https://g.cricapi.com/iapi/2656-638040167042932787.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 202,
+          "w": 4,
+          "o": 20,
+          "inning": "adelaide strikers women Inning 1"
+        },
+        {
+          "r": 151,
+          "w": 9,
+          "o": 20,
+          "inning": "Perth Scorchers Women,Adelaide Strikers Women Inning 1"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     }
