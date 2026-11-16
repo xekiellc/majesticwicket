@@ -1,186 +1,6 @@
 {
-  "lastUpdated": "2026-11-16T17:34:18.390Z",
+  "lastUpdated": "2026-11-16T23:16:03.327Z",
   "recentMatches": [
-    {
-      "id": "48c5e2f6-e4e4-4c45-b4b8-4ec66635a835",
-      "name": "Pakistan Women vs Bangladesh Women, 3rd Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Pakistan Women won by 8 wkts",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-12",
-      "dateTimeGMT": "2026-11-12T09:15:00",
-      "teams": [
-        "Pakistan Women",
-        "Bangladesh Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bangladesh Women",
-          "shortname": "BANW",
-          "img": "https://g.cricapi.com/iapi/10-637877074628008258.webp?w=48"
-        },
-        {
-          "name": "Pakistan Women",
-          "shortname": "PAKW",
-          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 108,
-          "w": 9,
-          "o": 20,
-          "inning": "bangladesh women Inning 1"
-        },
-        {
-          "r": 112,
-          "w": 2,
-          "o": 15.5,
-          "inning": "Pakistan Women,Bangladesh Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "d374d074-eb3b-428e-abab-9a6e94b83e5b",
-      "name": "Netherlands Women vs Thailand Women, 4th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Netherlands Women won by 5 wkts",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-12",
-      "dateTimeGMT": "2026-11-12T09:15:00",
-      "teams": [
-        "Netherlands Women",
-        "Thailand Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Netherlands Women",
-          "shortname": "NET-W",
-          "img": "https://g.cricapi.com/iapi/1639-637926301346986959.webp?w=48"
-        },
-        {
-          "name": "Thailand Women",
-          "shortname": "THW",
-          "img": "https://g.cricapi.com/iapi/2351-637985730472466346.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 136,
-          "w": 2,
-          "o": 20,
-          "inning": "thailand women Inning 1"
-        },
-        {
-          "r": 137,
-          "w": 5,
-          "o": 19.3,
-          "inning": "Netherlands Women,Thailand Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "981e8508-63fe-4ac4-b92c-655fef836ae5",
-      "name": "Sri Lanka Women vs Ireland Women, 1st Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Sri Lanka Women won by 10 wkts",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-12",
-      "dateTimeGMT": "2026-11-12T05:30:00",
-      "teams": [
-        "Sri Lanka Women",
-        "Ireland Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Ireland Women",
-          "shortname": "IRW",
-          "img": "https://g.cricapi.com/iapi/1420-637926315409640205.png?w=48"
-        },
-        {
-          "name": "Sri Lanka Women",
-          "shortname": "SLW",
-          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 105,
-          "w": 9,
-          "o": 20,
-          "inning": "Ireland Women Inning 1"
-        },
-        {
-          "r": 110,
-          "w": 0,
-          "o": 13,
-          "inning": "Sri Lanka Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "487a116a-24df-41d2-80b1-692b855df4dc",
-      "name": "Papua New Guinea Women vs Scotland Women, 2nd Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Scotland Women won by 7 wkts",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-12",
-      "dateTimeGMT": "2026-11-12T05:30:00",
-      "teams": [
-        "Papua New Guinea Women",
-        "Scotland Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Papua New Guinea Women",
-          "shortname": "PN -W",
-          "img": "https://g.cricapi.com/iapi/2425-637991983542500362.webp?w=48"
-        },
-        {
-          "name": "Scotland Women",
-          "shortname": "SCOW",
-          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 93,
-          "w": 10,
-          "o": 20,
-          "inning": "Papua New Guinea Women Inning 1"
-        },
-        {
-          "r": 95,
-          "w": 3,
-          "o": 13.1,
-          "inning": "Scotland Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
     {
       "id": "f2ccd740-e51f-4cdc-bf0a-fe5c86005503",
       "name": "South Africa vs Bangladesh, 1st Test, Bangladesh tour of South Africa, 2026",
@@ -259,50 +79,6 @@
           "r": 220,
           "w": 10,
           "o": 44.3,
-          "inning": "Australia Inning 1"
-        }
-      ],
-      "series_id": "9c385594-20fe-4d3d-b2bb-df4de8e043bc",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "558f2771-a71f-4328-b84e-6ecf5b0eb18d",
-      "name": "Australia vs England, 1st ODI, England tour of Australia, 2026",
-      "status": "Australia won by 7 wkts",
-      "venue": "Perth Stadium, Perth",
-      "date": "2026-11-12",
-      "dateTimeGMT": "2026-11-12T03:30:00",
-      "teams": [
-        "Australia",
-        "England"
-      ],
-      "teamInfo": [
-        {
-          "name": "Australia",
-          "shortname": "AUS",
-          "img": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=48"
-        },
-        {
-          "name": "England",
-          "shortname": "ENG",
-          "img": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 131,
-          "w": 10,
-          "o": 33.4,
-          "inning": "England Inning 1"
-        },
-        {
-          "r": 132,
-          "w": 3,
-          "o": 23.3,
           "inning": "Australia Inning 1"
         }
       ],
@@ -631,7 +407,7 @@
       "id": "101c2f19-2936-4083-8430-e90f3c660c78",
       "name": "Emirates Eagles vs Royal Desert Champions, 23rd Match, Abu Dhabi T10 2026",
       "matchType": "t20",
-      "status": "Emirates Eagles need 36 runs in 25 balls",
+      "status": "Emirates Eagles won by 8 wkts",
       "venue": "Sheikh Zayed Stadium, Abu Dhabi",
       "date": "2026-11-16",
       "dateTimeGMT": "2026-11-16T16:00:00",
@@ -657,9 +433,9 @@
           "inning": "royal desert champions Inning 1"
         },
         {
-          "r": 75,
-          "w": 1,
-          "o": 5.5,
+          "r": 111,
+          "w": 2,
+          "o": 8.2,
           "inning": "Emirates Eagles,Royal Desert Champions Inning 1"
         }
       ],
@@ -668,7 +444,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "ad3b2da8-1730-43f2-b43b-f0ef2dc26358",
@@ -1097,6 +873,231 @@
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "988a1f39-fe03-4f32-817b-5322885c90b5",
+      "name": "Pakistan U19 vs India U19, Final, ACC Mens U19 Asia Cup 2026",
+      "matchType": "odi",
+      "status": "India U19 won by 1 wkt",
+      "venue": "Al Amerat Cricket Ground (Ministry Turf 2), Al Amerat",
+      "date": "2026-11-14",
+      "dateTimeGMT": "2026-11-14T05:00:00",
+      "teams": [
+        "Pakistan U19",
+        "India U19"
+      ],
+      "teamInfo": [
+        {
+          "name": "India U19",
+          "shortname": "IN19",
+          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
+        },
+        {
+          "name": "Pakistan U19",
+          "shortname": "PK19",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 337,
+          "w": 9,
+          "o": 50,
+          "inning": "pakistan u19 Inning 1"
+        },
+        {
+          "r": 339,
+          "w": 9,
+          "o": 50,
+          "inning": "Pakistan U19,India U19 Inning 1"
+        }
+      ],
+      "series_id": "d1cd3983-e0d2-4abd-87dc-4b122cc48481",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "2c1ad823-6908-41db-a452-a922e37743b8",
+      "name": "Sydney Thunder Women vs Melbourne Stars Women, 24th Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Melbourne Stars Women won by 6 runs",
+      "venue": "Drummoyne Oval, Sydney",
+      "date": "2026-11-16",
+      "dateTimeGMT": "2026-11-16T08:10:00",
+      "teams": [
+        "Sydney Thunder Women",
+        "Melbourne Stars Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Stars Women",
+          "shortname": "MS-W",
+          "img": "https://g.cricapi.com/iapi/2646-638040168260625211.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder Women",
+          "shortname": "ST-W",
+          "img": "https://g.cricapi.com/iapi/2636-638040169751591741.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 120,
+          "w": 8,
+          "o": 20,
+          "inning": "Melbourne Stars Women Inning 1"
+        },
+        {
+          "r": 114,
+          "w": 10,
+          "o": 19.3,
+          "inning": "Sydney Thunder Women Inning 1"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "f27075e3-6957-4e29-a50e-a15ac0d61205",
+      "name": "Sydney Sixers Women vs Melbourne Renegades Women, 23rd Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Melbourne Renegades Women won by 2 wkts",
+      "venue": "North Sydney Oval, Sydney",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T00:00:00",
+      "teams": [
+        "Sydney Sixers Women",
+        "Melbourne Renegades Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades Women",
+          "shortname": "MR-W",
+          "img": "https://g.cricapi.com/iapi/2655-638040167731668168.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers Women",
+          "shortname": "SS-W",
+          "img": "https://g.cricapi.com/iapi/2626-638040170781201689.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 152,
+          "w": 6,
+          "o": 20,
+          "inning": "Sydney Sixers Women Inning 1"
+        },
+        {
+          "r": 156,
+          "w": 8,
+          "o": 20,
+          "inning": "Melbourne Renegades Women Inning 1"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "cd6be6bf-bc28-4c48-bf80-a27cb68d59c9",
+      "name": "Perth Scorchers Women vs Adelaide Strikers Women, 22nd Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Adelaide Strikers Women won by 51 runs",
+      "venue": "W.A.C.A. Ground, Perth",
+      "date": "2026-11-14",
+      "dateTimeGMT": "2026-11-14T08:10:00",
+      "teams": [
+        "Perth Scorchers Women",
+        "Adelaide Strikers Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers Women",
+          "shortname": "AS-W",
+          "img": "https://g.cricapi.com/iapi/2645-638040168980778527.webp?w=48"
+        },
+        {
+          "name": "Perth Scorchers Women",
+          "shortname": "PS-W",
+          "img": "https://g.cricapi.com/iapi/2656-638040167042932787.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 202,
+          "w": 4,
+          "o": 20,
+          "inning": "adelaide strikers women Inning 1"
+        },
+        {
+          "r": 151,
+          "w": 9,
+          "o": 20,
+          "inning": "Perth Scorchers Women,Adelaide Strikers Women Inning 1"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "94adaed4-2917-43c6-9990-eee50849a7dc",
+      "name": "Hobart Hurricanes Women vs Brisbane Heat Women, 21st Match, Womens Big Bash League 2026",
+      "matchType": "t20",
+      "status": "Brisbane Heat Women won by 10 wkts",
+      "venue": "Bellerive Oval, Hobart",
+      "date": "2026-11-14",
+      "dateTimeGMT": "2026-11-14T04:40:00",
+      "teams": [
+        "Hobart Hurricanes Women",
+        "Brisbane Heat Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat Women",
+          "shortname": "BH-W",
+          "img": "https://g.cricapi.com/iapi/2625-638040173617905942.webp?w=48"
+        },
+        {
+          "name": "Hobart Hurricanes Women",
+          "shortname": "HB-W",
+          "img": "https://g.cricapi.com/iapi/2635-638040172943294988.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 86,
+          "w": 10,
+          "o": 17.5,
+          "inning": "Hobart Hurricanes Women Inning 1"
+        },
+        {
+          "r": 88,
+          "w": 0,
+          "o": 5.4,
+          "inning": "Brisbane Heat Women Inning 1"
+        }
+      ],
+      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     }
