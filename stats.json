@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-17T22:07:12.675Z",
+  "lastUpdated": "2026-11-18T02:14:09.425Z",
   "recentMatches": [
     {
       "id": "f2ccd740-e51f-4cdc-bf0a-fe5c86005503",
@@ -88,6 +88,37 @@
       "hasSquad": false,
       "matchStarted": true,
       "matchEnded": true
+    },
+    {
+      "id": "d2f677fe-d3cc-4107-a1a5-526605eea759",
+      "name": "Sikkim vs Nagaland, Plate, Syed Mushtaq Ali Trophy Plate 2026",
+      "matchType": "t20",
+      "status": "Nagaland opt to bat",
+      "venue": "Nagaland Cricket Stadium, Sovima, Dimapur",
+      "date": "2026-11-18",
+      "dateTimeGMT": "2026-11-18T05:30:00",
+      "teams": [
+        "Sikkim",
+        "Nagaland"
+      ],
+      "teamInfo": [
+        {
+          "name": "Nagaland",
+          "shortname": "NGL",
+          "img": "https://g.cricapi.com/iapi/52-637897800938942974.png?w=48"
+        },
+        {
+          "name": "Sikkim",
+          "shortname": "SKM",
+          "img": "https://g.cricapi.com/iapi/81-637897804239198149.png?w=48"
+        }
+      ],
+      "series_id": "c4807728-f69b-4067-813a-18c656328b2a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
     },
     {
       "id": "6cfb06db-52cd-4bd6-bb71-85b860e05967",
@@ -1056,51 +1087,6 @@
       "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
-    },
-    {
-      "id": "cd6be6bf-bc28-4c48-bf80-a27cb68d59c9",
-      "name": "Perth Scorchers Women vs Adelaide Strikers Women, 22nd Match, Womens Big Bash League 2026",
-      "matchType": "t20",
-      "status": "Adelaide Strikers Women won by 51 runs",
-      "venue": "W.A.C.A. Ground, Perth",
-      "date": "2026-11-14",
-      "dateTimeGMT": "2026-11-14T08:10:00",
-      "teams": [
-        "Perth Scorchers Women",
-        "Adelaide Strikers Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Adelaide Strikers Women",
-          "shortname": "AS-W",
-          "img": "https://g.cricapi.com/iapi/2645-638040168980778527.webp?w=48"
-        },
-        {
-          "name": "Perth Scorchers Women",
-          "shortname": "PS-W",
-          "img": "https://g.cricapi.com/iapi/2656-638040167042932787.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 202,
-          "w": 4,
-          "o": 20,
-          "inning": "adelaide strikers women Inning 1"
-        },
-        {
-          "r": 151,
-          "w": 9,
-          "o": 20,
-          "inning": "Perth Scorchers Women,Adelaide Strikers Women Inning 1"
-        }
-      ],
-      "series_id": "99c71a79-bc1f-4496-be02-f6b9a2be03ba",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
-      "matchStarted": true,
-      "matchEnded": true
     }
   ],
   "ipl": {
@@ -1189,8 +1175,75 @@
         "points": 8
       }
     ],
-    "topBatters": [],
-    "topBowlers": []
+    "topBatters": [
+      {
+        "name": "Yashasvi Jaiswal",
+        "runs": 115,
+        "innings": 2,
+        "average": "57.5",
+        "strikeRate": "169.1"
+      },
+      {
+        "name": "Vaibhav Sooryavanshi",
+        "runs": 91,
+        "innings": 2,
+        "average": "45.5",
+        "strikeRate": "293.5"
+      },
+      {
+        "name": "Sai Sudharsan",
+        "runs": 87,
+        "innings": 1,
+        "average": "87.0",
+        "strikeRate": "189.1"
+      },
+      {
+        "name": "Ruturaj Gaikwad",
+        "runs": 80,
+        "innings": 2,
+        "average": "40.0",
+        "strikeRate": "112.7"
+      },
+      {
+        "name": "Cooper Connolly",
+        "runs": 75,
+        "innings": 2,
+        "average": "37.5",
+        "strikeRate": "153.1"
+      }
+    ],
+    "topBowlers": [
+      {
+        "name": "Nandre Burger",
+        "wickets": 4,
+        "overs": "6.0",
+        "economy": "7.8"
+      },
+      {
+        "name": "Kagiso Rabada",
+        "wickets": 3,
+        "overs": "4.0",
+        "economy": "6.3"
+      },
+      {
+        "name": "Jofra Archer",
+        "wickets": 3,
+        "overs": "6.0",
+        "economy": "6.0"
+      },
+      {
+        "name": "Rasikh Salam Dar",
+        "wickets": 3,
+        "overs": "4.0",
+        "economy": "9.0"
+      },
+      {
+        "name": "Ravi Bishnoi",
+        "wickets": 3,
+        "overs": "5.0",
+        "economy": "8.2"
+      }
+    ]
   },
   "psl": {
     "seriesName": "Pakistan Super League 2026",
@@ -1262,324 +1315,74 @@
         "points": 2
       }
     ],
-    "topBatters": [],
-    "topBowlers": []
-  },
-  "bbl": {
-    "seriesName": "Big Bash League 2025-26",
-    "startDate": "2025-12-14",
-    "endDate": "Jan 25",
-    "standings": [
+    "topBatters": [
       {
-        "team": "Hobart Hurricanes",
-        "played": 12,
-        "won": 7,
-        "lost": 4,
-        "nr": 1,
-        "points": 15
+        "name": "Mohammad Rizwan",
+        "runs": 45,
+        "innings": 1,
+        "average": "45.0",
+        "strikeRate": "118.4"
       },
       {
-        "team": "Sydney Sixers",
-        "played": 11,
-        "won": 7,
-        "lost": 3,
-        "nr": 1,
-        "points": 15
+        "name": "Kamran Ghulam",
+        "runs": 42,
+        "innings": 1,
+        "average": "42.0",
+        "strikeRate": "140.0"
       },
       {
-        "team": "Perth Scorchers",
-        "played": 10,
-        "won": 7,
-        "lost": 3,
-        "nr": 0,
-        "points": 14
+        "name": "Mohsin Riaz",
+        "runs": 42,
+        "innings": 1,
+        "average": "42.0",
+        "strikeRate": "233.3"
       },
       {
-        "team": "Melbourne Stars",
-        "played": 11,
-        "won": 6,
-        "lost": 5,
-        "nr": 0,
-        "points": 12
+        "name": "Devon Conway",
+        "runs": 40,
+        "innings": 2,
+        "average": "20.0",
+        "strikeRate": "114.3"
       },
       {
-        "team": "Brisbane Heat",
-        "played": 10,
-        "won": 5,
-        "lost": 5,
-        "nr": 0,
-        "points": 10
-      },
-      {
-        "team": "Adelaide Strikers",
-        "played": 10,
-        "won": 4,
-        "lost": 6,
-        "nr": 0,
-        "points": 8
-      },
-      {
-        "team": "Melbourne Renegades",
-        "played": 10,
-        "won": 3,
-        "lost": 7,
-        "nr": 0,
-        "points": 6
-      },
-      {
-        "team": "Sydney Thunder",
-        "played": 10,
-        "won": 2,
-        "lost": 8,
-        "nr": 0,
-        "points": 4
+        "name": "Muhammad Waseem",
+        "runs": 38,
+        "innings": 1,
+        "average": "38.0",
+        "strikeRate": "102.7"
       }
     ],
-    "topBatters": [],
-    "topBowlers": []
-  },
-  "cpl": {
-    "seriesName": "Caribbean Premier League 2025",
-    "startDate": "2025-08-14",
-    "endDate": "Sep 21",
-    "standings": [
+    "topBowlers": [
       {
-        "team": "Guyana Amazon Warriors",
-        "played": 10,
-        "won": 6,
-        "lost": 4,
-        "nr": 0,
-        "points": 12
+        "name": "Shaheen Afridi",
+        "wickets": 4,
+        "overs": "4.0",
+        "economy": "4.5"
       },
       {
-        "team": "Trinbago Knight Riders",
-        "played": 10,
-        "won": 6,
-        "lost": 4,
-        "nr": 0,
-        "points": 12
+        "name": "Shadab Khan",
+        "wickets": 4,
+        "overs": "7.0",
+        "economy": "4.4"
       },
       {
-        "team": "Saint Lucia Kings",
-        "played": 10,
-        "won": 5,
-        "lost": 3,
-        "nr": 2,
-        "points": 12
+        "name": "Imad Wasim",
+        "wickets": 4,
+        "overs": "7.5",
+        "economy": "7.2"
       },
       {
-        "team": "Antigua and Barbuda Falcons",
-        "played": 10,
-        "won": 5,
-        "lost": 4,
-        "nr": 1,
-        "points": 11
+        "name": "Richard Gleeson",
+        "wickets": 3,
+        "overs": "6.0",
+        "economy": "6.2"
       },
       {
-        "team": "St Kitts and Nevis Patriots",
-        "played": 10,
-        "won": 4,
-        "lost": 6,
-        "nr": 0,
-        "points": 8
-      },
-      {
-        "team": "Barbados Royals",
-        "played": 10,
-        "won": 2,
-        "lost": 7,
-        "nr": 1,
-        "points": 5
+        "name": "Dian Forrester",
+        "wickets": 2,
+        "overs": "1.0",
+        "economy": "9.0"
       }
-    ],
-    "topBatters": [],
-    "topBowlers": []
-  },
-  "hundred": {
-    "seriesName": "The Hundred Men's Competition 2026",
-    "startDate": "2026-07-21",
-    "endDate": "Aug 16",
-    "standings": [
-      {
-        "team": "Trent Rockets",
-        "played": 8,
-        "won": 6,
-        "lost": 2,
-        "nr": 0,
-        "points": 12
-      },
-      {
-        "team": "MI London",
-        "played": 8,
-        "won": 5,
-        "lost": 3,
-        "nr": 0,
-        "points": 10
-      },
-      {
-        "team": "Sunrisers Leeds",
-        "played": 8,
-        "won": 5,
-        "lost": 3,
-        "nr": 0,
-        "points": 10
-      },
-      {
-        "team": "Manchester Super Giants",
-        "played": 8,
-        "won": 5,
-        "lost": 3,
-        "nr": 0,
-        "points": 10
-      },
-      {
-        "team": "Welsh Fire",
-        "played": 8,
-        "won": 4,
-        "lost": 4,
-        "nr": 0,
-        "points": 8
-      },
-      {
-        "team": "London Spirit",
-        "played": 8,
-        "won": 3,
-        "lost": 5,
-        "nr": 0,
-        "points": 6
-      },
-      {
-        "team": "Southern Brave",
-        "played": 8,
-        "won": 3,
-        "lost": 5,
-        "nr": 0,
-        "points": 6
-      },
-      {
-        "team": "Birmingham Phoenix",
-        "played": 8,
-        "won": 1,
-        "lost": 7,
-        "nr": 0,
-        "points": 2
-      }
-    ],
-    "topBatters": [],
-    "topBowlers": []
-  },
-  "sa20": {
-    "seriesName": "SA20, 2025",
-    "startDate": "2025-01-09",
-    "endDate": "Feb 08",
-    "standings": [
-      {
-        "team": "MI Cape Town",
-        "played": 10,
-        "won": 7,
-        "lost": 2,
-        "nr": 1,
-        "points": 15
-      },
-      {
-        "team": "Paarl Royals",
-        "played": 10,
-        "won": 7,
-        "lost": 3,
-        "nr": 0,
-        "points": 14
-      },
-      {
-        "team": "Sunrisers Eastern Cape",
-        "played": 10,
-        "won": 5,
-        "lost": 5,
-        "nr": 0,
-        "points": 10
-      },
-      {
-        "team": "Joburg Super Kings",
-        "played": 10,
-        "won": 4,
-        "lost": 4,
-        "nr": 2,
-        "points": 10
-      },
-      {
-        "team": "Pretoria Capitals",
-        "played": 10,
-        "won": 2,
-        "lost": 6,
-        "nr": 2,
-        "points": 6
-      },
-      {
-        "team": "Durban Super Giants",
-        "played": 10,
-        "won": 1,
-        "lost": 6,
-        "nr": 3,
-        "points": 5
-      }
-    ],
-    "topBatters": [],
-    "topBowlers": []
-  },
-  "mlc": {
-    "seriesName": "Major League Cricket 2025",
-    "startDate": "2025-06-13",
-    "endDate": "Jul 13",
-    "standings": [
-      {
-        "team": "Washington Freedom",
-        "played": 10,
-        "won": 8,
-        "lost": 2,
-        "nr": 0,
-        "points": 16
-      },
-      {
-        "team": "Texas Super Kings",
-        "played": 11,
-        "won": 7,
-        "lost": 4,
-        "nr": 0,
-        "points": 14
-      },
-      {
-        "team": "San Francisco Unicorns",
-        "played": 10,
-        "won": 7,
-        "lost": 3,
-        "nr": 0,
-        "points": 14
-      },
-      {
-        "team": "MI New York",
-        "played": 11,
-        "won": 4,
-        "lost": 7,
-        "nr": 0,
-        "points": 8
-      },
-      {
-        "team": "Seattle Orcas",
-        "played": 10,
-        "won": 3,
-        "lost": 7,
-        "nr": 0,
-        "points": 6
-      },
-      {
-        "team": "Los Angeles Knight Riders",
-        "played": 10,
-        "won": 2,
-        "lost": 8,
-        "nr": 0,
-        "points": 4
-      }
-    ],
-    "topBatters": [],
-    "topBowlers": []
+    ]
   }
 }
