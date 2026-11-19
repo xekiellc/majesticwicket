@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-19T01:46:56.698Z",
+  "lastUpdated": "2026-11-19T10:03:12.851Z",
   "recentMatches": [
     {
       "id": "2b71cf65-0739-4709-acc5-4c3f93c535e9",
@@ -755,7 +755,7 @@
     {
       "id": "f2ccd740-e51f-4cdc-bf0a-fe5c86005503",
       "name": "South Africa vs Bangladesh, 1st Test, Bangladesh tour of South Africa, 2026",
-      "status": "Day 4: Stumps - Bangladesh trail by 57 runs",
+      "status": "Day 5: 1st Session - Bangladesh trail by 10 runs",
       "venue": "The Wanderers Stadium, Johannesburg",
       "date": "2026-11-15",
       "dateTimeGMT": "2026-11-15T07:30:00",
@@ -789,9 +789,9 @@
           "inning": "South Africa,Bangladesh Inning 1"
         },
         {
-          "r": 100,
-          "w": 5,
-          "o": 34.2,
+          "r": 147,
+          "w": 6,
+          "o": 45.2,
           "inning": "bangladesh Inning 2"
         }
       ],
