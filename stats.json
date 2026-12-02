@@ -1,43 +1,43 @@
 {
-  "lastUpdated": "2026-11-19T10:03:12.851Z",
+  "lastUpdated": "2026-12-02T19:12:10.366Z",
   "recentMatches": [
     {
-      "id": "2b71cf65-0739-4709-acc5-4c3f93c535e9",
-      "name": "Kathmandu Gorkhas vs Chitwan Rhinos, Eliminator, Nepal Premier League 2026",
+      "id": "1e109358-7bff-4bfb-83c4-bdd7db0b4c21",
+      "name": "UP Kings vs Telangana Singhams, 29th Match, Super 16 (B1 V B3), Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "Chitwan Rhinos won by 61 runs",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T11:15:00",
+      "status": "UP Kings won by 24 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-02",
+      "dateTimeGMT": "2026-12-02T15:30:00",
       "teams": [
-        "Kathmandu Gorkhas",
-        "Chitwan Rhinos"
+        "UP Kings",
+        "Telangana Singhams"
       ],
       "teamInfo": [
         {
-          "name": "Chitwan Rhinos",
+          "name": "Telangana Singhams",
           "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "Kathmandu Gorkhas",
+          "name": "Up Kings",
           "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 204,
-          "w": 4,
-          "o": 20,
-          "inning": "chitwan rhinos Inning 1"
+          "r": 83,
+          "w": 7,
+          "o": 9,
+          "inning": "UP Kings Inning 1"
         },
         {
-          "r": 143,
-          "w": 9,
-          "o": 20,
-          "inning": "Kathmandu Gorkhas,Chitwan Rhinos Inning 1"
+          "r": 59,
+          "w": 10,
+          "o": 9,
+          "inning": "Telangana Singhams Inning 1"
         }
       ],
-      "series_id": "a8815363-b07e-48df-b185-42e43d1745cd",
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -45,41 +45,865 @@
       "matchEnded": true
     },
     {
-      "id": "ca1e79e1-cff2-420e-9ce4-858ae45c402b",
-      "name": "Bangladesh Women vs Thailand Women, 20th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
+      "id": "20ee5a61-39ae-413b-ae03-e078aed2a292",
+      "name": "Chandigarh Royal Strikers vs UP Kings, 28th Match, Group B, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "Bangladesh Women won by 3 runs",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T09:15:00",
+      "status": "UP Kings won by 14 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-02",
+      "dateTimeGMT": "2026-12-02T13:30:00",
       "teams": [
-        "Bangladesh Women",
-        "Thailand Women"
+        "Chandigarh Royal Strikers",
+        "UP Kings"
       ],
       "teamInfo": [
         {
-          "name": "Bangladesh Women",
-          "shortname": "BANW",
-          "img": "https://g.cricapi.com/iapi/10-637877074628008258.webp?w=48"
+          "name": "Chandigarh Royal Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "Thailand Women",
-          "shortname": "THW",
-          "img": "https://g.cricapi.com/iapi/2351-637985730472466346.webp?w=48"
+          "name": "Up Kings",
+          "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 132,
-          "w": 6,
-          "o": 20,
-          "inning": "Bangladesh Women Inning 1"
+          "r": 76,
+          "w": 7,
+          "o": 9,
+          "inning": "UP Kings Inning 1"
         },
         {
-          "r": 129,
+          "r": 62,
+          "w": 9,
+          "o": 9,
+          "inning": "Chandigarh Royal Strikers Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "26b60f50-3c11-49f8-a351-b0205c85dc37",
+      "name": "Andhra Warriors vs Haryana Phoenix, 27th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Andhra Warriors won by 4 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-02",
+      "dateTimeGMT": "2026-12-02T11:30:00",
+      "teams": [
+        "Andhra Warriors",
+        "Haryana Phoenix"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andhra Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Haryana Phoenix",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 83,
           "w": 5,
+          "o": 9,
+          "inning": "andhra warriors Inning 1"
+        },
+        {
+          "r": 79,
+          "w": 8,
+          "o": 9,
+          "inning": "Andhra Warriors,Haryana Phoenix Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "94f16098-7388-4bbd-8e5a-100ad4878fa7",
+      "name": "Bihar Rising vs JK Northern Warriors, 26th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Bihar Rising won by 48 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-02",
+      "dateTimeGMT": "2026-12-02T09:30:00",
+      "teams": [
+        "Bihar Rising",
+        "JK Northern Warriors"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bihar Rising",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "JK Northern Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 93,
+          "w": 7,
+          "o": 9,
+          "inning": "bihar rising Inning 1"
+        },
+        {
+          "r": 45,
+          "w": 10,
+          "o": 7.4,
+          "inning": "Bihar Rising,JK Northern Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "910c2eaf-edbb-47b6-92b2-9a8c5c85fbd3",
+      "name": "Andaman Admirals vs Telangana Singhams, 25th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Telangana Singhams won by 8 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T15:30:00",
+      "teams": [
+        "Andaman Admirals",
+        "Telangana Singhams"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andaman Admirals",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Telangana Singhams",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 47,
+          "w": 7,
+          "o": 9,
+          "inning": "andaman admirals Inning 1"
+        },
+        {
+          "r": 49,
+          "w": 2,
+          "o": 3.2,
+          "inning": "Andaman Admirals,Telangana Singhams Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "e85bf26f-f9d5-481a-93a7-03455aa5de21",
+      "name": "Bihar Rising vs Chandigarh Royal Strikers, 24th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Chandigarh Royal Strikers won by 5 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T13:30:00",
+      "teams": [
+        "Bihar Rising",
+        "Chandigarh Royal Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bihar Rising",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Chandigarh Royal Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 76,
+          "w": 5,
+          "o": 9,
+          "inning": "Chandigarh Royal Strikers Inning 1"
+        },
+        {
+          "r": 71,
+          "w": 7,
+          "o": 9,
+          "inning": "Bihar Rising Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "71e6b61f-e4ab-4550-b0d6-e1683688ce40",
+      "name": "UP Kings vs Andhra Warriors, 23rd Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "UP Kings won by 54 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T11:30:00",
+      "teams": [
+        "UP Kings",
+        "Andhra Warriors"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andhra Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Up Kings",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 107,
+          "w": 4,
+          "o": 9,
+          "inning": "up kings Inning 1"
+        },
+        {
+          "r": 53,
+          "w": 9,
+          "o": 9,
+          "inning": "UP Kings,Andhra Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "85f706bd-9eae-42de-a9f8-8354bde20acc",
+      "name": "Telangana Singhams vs Haryana Phoenix, 22nd Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Telangana Singhams won by 15 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T09:30:00",
+      "teams": [
+        "Telangana Singhams",
+        "Haryana Phoenix"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana Phoenix",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Telangana Singhams",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 99,
+          "w": 7,
+          "o": 9,
+          "inning": "Telangana Singhams Inning 1"
+        },
+        {
+          "r": 84,
+          "w": 9,
+          "o": 9,
+          "inning": "Haryana Phoenix Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "bb464661-caaf-49e0-aadc-b0f629d5d3b1",
+      "name": "Andaman Admirals vs JK Northern Warriors, 21st Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Andaman Admirals won by 15 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-30",
+      "dateTimeGMT": "2026-11-30T15:30:00",
+      "teams": [
+        "Andaman Admirals",
+        "JK Northern Warriors"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andaman Admirals",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "JK Northern Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 84,
+          "w": 6,
+          "o": 9,
+          "inning": "andaman admirals Inning 1"
+        },
+        {
+          "r": 69,
+          "w": 7,
+          "o": 9,
+          "inning": "Andaman Admirals,JK Northern Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "c18011dd-116f-4dae-81a4-d04c2d5c0599",
+      "name": "Chandigarh Royal Strikers vs Telangana Singhams, 20th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Telangana Singhams won by 1 wkt",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-30",
+      "dateTimeGMT": "2026-11-30T13:30:00",
+      "teams": [
+        "Chandigarh Royal Strikers",
+        "Telangana Singhams"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chandigarh Royal Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Telangana Singhams",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 49,
+          "w": 10,
+          "o": 8.2,
+          "inning": "Chandigarh Royal Strikers Inning 1"
+        },
+        {
+          "r": 50,
+          "w": 9,
+          "o": 9,
+          "inning": "Telangana Singhams Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "36adfab8-ea99-4450-9a3c-5c6a24469483",
+      "name": "JK Northern Warriors vs Haryana Phoenix, 19th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Haryana Phoenix won by 1 run",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-30",
+      "dateTimeGMT": "2026-11-30T11:30:00",
+      "teams": [
+        "JK Northern Warriors",
+        "Haryana Phoenix"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana Phoenix",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "JK Northern Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 80,
+          "w": 5,
+          "o": 9,
+          "inning": "haryana phoenix Inning 1"
+        },
+        {
+          "r": 79,
+          "w": 8,
+          "o": 9,
+          "inning": "JK Northern Warriors,Haryana Phoenix Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "563bbbb9-e5d0-4f98-8b7b-9ad810118774",
+      "name": "UP Kings vs Bihar Rising, 18th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "UP Kings won by 52 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-30",
+      "dateTimeGMT": "2026-11-30T09:30:00",
+      "teams": [
+        "UP Kings",
+        "Bihar Rising"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bihar Rising",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Up Kings",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 111,
+          "w": 3,
+          "o": 9,
+          "inning": "UP Kings Inning 1"
+        },
+        {
+          "r": 59,
+          "w": 10,
+          "o": 8.1,
+          "inning": "Bihar Rising Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "aedc3660-a2a8-4964-aa4f-5f7bc5ec3f1d",
+      "name": "Andaman Admirals vs Andhra Warriors, 17th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Andhra Warriors won by 9 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-29",
+      "dateTimeGMT": "2026-11-29T15:30:00",
+      "teams": [
+        "Andaman Admirals",
+        "Andhra Warriors"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andaman Admirals",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Andhra Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 35,
+          "w": 10,
+          "o": 8.3,
+          "inning": "andaman admirals Inning 1"
+        },
+        {
+          "r": 37,
+          "w": 1,
+          "o": 3.3,
+          "inning": "Andaman Admirals,Andhra Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "968b91cc-f899-4a3a-b12c-bfe67807df3a",
+      "name": "UP Kings vs JK Northern Warriors, 16th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "UP Kings won by 31 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-29",
+      "dateTimeGMT": "2026-11-29T13:30:00",
+      "teams": [
+        "UP Kings",
+        "JK Northern Warriors"
+      ],
+      "teamInfo": [
+        {
+          "name": "JK Northern Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Up Kings",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 65,
+          "w": 7,
+          "o": 9,
+          "inning": "UP Kings Inning 1"
+        },
+        {
+          "r": 34,
+          "w": 10,
+          "o": 7.1,
+          "inning": "JK Northern Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3e229444-7e48-48b4-b282-0ca9cd344ed0",
+      "name": "Chandigarh Royal Strikers vs Haryana Phoenix, 15th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Chandigarh Royal Strikers won by 8 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-29",
+      "dateTimeGMT": "2026-11-29T11:30:00",
+      "teams": [
+        "Chandigarh Royal Strikers",
+        "Haryana Phoenix"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chandigarh Royal Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Haryana Phoenix",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 65,
+          "w": 5,
+          "o": 9,
+          "inning": "Haryana Phoenix Inning 1"
+        },
+        {
+          "r": 66,
+          "w": 2,
+          "o": 6,
+          "inning": "Chandigarh Royal Strikers Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "8d17f539-6918-412c-9b05-8e2cd73383b9",
+      "name": "Andhra Warriors vs Telangana Singhams, 14th Match, Group B, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Andhra Warriors won by 8 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-11-29",
+      "dateTimeGMT": "2026-11-29T09:30:00",
+      "teams": [
+        "Andhra Warriors",
+        "Telangana Singhams"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andhra Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Telangana Singhams",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 81,
+          "w": 7,
+          "o": 9,
+          "inning": "Telangana Singhams Inning 1"
+        },
+        {
+          "r": 82,
+          "w": 2,
+          "o": 6.5,
+          "inning": "Andhra Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "9c40cdbf-6971-4bb3-9154-a94015d582ed",
+      "name": "South Africa A vs England Lions, 1st Unofficial ODI, England Lions tour of South Africa, 2026",
+      "status": "England Lions won by 1 wkt",
+      "venue": "City Oval, Pietermaritzburg",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T08:00:00",
+      "teams": [
+        "South Africa A",
+        "England Lions"
+      ],
+      "teamInfo": [
+        {
+          "name": "England Lions",
+          "shortname": "ENGL",
+          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
+        },
+        {
+          "name": "South Africa A",
+          "shortname": "SA-A",
+          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 282,
+          "w": 6,
+          "o": 50,
+          "inning": "South Africa A Inning 1"
+        },
+        {
+          "r": 283,
+          "w": 9,
+          "o": 49,
+          "inning": "England Lions Inning 1"
+        }
+      ],
+      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "5f3a0cb2-7221-4411-bdd8-fd5b9173399f",
+      "name": "Sri Lanka A vs Pakistan A, Final, ACC Mens Asia Cup Rising Stars 2026",
+      "matchType": "odi",
+      "status": "Sri Lanka A won by 1 wkt",
+      "venue": "West End Park International Cricket Stadium, Doha",
+      "date": "2026-11-29",
+      "dateTimeGMT": "2026-11-29T10:00:00",
+      "teams": [
+        "Sri Lanka A",
+        "Pakistan A"
+      ],
+      "teamInfo": [
+        {
+          "name": "Pakistan A",
+          "shortname": "PKA",
+          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
+        },
+        {
+          "name": "Sri Lanka A",
+          "shortname": "SLA",
+          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 216,
+          "w": 9,
+          "o": 50,
+          "inning": "pakistan a Inning 1"
+        },
+        {
+          "r": 220,
+          "w": 9,
+          "o": 41.3,
+          "inning": "Sri Lanka A,Pakistan A Inning 1"
+        }
+      ],
+      "series_id": "fe4c9986-8622-4938-8f19-d5db8cbc43e2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "52e54477-0f42-4b04-8ae2-63851f0b1ef1",
+      "name": "Pakistan A vs Bangladesh A, 2nd Semi-Final (B1 v A2), ACC Mens Asia Cup Rising Stars 2026",
+      "matchType": "odi",
+      "status": "Pakistan A won by 5 wkts",
+      "venue": "West End Park International Cricket Stadium, Doha",
+      "date": "2026-11-27",
+      "dateTimeGMT": "2026-11-27T10:00:00",
+      "teams": [
+        "Pakistan A",
+        "Bangladesh A"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh A",
+          "shortname": "BNA",
+          "img": "https://g.cricapi.com/iapi/10-637877074628008258.webp?w=48"
+        },
+        {
+          "name": "Pakistan A",
+          "shortname": "PKA",
+          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 232,
+          "w": 8,
+          "o": 50,
+          "inning": "bangladesh a Inning 1"
+        },
+        {
+          "r": 233,
+          "w": 5,
+          "o": 45.2,
+          "inning": "Pakistan A,Bangladesh A Inning 1"
+        }
+      ],
+      "series_id": "fe4c9986-8622-4938-8f19-d5db8cbc43e2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "39dd6c08-96af-4a2d-9db6-b193a04c8787",
+      "name": "Sri Lanka A vs India A, 1st Semi-Final (A1 v B2), ACC Mens Asia Cup Rising Stars 2026",
+      "matchType": "odi",
+      "status": "Sri Lanka A won by 8 wkts",
+      "venue": "West End Park International Cricket Stadium, Doha",
+      "date": "2026-11-26",
+      "dateTimeGMT": "2026-11-26T10:00:00",
+      "teams": [
+        "Sri Lanka A",
+        "India A"
+      ],
+      "teamInfo": [
+        {
+          "name": "India A",
+          "shortname": "INA",
+          "img": "https://g.cricapi.com/iapi/2206-637976248888288069.webp?w=48"
+        },
+        {
+          "name": "Sri Lanka A",
+          "shortname": "SLA",
+          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 317,
+          "w": 8,
+          "o": 50,
+          "inning": "india a Inning 1"
+        },
+        {
+          "r": 318,
+          "w": 2,
+          "o": 41.3,
+          "inning": "Sri Lanka A,India A Inning 1"
+        }
+      ],
+      "series_id": "fe4c9986-8622-4938-8f19-d5db8cbc43e2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "e402c771-289a-47b1-9a2a-733eec27ac01",
+      "name": "Ireland Women vs Netherlands Women, 29th Match, Super Six (A3 v B2), ICC Womens Emerging Nations Trophy, 2026",
+      "matchType": "t20",
+      "status": "Ireland Women won by 44 runs",
+      "venue": "Seven Districts Ground, Ajman",
+      "date": "2026-11-23",
+      "dateTimeGMT": "2026-11-23T09:15:00",
+      "teams": [
+        "Ireland Women",
+        "Netherlands Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Ireland Women",
+          "shortname": "IRW",
+          "img": "https://g.cricapi.com/iapi/1420-637926315409640205.png?w=48"
+        },
+        {
+          "name": "Netherlands Women",
+          "shortname": "NET-W",
+          "img": "https://g.cricapi.com/iapi/1639-637926301346986959.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 162,
+          "w": 3,
           "o": 20,
-          "inning": "Thailand Women Inning 1"
+          "inning": "Ireland Women Inning 1"
+        },
+        {
+          "r": 118,
+          "w": 10,
+          "o": 19.3,
+          "inning": "Netherlands Women Inning 1"
         }
       ],
       "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
@@ -90,108 +914,22 @@
       "matchEnded": true
     },
     {
-      "id": "3e16916c-f32d-4dda-ac36-bfeff833ce83",
-      "name": "Lumbini Lions vs Sudur Paschim Royals, Qualifier 1, Nepal Premier League 2026",
+      "id": "5d855fd8-05b9-4f7f-8c0e-d3f6d5ad7540",
+      "name": "Zimbabwe Women vs Scotland Women, 28th Match, Super Six (B3 v A2), ICC Womens Emerging Nations Trophy, 2026",
       "matchType": "t20",
-      "status": "Lumbini Lions won by 6 wkts",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-11-17",
-      "dateTimeGMT": "2026-11-17T00:00:00",
-      "teams": [
-        "Lumbini Lions",
-        "Sudur Paschim Royals"
-      ],
-      "teamInfo": [
-        {
-          "name": "Lumbini Lions",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Sudur Paschim Royals",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 105,
-          "w": 8,
-          "o": 20,
-          "inning": "Sudur Paschim Royals Inning 1"
-        },
-        {
-          "r": 108,
-          "w": 4,
-          "o": 16.4,
-          "inning": "Lumbini Lions Inning 1"
-        }
-      ],
-      "series_id": "a8815363-b07e-48df-b185-42e43d1745cd",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "82585c58-d4b2-4d3e-b343-13f17cebcd4d",
-      "name": "Kathmandu Gorkhas vs Pokhara Avengers, 28th Match, Nepal Premier League 2026",
-      "matchType": "t20",
-      "status": "Pokhara Avengers won by 55 runs",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
-      "teams": [
-        "Kathmandu Gorkhas",
-        "Pokhara Avengers"
-      ],
-      "teamInfo": [
-        {
-          "name": "Kathmandu Gorkhas",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Pokhara Avengers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 224,
-          "w": 3,
-          "o": 20,
-          "inning": "Pokhara Avengers Inning 1"
-        },
-        {
-          "r": 169,
-          "w": 10,
-          "o": 19.5,
-          "inning": "Kathmandu Gorkhas Inning 1"
-        }
-      ],
-      "series_id": "a8815363-b07e-48df-b185-42e43d1745cd",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "b2c12e64-3f13-41fb-a65d-5e8a3b5c655b",
-      "name": "Netherlands Women vs Zimbabwe Women, 19th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Zimbabwe Women won by 33 runs",
+      "status": "Scotland Women won by 74 runs",
       "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T09:15:00",
+      "date": "2026-11-23",
+      "dateTimeGMT": "2026-11-23T09:15:00",
       "teams": [
-        "Netherlands Women",
-        "Zimbabwe Women"
+        "Zimbabwe Women",
+        "Scotland Women"
       ],
       "teamInfo": [
         {
-          "name": "Netherlands Women",
-          "shortname": "NET-W",
-          "img": "https://g.cricapi.com/iapi/1639-637926301346986959.webp?w=48"
+          "name": "Scotland Women",
+          "shortname": "SCOW",
+          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
         },
         {
           "name": "Zimbabwe Women",
@@ -201,149 +939,16 @@
       ],
       "score": [
         {
-          "r": 160,
-          "w": 2,
-          "o": 20,
-          "inning": "zimbabwe women Inning 1"
-        },
-        {
-          "r": 127,
-          "w": 7,
-          "o": 20,
-          "inning": "Netherlands Women,Zimbabwe Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "81ec0634-4749-430e-b481-c7a57c88c00a",
-      "name": "Chitwan Rhinos vs Karnali Yaks, 27th Match, Nepal Premier League 2026",
-      "matchType": "t20",
-      "status": "Karnali Yaks won by 24 runs",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
-      "teams": [
-        "Chitwan Rhinos",
-        "Karnali Yaks"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chitwan Rhinos",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Karnali Yaks",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 153,
+          "r": 146,
           "w": 8,
           "o": 20,
-          "inning": "karnali yaks Inning 1"
-        },
-        {
-          "r": 129,
-          "w": 10,
-          "o": 19.1,
-          "inning": "Chitwan Rhinos,Karnali Yaks Inning 1"
-        }
-      ],
-      "series_id": "a8815363-b07e-48df-b185-42e43d1745cd",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "713cc62b-8d36-47d1-965d-6a1a652f10db",
-      "name": "Ireland Women vs Scotland Women, 18th Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Scotland Women won by 8 wkts",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T00:00:00",
-      "teams": [
-        "Ireland Women",
-        "Scotland Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Ireland Women",
-          "shortname": "IRW",
-          "img": "https://g.cricapi.com/iapi/1420-637926315409640205.png?w=48"
-        },
-        {
-          "name": "Scotland Women",
-          "shortname": "SCOW",
-          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 71,
-          "w": 10,
-          "o": 19.3,
-          "inning": "ireland women Inning 1"
+          "inning": "scotland women Inning 1"
         },
         {
           "r": 72,
-          "w": 2,
-          "o": 8.3,
-          "inning": "Ireland Women,Scotland Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "ca788778-34dd-4693-8a7f-627ba08bdb3d",
-      "name": "Papua New Guinea Women vs United Arab Emirates Women, 17th Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "United Arab Emirates Women won by 70 runs",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T00:00:00",
-      "teams": [
-        "Papua New Guinea Women",
-        "United Arab Emirates Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Papua New Guinea Women",
-          "shortname": "PN -W",
-          "img": "https://g.cricapi.com/iapi/2425-637991983542500362.webp?w=48"
-        },
-        {
-          "name": "United Arab Emirates Women",
-          "shortname": "UAEW",
-          "img": "https://g.cricapi.com/iapi/1136-637877081374906304.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 134,
-          "w": 7,
-          "o": 20,
-          "inning": "united arab emirates women Inning 1"
-        },
-        {
-          "r": 64,
           "w": 10,
-          "o": 18.1,
-          "inning": "Papua New Guinea Women,United Arab Emirates Women Inning 1"
+          "o": 16.2,
+          "inning": "Zimbabwe Women,Scotland Women Inning 1"
         }
       ],
       "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
@@ -354,105 +959,15 @@
       "matchEnded": true
     },
     {
-      "id": "1a886bb2-f94c-4998-a967-cca6373098dd",
-      "name": "Ireland Women vs Papua New Guinea Women, 15th Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
+      "id": "dd5a2c21-8582-400f-83d9-69b4cebbd8f5",
+      "name": "Sri Lanka Women vs Pakistan Women, 27th Match, Super Six (A1 v B1), ICC Womens Emerging Nations Trophy, 2026",
       "matchType": "t20",
-      "status": "Ireland Women won by 45 runs",
+      "status": "Sri Lanka Women won by 4 runs",
       "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-16",
-      "dateTimeGMT": "2026-11-16T00:00:00",
+      "date": "2026-11-23",
+      "dateTimeGMT": "2026-11-23T05:00:00",
       "teams": [
-        "Ireland Women",
-        "Papua New Guinea Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Ireland Women",
-          "shortname": "IRW",
-          "img": "https://g.cricapi.com/iapi/1420-637926315409640205.png?w=48"
-        },
-        {
-          "name": "Papua New Guinea Women",
-          "shortname": "PN -W",
-          "img": "https://g.cricapi.com/iapi/2425-637991983542500362.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 155,
-          "w": 4,
-          "o": 20,
-          "inning": "Ireland Women Inning 1"
-        },
-        {
-          "r": 110,
-          "w": 8,
-          "o": 20,
-          "inning": "Papua New Guinea Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "48fa1d18-1f27-468e-85e4-c489f4fb3103",
-      "name": "United Arab Emirates Women vs Sri Lanka Women, 16th Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Sri Lanka Women won by 5 wkts",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-16",
-      "dateTimeGMT": "2026-11-16T00:00:00",
-      "teams": [
-        "United Arab Emirates Women",
-        "Sri Lanka Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Sri Lanka Women",
-          "shortname": "SLW",
-          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
-        },
-        {
-          "name": "United Arab Emirates Women",
-          "shortname": "UAEW",
-          "img": "https://g.cricapi.com/iapi/1136-637877081374906304.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 106,
-          "w": 8,
-          "o": 20,
-          "inning": "united arab emirates women Inning 1"
-        },
-        {
-          "r": 107,
-          "w": 5,
-          "o": 15,
-          "inning": "United Arab Emirates Women,Sri Lanka Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "4d51b994-cf92-451b-b91f-3a3ad0c251b1",
-      "name": "Zimbabwe Women vs Pakistan Women, 14th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Pakistan Women won by 51 runs",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-16",
-      "dateTimeGMT": "2026-11-16T00:00:00",
-      "teams": [
-        "Zimbabwe Women",
+        "Sri Lanka Women",
         "Pakistan Women"
       ],
       "teamInfo": [
@@ -462,96 +977,6 @@
           "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
         },
         {
-          "name": "Zimbabwe Women",
-          "shortname": "ZIMW",
-          "img": "https://g.cricapi.com/iapi/1141-637877080090615236.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 150,
-          "w": 6,
-          "o": 20,
-          "inning": "Pakistan Women Inning 1"
-        },
-        {
-          "r": 99,
-          "w": 8,
-          "o": 20,
-          "inning": "Zimbabwe Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "a6ec5488-21eb-4859-a091-12a981cda443",
-      "name": "Bangladesh Women vs Netherlands Women, 13th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Netherlands Women won by 5 wkts",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-16",
-      "dateTimeGMT": "2026-11-16T00:00:00",
-      "teams": [
-        "Bangladesh Women",
-        "Netherlands Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bangladesh Women",
-          "shortname": "BANW",
-          "img": "https://g.cricapi.com/iapi/10-637877074628008258.webp?w=48"
-        },
-        {
-          "name": "Netherlands Women",
-          "shortname": "NET-W",
-          "img": "https://g.cricapi.com/iapi/1639-637926301346986959.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 129,
-          "w": 8,
-          "o": 20,
-          "inning": "Bangladesh Women Inning 1"
-        },
-        {
-          "r": 131,
-          "w": 5,
-          "o": 19.4,
-          "inning": "Netherlands Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "197abfaf-5650-40b0-b135-4f24aec79512",
-      "name": "Sri Lanka Women vs Papua New Guinea Women, 12th Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Sri Lanka Women won by 67 runs",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
-      "teams": [
-        "Sri Lanka Women",
-        "Papua New Guinea Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Papua New Guinea Women",
-          "shortname": "PN -W",
-          "img": "https://g.cricapi.com/iapi/2425-637991983542500362.webp?w=48"
-        },
-        {
           "name": "Sri Lanka Women",
           "shortname": "SLW",
           "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
@@ -559,16 +984,16 @@
       ],
       "score": [
         {
-          "r": 150,
-          "w": 5,
+          "r": 140,
+          "w": 6,
           "o": 20,
-          "inning": "Sri Lanka Women Inning 1"
+          "inning": "sri lanka women Inning 1"
         },
         {
-          "r": 83,
+          "r": 136,
           "w": 9,
           "o": 20,
-          "inning": "Papua New Guinea Women Inning 1"
+          "inning": "Sri Lanka Women,Pakistan Women Inning 1"
         }
       ],
       "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
@@ -579,112 +1004,22 @@
       "matchEnded": true
     },
     {
-      "id": "f573b4db-aeb0-4d1e-a3ce-7ec1eac74c7b",
-      "name": "Scotland Women vs United Arab Emirates Women, 11th Match, Group A, ICC Womens Emerging Nations Trophy, 2026",
+      "id": "05c61325-eade-4489-8af5-0ce99f56be6b",
+      "name": "Ireland Women vs Zimbabwe Women, 26th Match, Super Six (A3 v B3), ICC Womens Emerging Nations Trophy, 2026",
       "matchType": "t20",
-      "status": "Scotland Women won by 7 wkts",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
-      "teams": [
-        "Scotland Women",
-        "United Arab Emirates Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Scotland Women",
-          "shortname": "SCOW",
-          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
-        },
-        {
-          "name": "United Arab Emirates Women",
-          "shortname": "UAEW",
-          "img": "https://g.cricapi.com/iapi/1136-637877081374906304.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 137,
-          "w": 4,
-          "o": 20,
-          "inning": "united arab emirates women Inning 1"
-        },
-        {
-          "r": 142,
-          "w": 3,
-          "o": 18.1,
-          "inning": "Scotland Women,United Arab Emirates Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "1538bd2a-e355-4bef-864e-0e9409517e8b",
-      "name": "Pakistan Women vs Netherlands Women, 10th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Netherlands Women won by 8 wkts",
+      "status": "Ireland Women won by 3 wkts",
       "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
+      "date": "2026-11-22",
+      "dateTimeGMT": "2026-11-22T09:15:00",
       "teams": [
-        "Pakistan Women",
-        "Netherlands Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Netherlands Women",
-          "shortname": "NET-W",
-          "img": "https://g.cricapi.com/iapi/1639-637926301346986959.webp?w=48"
-        },
-        {
-          "name": "Pakistan Women",
-          "shortname": "PAKW",
-          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 126,
-          "w": 7,
-          "o": 20,
-          "inning": "Pakistan Women Inning 1"
-        },
-        {
-          "r": 127,
-          "w": 2,
-          "o": 14.5,
-          "inning": "Netherlands Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "83bd6cc0-7309-4468-9b86-dd04398bdfd1",
-      "name": "Thailand Women vs Zimbabwe Women, 9th Match, Group B, ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Zimbabwe Women won by 28 runs",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T00:00:00",
-      "teams": [
-        "Thailand Women",
+        "Ireland Women",
         "Zimbabwe Women"
       ],
       "teamInfo": [
         {
-          "name": "Thailand Women",
-          "shortname": "THW",
-          "img": "https://g.cricapi.com/iapi/2351-637985730472466346.webp?w=48"
+          "name": "Ireland Women",
+          "shortname": "IRW",
+          "img": "https://g.cricapi.com/iapi/1420-637926315409640205.png?w=48"
         },
         {
           "name": "Zimbabwe Women",
@@ -694,16 +1029,16 @@
       ],
       "score": [
         {
-          "r": 110,
-          "w": 5,
+          "r": 120,
+          "w": 9,
           "o": 20,
-          "inning": "Zimbabwe Women Inning 1"
+          "inning": "zimbabwe women Inning 1"
         },
         {
-          "r": 82,
-          "w": 10,
-          "o": 16.4,
-          "inning": "Thailand Women Inning 1"
+          "r": 121,
+          "w": 7,
+          "o": 19.4,
+          "inning": "Ireland Women,Zimbabwe Women Inning 1"
         }
       ],
       "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
@@ -714,401 +1049,44 @@
       "matchEnded": true
     },
     {
-      "id": "3aaad226-9e10-423d-a23b-c0ee8310372c",
-      "name": "Uganda Women vs Rwanda Women, 4th Match, Womens Victoria T20I Series, 2026",
+      "id": "43bc3831-3f8d-4c84-bd00-839b2b53bc2c",
+      "name": "Pakistan Women vs Scotland Women, 25th Match, Super Six (B1 v A2), ICC Womens Emerging Nations Trophy, 2026",
       "matchType": "t20",
-      "status": "Uganda Women opt to bat",
-      "venue": "Entebbe Cricket Oval, Entebbe",
-      "date": "2026-11-07",
-      "dateTimeGMT": "2026-11-07T00:00:00",
+      "status": "Pakistan Women won by 9 wkts",
+      "venue": "Seven Districts Ground, Ajman",
+      "date": "2026-11-22",
+      "dateTimeGMT": "2026-11-22T05:00:00",
       "teams": [
-        "Uganda Women",
-        "Rwanda Women"
+        "Pakistan Women",
+        "Scotland Women"
       ],
       "teamInfo": [
         {
-          "name": "Rwanda Women",
-          "shortname": "RW",
-          "img": "https://g.cricapi.com/iapi/4218-638101636238742992.webp?w=48"
+          "name": "Pakistan Women",
+          "shortname": "PAKW",
+          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
         },
         {
-          "name": "Uganda Women",
-          "shortname": "UGAW",
-          "img": "https://g.cricapi.com/iapi/1135-637877086844153505.webp?w=48"
+          "name": "Scotland Women",
+          "shortname": "SCOW",
+          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
         }
       ],
       "score": [
         {
-          "r": 90,
-          "w": 5,
-          "o": 18.4,
-          "inning": "uganda women Inning 1"
-        }
-      ],
-      "series_id": "6e1cdeda-f551-467c-a8d6-c66f14bf170b",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "f2ccd740-e51f-4cdc-bf0a-fe5c86005503",
-      "name": "South Africa vs Bangladesh, 1st Test, Bangladesh tour of South Africa, 2026",
-      "status": "Day 5: 1st Session - Bangladesh trail by 10 runs",
-      "venue": "The Wanderers Stadium, Johannesburg",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T07:30:00",
-      "teams": [
-        "South Africa",
-        "Bangladesh"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bangladesh",
-          "shortname": "BAN",
-          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
-        },
-        {
-          "name": "South Africa",
-          "shortname": "RSA",
-          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 400,
-          "w": 10,
-          "o": 101.2,
-          "inning": "bangladesh Inning 1"
-        },
-        {
-          "r": 557,
-          "w": 10,
-          "o": 124.1,
-          "inning": "South Africa,Bangladesh Inning 1"
-        },
-        {
-          "r": 147,
-          "w": 6,
-          "o": 45.2,
-          "inning": "bangladesh Inning 2"
-        }
-      ],
-      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "39dd598c-9c6b-4343-bf0d-646230dddc2e",
-      "name": "Australia vs England, 3rd ODI, England tour of Australia, 2026",
-      "status": "England won by 97 runs",
-      "venue": "Bellerive Oval, Hobart",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T03:30:00",
-      "teams": [
-        "Australia",
-        "England"
-      ],
-      "teamInfo": [
-        {
-          "name": "Australia",
-          "shortname": "AUS",
-          "img": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=48"
-        },
-        {
-          "name": "England",
-          "shortname": "ENG",
-          "img": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 328,
-          "w": 10,
-          "o": 48.3,
-          "inning": "england Inning 1"
-        },
-        {
-          "r": 231,
-          "w": 10,
-          "o": 46.5,
-          "inning": "Australia,England Inning 1"
-        }
-      ],
-      "series_id": "9c385594-20fe-4d3d-b2bb-df4de8e043bc",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "224357e5-a0a8-4394-bacb-45b5a330ca20",
-      "name": "Australia vs England, 2nd ODI, England tour of Australia, 2026",
-      "status": "England won by 135 runs",
-      "venue": "Adelaide Oval, Adelaide",
-      "date": "2026-11-15",
-      "dateTimeGMT": "2026-11-15T03:30:00",
-      "teams": [
-        "Australia",
-        "England"
-      ],
-      "teamInfo": [
-        {
-          "name": "Australia",
-          "shortname": "AUS",
-          "img": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=48"
-        },
-        {
-          "name": "England",
-          "shortname": "ENG",
-          "img": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 355,
-          "w": 6,
-          "o": 50,
-          "inning": "England Inning 1"
-        },
-        {
-          "r": 220,
-          "w": 10,
-          "o": 44.3,
-          "inning": "Australia Inning 1"
-        }
-      ],
-      "series_id": "9c385594-20fe-4d3d-b2bb-df4de8e043bc",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "7ff7cb4c-f522-4de6-a04c-9c89a5c09c0a",
-      "name": "Meghalaya vs Manipur, Plate, Syed Mushtaq Ali Trophy Plate 2026",
-      "matchType": "t20",
-      "status": "Meghalaya won by 6 wkts",
-      "venue": "Nagaland Cricket Stadium, Sovima, Dimapur",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T11:00:00",
-      "teams": [
-        "Meghalaya",
-        "Manipur"
-      ],
-      "teamInfo": [
-        {
-          "name": "Manipur",
-          "shortname": "MNP",
-          "img": "https://g.cricapi.com/iapi/46-637897798559839649.png?w=48"
-        },
-        {
-          "name": "Meghalaya",
-          "shortname": "MGLY",
-          "img": "https://g.cricapi.com/iapi/47-637897799109677927.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 126,
-          "w": 10,
-          "o": 19.5,
-          "inning": "manipur Inning 1"
-        },
-        {
-          "r": 127,
-          "w": 4,
-          "o": 17.5,
-          "inning": "Meghalaya,Manipur Inning 1"
-        }
-      ],
-      "series_id": "c4807728-f69b-4067-813a-18c656328b2a",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "9dcb5de3-7410-44b9-bb09-0d07e34ba7e6",
-      "name": "Services vs Arunachal Pradesh, Plate, Syed Mushtaq Ali Trophy Plate 2026",
-      "matchType": "t20",
-      "status": "Services won by 53 runs",
-      "venue": "Sovima Cricket Ground, Dimapur",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T05:30:00",
-      "teams": [
-        "Services",
-        "Arunachal Pradesh"
-      ],
-      "teamInfo": [
-        {
-          "name": "Arunachal Pradesh",
-          "shortname": "ARNP",
-          "img": "https://g.cricapi.com/iapi/3-637897787732978973.png?w=48"
-        },
-        {
-          "name": "Services",
-          "shortname": "SER",
-          "img": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 184,
-          "w": 9,
-          "o": 20,
-          "inning": "services Inning 1"
-        },
-        {
-          "r": 131,
-          "w": 6,
-          "o": 20,
-          "inning": "Services,Arunachal Pradesh Inning 1"
-        }
-      ],
-      "series_id": "c4807728-f69b-4067-813a-18c656328b2a",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "d2f677fe-d3cc-4107-a1a5-526605eea759",
-      "name": "Sikkim vs Nagaland, Plate, Syed Mushtaq Ali Trophy Plate 2026",
-      "matchType": "t20",
-      "status": "Nagaland won by 7 runs",
-      "venue": "Nagaland Cricket Stadium, Sovima, Dimapur",
-      "date": "2026-11-18",
-      "dateTimeGMT": "2026-11-18T05:30:00",
-      "teams": [
-        "Sikkim",
-        "Nagaland"
-      ],
-      "teamInfo": [
-        {
-          "name": "Nagaland",
-          "shortname": "NGL",
-          "img": "https://g.cricapi.com/iapi/52-637897800938942974.png?w=48"
-        },
-        {
-          "name": "Sikkim",
-          "shortname": "SKM",
-          "img": "https://g.cricapi.com/iapi/81-637897804239198149.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 157,
-          "w": 9,
-          "o": 20,
-          "inning": "nagaland Inning 1"
-        },
-        {
-          "r": 150,
-          "w": 8,
-          "o": 20,
-          "inning": "Sikkim,Nagaland Inning 1"
-        }
-      ],
-      "series_id": "c4807728-f69b-4067-813a-18c656328b2a",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "6cfb06db-52cd-4bd6-bb71-85b860e05967",
-      "name": "Services vs Meghalaya, Plate, Syed Mushtaq Ali Trophy Plate 2026",
-      "matchType": "t20",
-      "status": "Services won by 7 wkts",
-      "venue": "Nagaland Cricket Stadium, Sovima, Dimapur",
-      "date": "2026-11-16",
-      "dateTimeGMT": "2026-11-16T11:00:00",
-      "teams": [
-        "Services",
-        "Meghalaya"
-      ],
-      "teamInfo": [
-        {
-          "name": "Meghalaya",
-          "shortname": "MGLY",
-          "img": "https://g.cricapi.com/iapi/47-637897799109677927.png?w=48"
-        },
-        {
-          "name": "Services",
-          "shortname": "SER",
-          "img": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 151,
-          "w": 8,
-          "o": 20,
-          "inning": "meghalaya Inning 1"
-        },
-        {
-          "r": 153,
-          "w": 3,
-          "o": 17.4,
-          "inning": "Services,Meghalaya Inning 1"
-        }
-      ],
-      "series_id": "c4807728-f69b-4067-813a-18c656328b2a",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "75474fb9-0fa4-43b3-85a2-b7be9c51f366",
-      "name": "Nagaland vs Manipur, Plate, Syed Mushtaq Ali Trophy Plate 2026",
-      "matchType": "t20",
-      "status": "Nagaland won by 80 runs",
-      "venue": "Sovima Cricket Ground, Dimapur",
-      "date": "2026-11-16",
-      "dateTimeGMT": "2026-11-16T05:30:00",
-      "teams": [
-        "Nagaland",
-        "Manipur"
-      ],
-      "teamInfo": [
-        {
-          "name": "Manipur",
-          "shortname": "MNP",
-          "img": "https://g.cricapi.com/iapi/46-637897798559839649.png?w=48"
-        },
-        {
-          "name": "Nagaland",
-          "shortname": "NGL",
-          "img": "https://g.cricapi.com/iapi/52-637897800938942974.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 205,
+          "r": 124,
           "w": 5,
           "o": 20,
-          "inning": "nagaland Inning 1"
+          "inning": "Scotland Women Inning 1"
         },
         {
-          "r": 125,
-          "w": 9,
-          "o": 20,
-          "inning": "Nagaland,Manipur Inning 1"
+          "r": 128,
+          "w": 1,
+          "o": 17.1,
+          "inning": "Pakistan Women Inning 1"
         }
       ],
-      "series_id": "c4807728-f69b-4067-813a-18c656328b2a",
+      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
