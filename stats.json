@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T20:03:04.035Z",
+  "lastUpdated": "2026-12-03T02:02:36.983Z",
   "recentMatches": [
     {
       "id": "1e109358-7bff-4bfb-83c4-bdd7db0b4c21",
@@ -1180,8 +1180,75 @@
         "points": 8
       }
     ],
-    "topBatters": [],
-    "topBowlers": []
+    "topBatters": [
+      {
+        "name": "Yashasvi Jaiswal",
+        "runs": 115,
+        "innings": 2,
+        "average": "57.5",
+        "strikeRate": "169.1"
+      },
+      {
+        "name": "Vaibhav Sooryavanshi",
+        "runs": 91,
+        "innings": 2,
+        "average": "45.5",
+        "strikeRate": "293.5"
+      },
+      {
+        "name": "Sai Sudharsan",
+        "runs": 87,
+        "innings": 1,
+        "average": "87.0",
+        "strikeRate": "189.1"
+      },
+      {
+        "name": "Ruturaj Gaikwad",
+        "runs": 80,
+        "innings": 2,
+        "average": "40.0",
+        "strikeRate": "112.7"
+      },
+      {
+        "name": "Cooper Connolly",
+        "runs": 75,
+        "innings": 2,
+        "average": "37.5",
+        "strikeRate": "153.1"
+      }
+    ],
+    "topBowlers": [
+      {
+        "name": "Nandre Burger",
+        "wickets": 4,
+        "overs": "6.0",
+        "economy": "7.8"
+      },
+      {
+        "name": "Kagiso Rabada",
+        "wickets": 3,
+        "overs": "4.0",
+        "economy": "6.3"
+      },
+      {
+        "name": "Jofra Archer",
+        "wickets": 3,
+        "overs": "6.0",
+        "economy": "6.0"
+      },
+      {
+        "name": "Rasikh Salam Dar",
+        "wickets": 3,
+        "overs": "4.0",
+        "economy": "9.0"
+      },
+      {
+        "name": "Ravi Bishnoi",
+        "wickets": 3,
+        "overs": "5.0",
+        "economy": "8.2"
+      }
+    ]
   },
   "psl": {
     "seriesName": "Pakistan Super League 2026",
@@ -1253,8 +1320,75 @@
         "points": 2
       }
     ],
-    "topBatters": [],
-    "topBowlers": []
+    "topBatters": [
+      {
+        "name": "Devon Conway",
+        "runs": 99,
+        "innings": 3,
+        "average": "33.0",
+        "strikeRate": "141.4"
+      },
+      {
+        "name": "Daryl Mitchell",
+        "runs": 62,
+        "innings": 2,
+        "average": "31.0",
+        "strikeRate": "108.8"
+      },
+      {
+        "name": "Rilee Rossouw",
+        "runs": 53,
+        "innings": 1,
+        "average": "53.0",
+        "strikeRate": "126.2"
+      },
+      {
+        "name": "Haseebullah Khan",
+        "runs": 47,
+        "innings": 2,
+        "average": "23.5",
+        "strikeRate": "90.4"
+      },
+      {
+        "name": "Mohammad Rizwan",
+        "runs": 45,
+        "innings": 2,
+        "average": "22.5",
+        "strikeRate": "115.4"
+      }
+    ],
+    "topBowlers": [
+      {
+        "name": "Shadab Khan",
+        "wickets": 6,
+        "overs": "11.0",
+        "economy": "4.5"
+      },
+      {
+        "name": "Imad Wasim",
+        "wickets": 6,
+        "overs": "11.5",
+        "economy": "5.8"
+      },
+      {
+        "name": "Shaheen Afridi",
+        "wickets": 5,
+        "overs": "7.0",
+        "economy": "5.7"
+      },
+      {
+        "name": "Richard Gleeson",
+        "wickets": 5,
+        "overs": "9.0",
+        "economy": "5.6"
+      },
+      {
+        "name": "Mohammad Amir",
+        "wickets": 4,
+        "overs": "8.0",
+        "economy": "6.5"
+      }
+    ]
   },
   "bbl": {
     "seriesName": "Big Bash League 2025-26",
