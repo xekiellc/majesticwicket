@@ -1,6 +1,140 @@
 {
-  "lastUpdated": "2026-12-04T02:01:08.184Z",
+  "lastUpdated": "2026-12-04T08:01:01.561Z",
   "recentMatches": [
+    {
+      "id": "00d4b802-4616-4a32-9c59-1d0276ffbb81",
+      "name": "Bhutan vs Nepal A, 1st Match, Gelephu Mens T20I Series, 2026",
+      "matchType": "t20",
+      "status": "Nepal A won by 99 runs",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-04",
+      "dateTimeGMT": "2026-12-04T04:00:00",
+      "teams": [
+        "Bhutan",
+        "Nepal A"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bhutan",
+          "shortname": "BHU",
+          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
+        },
+        {
+          "name": "Nepal A",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 183,
+          "w": 3,
+          "o": 20,
+          "inning": "Nepal A Inning 1"
+        },
+        {
+          "r": 84,
+          "w": 10,
+          "o": 15.4,
+          "inning": "Bhutan Inning 1"
+        }
+      ],
+      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "ac44efa3-e65e-4ee6-9e4b-1af7793eb4f0",
+      "name": "Namibia vs Uganda, 2nd Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Uganda need 249 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-04",
+      "dateTimeGMT": "2026-12-04T04:15:00",
+      "teams": [
+        "Namibia",
+        "Uganda"
+      ],
+      "teamInfo": [
+        {
+          "name": "Namibia",
+          "shortname": "NAM",
+          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
+        },
+        {
+          "name": "Uganda",
+          "shortname": "UGA",
+          "img": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 262,
+          "w": 8,
+          "o": 50,
+          "inning": "Namibia Inning 1"
+        },
+        {
+          "r": 14,
+          "w": 2,
+          "o": 6,
+          "inning": "Uganda Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "75a5d0e1-84d2-4610-b26f-3f01bc1820b0",
+      "name": "Nepal vs Italy, 1st Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Italy need 76 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "date": "2026-12-04",
+      "dateTimeGMT": "2026-12-04T04:15:00",
+      "teams": [
+        "Nepal",
+        "Italy"
+      ],
+      "teamInfo": [
+        {
+          "name": "Italy",
+          "shortname": "ITA",
+          "img": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48"
+        },
+        {
+          "name": "Nepal",
+          "shortname": "NEP",
+          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 157,
+          "w": 10,
+          "o": 46.3,
+          "inning": "Nepal Inning 1"
+        },
+        {
+          "r": 82,
+          "w": 3,
+          "o": 19,
+          "inning": "Italy Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
     {
       "id": "af203c06-3bd3-45e2-ad6a-bcb16dfd3b38",
       "name": "Punjab Titans vs Delhi Royals, 1st Match, Super 90 League 2026",
@@ -44,6 +178,36 @@
       "hasSquad": false,
       "matchStarted": true,
       "matchEnded": true
+    },
+    {
+      "id": "b8bef8f1-5791-4fd4-8ceb-bc5ce4fad98e",
+      "name": "South Africa A vs England Lions, 2nd Unofficial ODI, England Lions tour of South Africa, 2026",
+      "status": "South Africa A opt to bowl",
+      "venue": "Boland Park, Paarl",
+      "date": "2026-12-04",
+      "dateTimeGMT": "2026-12-04T08:00:00",
+      "teams": [
+        "South Africa A",
+        "England Lions"
+      ],
+      "teamInfo": [
+        {
+          "name": "England Lions",
+          "shortname": "ENGL",
+          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
+        },
+        {
+          "name": "South Africa A",
+          "shortname": "SA-A",
+          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
+        }
+      ],
+      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
     },
     {
       "id": "9b7bd6b5-5746-4da2-9ea3-4294002e96fe",
@@ -903,186 +1067,6 @@
           "w": 10,
           "o": 19.3,
           "inning": "Netherlands Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "5d855fd8-05b9-4f7f-8c0e-d3f6d5ad7540",
-      "name": "Zimbabwe Women vs Scotland Women, 28th Match, Super Six (B3 v A2), ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Scotland Women won by 74 runs",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-23",
-      "dateTimeGMT": "2026-11-23T09:15:00",
-      "teams": [
-        "Zimbabwe Women",
-        "Scotland Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Scotland Women",
-          "shortname": "SCOW",
-          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
-        },
-        {
-          "name": "Zimbabwe Women",
-          "shortname": "ZIMW",
-          "img": "https://g.cricapi.com/iapi/1141-637877080090615236.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 146,
-          "w": 8,
-          "o": 20,
-          "inning": "scotland women Inning 1"
-        },
-        {
-          "r": 72,
-          "w": 10,
-          "o": 16.2,
-          "inning": "Zimbabwe Women,Scotland Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "dd5a2c21-8582-400f-83d9-69b4cebbd8f5",
-      "name": "Sri Lanka Women vs Pakistan Women, 27th Match, Super Six (A1 v B1), ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Sri Lanka Women won by 4 runs",
-      "venue": "Karwan Cricket Ground, Ajman",
-      "date": "2026-11-23",
-      "dateTimeGMT": "2026-11-23T05:00:00",
-      "teams": [
-        "Sri Lanka Women",
-        "Pakistan Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Pakistan Women",
-          "shortname": "PAKW",
-          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
-        },
-        {
-          "name": "Sri Lanka Women",
-          "shortname": "SLW",
-          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 140,
-          "w": 6,
-          "o": 20,
-          "inning": "sri lanka women Inning 1"
-        },
-        {
-          "r": 136,
-          "w": 9,
-          "o": 20,
-          "inning": "Sri Lanka Women,Pakistan Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "05c61325-eade-4489-8af5-0ce99f56be6b",
-      "name": "Ireland Women vs Zimbabwe Women, 26th Match, Super Six (A3 v B3), ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Ireland Women won by 3 wkts",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-22",
-      "dateTimeGMT": "2026-11-22T09:15:00",
-      "teams": [
-        "Ireland Women",
-        "Zimbabwe Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Ireland Women",
-          "shortname": "IRW",
-          "img": "https://g.cricapi.com/iapi/1420-637926315409640205.png?w=48"
-        },
-        {
-          "name": "Zimbabwe Women",
-          "shortname": "ZIMW",
-          "img": "https://g.cricapi.com/iapi/1141-637877080090615236.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 120,
-          "w": 9,
-          "o": 20,
-          "inning": "zimbabwe women Inning 1"
-        },
-        {
-          "r": 121,
-          "w": 7,
-          "o": 19.4,
-          "inning": "Ireland Women,Zimbabwe Women Inning 1"
-        }
-      ],
-      "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "43bc3831-3f8d-4c84-bd00-839b2b53bc2c",
-      "name": "Pakistan Women vs Scotland Women, 25th Match, Super Six (B1 v A2), ICC Womens Emerging Nations Trophy, 2026",
-      "matchType": "t20",
-      "status": "Pakistan Women won by 9 wkts",
-      "venue": "Seven Districts Ground, Ajman",
-      "date": "2026-11-22",
-      "dateTimeGMT": "2026-11-22T05:00:00",
-      "teams": [
-        "Pakistan Women",
-        "Scotland Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Pakistan Women",
-          "shortname": "PAKW",
-          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
-        },
-        {
-          "name": "Scotland Women",
-          "shortname": "SCOW",
-          "img": "https://g.cricapi.com/iapi/2216-637981637047617665.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 124,
-          "w": 5,
-          "o": 20,
-          "inning": "Scotland Women Inning 1"
-        },
-        {
-          "r": 128,
-          "w": 1,
-          "o": 17.1,
-          "inning": "Pakistan Women Inning 1"
         }
       ],
       "series_id": "267a5b0d-370a-4955-8016-17b8790cc33f",
