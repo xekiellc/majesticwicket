@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-04T14:02:58.634Z",
+  "lastUpdated": "2026-12-04T20:02:56.447Z",
   "recentMatches": [
     {
       "id": "73a10ae8-3d74-4a3d-83f3-c316daecb403",
       "name": "Haryana Warriors vs Delhi Royals, 3rd Match, Super 90 League 2026",
       "matchType": "t20",
-      "status": "Delhi Royals need 58 runs in 9 balls",
+      "status": "Haryana Warriors won by 45 runs",
       "venue": "Gymkhana Club Ground, Nairobi",
       "date": "2026-12-04",
       "dateTimeGMT": "2026-12-04T00:00:00",
@@ -32,9 +32,9 @@
           "inning": "Haryana Warriors Inning 1"
         },
         {
-          "r": 153,
-          "w": 4,
-          "o": 13.3,
+          "r": 165,
+          "w": 5,
+          "o": 15,
           "inning": "Delhi Royals Inning 1"
         }
       ],
@@ -43,7 +43,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "8ab12d68-32ed-4e97-928c-ff8452fafa22",
@@ -314,7 +314,7 @@
     {
       "id": "b8bef8f1-5791-4fd4-8ceb-bc5ce4fad98e",
       "name": "South Africa A vs England Lions, 2nd Unofficial ODI, England Lions tour of South Africa, 2026",
-      "status": "South Africa A need 139 runs",
+      "status": "South Africa A won by 4 wkts",
       "venue": "Boland Park, Paarl",
       "date": "2026-12-04",
       "dateTimeGMT": "2026-12-04T08:00:00",
@@ -342,9 +342,9 @@
           "inning": "England Lions Inning 1"
         },
         {
-          "r": 113,
-          "w": 2,
-          "o": 15,
+          "r": 252,
+          "w": 6,
+          "o": 40,
           "inning": "South Africa A Inning 1"
         }
       ],
@@ -353,13 +353,56 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
+    },
+    {
+      "id": "2fe5f334-ee29-4616-b717-c7698f5b523a",
+      "name": "WB Maa Dugga Warriors vs Delhi Dare Strikers, 37th Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Delhi Dare Strikers won by 2 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-04",
+      "dateTimeGMT": "2026-12-04T15:30:00",
+      "teams": [
+        "WB Maa Dugga Warriors",
+        "Delhi Dare Strikers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi Dare Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Wb Maa Dugga Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 67,
+          "w": 10,
+          "o": 9,
+          "inning": "Delhi Dare Strikers Inning 1"
+        },
+        {
+          "r": 65,
+          "w": 9,
+          "o": 9,
+          "inning": "WB Maa Dugga Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
     },
     {
       "id": "9e4fa9b3-4f06-4cd6-8a83-9010b25d03c4",
       "name": "Gujarat Gladiators vs OD Kalinga Knights, 36th Match, Group C, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "OD Kalinga Knights opt to bat",
+      "status": "Gujarat Gladiators won by 10 wkts",
       "venue": "Acharya Stadium, Bengaluru",
       "date": "2026-12-04",
       "dateTimeGMT": "2026-12-04T13:30:00",
@@ -379,10 +422,16 @@
       ],
       "score": [
         {
-          "r": 21,
-          "w": 3,
-          "o": 4.3,
+          "r": 30,
+          "w": 10,
+          "o": 7.5,
           "inning": "od kalinga knights Inning 1"
+        },
+        {
+          "r": 31,
+          "w": 0,
+          "o": 1.3,
+          "inning": "Gujarat Gladiators,OD Kalinga Knights Inning 1"
         }
       ],
       "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
@@ -390,7 +439,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "8abaf753-64af-4a16-b49d-7f4bce41d0cc",
@@ -995,85 +1044,43 @@
       "matchEnded": true
     },
     {
-      "id": "bb464661-caaf-49e0-aadc-b0f629d5d3b1",
-      "name": "Andaman Admirals vs JK Northern Warriors, 21st Match, Group B, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Andaman Admirals won by 15 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-11-30",
-      "dateTimeGMT": "2026-11-30T15:30:00",
+      "id": "9c40cdbf-6971-4bb3-9154-a94015d582ed",
+      "name": "South Africa A vs England Lions, 1st Unofficial ODI, England Lions tour of South Africa, 2026",
+      "status": "England Lions won by 1 wkt",
+      "venue": "City Oval, Pietermaritzburg",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T08:00:00",
       "teams": [
-        "Andaman Admirals",
-        "JK Northern Warriors"
+        "South Africa A",
+        "England Lions"
       ],
       "teamInfo": [
         {
-          "name": "Andaman Admirals",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "England Lions",
+          "shortname": "ENGL",
+          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
         },
         {
-          "name": "JK Northern Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "South Africa A",
+          "shortname": "SA-A",
+          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
         }
       ],
       "score": [
         {
-          "r": 84,
+          "r": 282,
           "w": 6,
-          "o": 9,
-          "inning": "andaman admirals Inning 1"
+          "o": 50,
+          "inning": "South Africa A Inning 1"
         },
         {
-          "r": 69,
-          "w": 7,
-          "o": 9,
-          "inning": "Andaman Admirals,JK Northern Warriors Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "c18011dd-116f-4dae-81a4-d04c2d5c0599",
-      "name": "Chandigarh Royal Strikers vs Telangana Singhams, 20th Match, Group B, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Telangana Singhams won by 1 wkt",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-11-30",
-      "dateTimeGMT": "2026-11-30T13:30:00",
-      "teams": [
-        "Chandigarh Royal Strikers",
-        "Telangana Singhams"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chandigarh Royal Strikers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Telangana Singhams",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 49,
-          "w": 10,
-          "o": 8.2,
-          "inning": "Chandigarh Royal Strikers Inning 1"
-        },
-        {
-          "r": 50,
+          "r": 283,
           "w": 9,
-          "o": 9,
-          "inning": "Telangana Singhams Inning 1"
+          "o": 49,
+          "inning": "England Lions Inning 1"
         }
       ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
