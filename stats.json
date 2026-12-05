@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T02:02:51.644Z",
+  "lastUpdated": "2026-12-05T08:02:32.351Z",
   "recentMatches": [
     {
       "id": "73a10ae8-3d74-4a3d-83f3-c316daecb403",
@@ -83,6 +83,51 @@
       ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
       "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "dc25443c-c471-4675-907a-7d2ecefa2ce5",
+      "name": "Bahrain vs Bhutan, 3rd Match, Gelephu Mens T20I Series, 2026",
+      "matchType": "t20",
+      "status": "Bahrain won by 8 wkts",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-05",
+      "dateTimeGMT": "2026-12-05T03:30:00",
+      "teams": [
+        "Bahrain",
+        "Bhutan"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bahrain",
+          "shortname": "BHR",
+          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
+        },
+        {
+          "name": "Bhutan",
+          "shortname": "BHU",
+          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 93,
+          "w": 10,
+          "o": 19.1,
+          "inning": "Bhutan Inning 1"
+        },
+        {
+          "r": 96,
+          "w": 2,
+          "o": 14.4,
+          "inning": "Bahrain Inning 1"
+        }
+      ],
+      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
+      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -176,6 +221,96 @@
       "hasSquad": false,
       "matchStarted": true,
       "matchEnded": true
+    },
+    {
+      "id": "576a2223-eb50-4583-b7db-3719bc38c7b5",
+      "name": "Kuwait vs Canada, 4th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Kuwait need 135 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-05",
+      "dateTimeGMT": "2026-12-05T04:15:00",
+      "teams": [
+        "Kuwait",
+        "Canada"
+      ],
+      "teamInfo": [
+        {
+          "name": "Canada",
+          "shortname": "CAN",
+          "img": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=48"
+        },
+        {
+          "name": "Kuwait",
+          "shortname": "KUW",
+          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 172,
+          "w": 10,
+          "o": 48,
+          "inning": "Canada Inning 1"
+        },
+        {
+          "r": 38,
+          "w": 1,
+          "o": 7,
+          "inning": "Kuwait Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "c395d6d0-e219-491b-b168-9692b883829f",
+      "name": "United Arab Emirates vs Jersey, 3rd Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "United Arab Emirates need 17 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "date": "2026-12-05",
+      "dateTimeGMT": "2026-12-05T04:15:00",
+      "teams": [
+        "United Arab Emirates",
+        "Jersey"
+      ],
+      "teamInfo": [
+        {
+          "name": "Jersey",
+          "shortname": "JER",
+          "img": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48"
+        },
+        {
+          "name": "United Arab Emirates",
+          "shortname": "UAE",
+          "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 105,
+          "w": 10,
+          "o": 38.1,
+          "inning": "Jersey Inning 1"
+        },
+        {
+          "r": 89,
+          "w": 1,
+          "o": 15,
+          "inning": "United Arab Emirates Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
     },
     {
       "id": "ac44efa3-e65e-4ee6-9e4b-1af7793eb4f0",
@@ -951,136 +1086,6 @@
         }
       ],
       "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "71e6b61f-e4ab-4550-b0d6-e1683688ce40",
-      "name": "UP Kings vs Andhra Warriors, 23rd Match, Group B, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "UP Kings won by 54 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-01",
-      "dateTimeGMT": "2026-12-01T11:30:00",
-      "teams": [
-        "UP Kings",
-        "Andhra Warriors"
-      ],
-      "teamInfo": [
-        {
-          "name": "Andhra Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Up Kings",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 107,
-          "w": 4,
-          "o": 9,
-          "inning": "up kings Inning 1"
-        },
-        {
-          "r": 53,
-          "w": 9,
-          "o": 9,
-          "inning": "UP Kings,Andhra Warriors Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "85f706bd-9eae-42de-a9f8-8354bde20acc",
-      "name": "Telangana Singhams vs Haryana Phoenix, 22nd Match, Group B, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Telangana Singhams won by 15 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-01",
-      "dateTimeGMT": "2026-12-01T09:30:00",
-      "teams": [
-        "Telangana Singhams",
-        "Haryana Phoenix"
-      ],
-      "teamInfo": [
-        {
-          "name": "Haryana Phoenix",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Telangana Singhams",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 99,
-          "w": 7,
-          "o": 9,
-          "inning": "Telangana Singhams Inning 1"
-        },
-        {
-          "r": 84,
-          "w": 9,
-          "o": 9,
-          "inning": "Haryana Phoenix Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "9c40cdbf-6971-4bb3-9154-a94015d582ed",
-      "name": "South Africa A vs England Lions, 1st Unofficial ODI, England Lions tour of South Africa, 2026",
-      "status": "England Lions won by 1 wkt",
-      "venue": "City Oval, Pietermaritzburg",
-      "date": "2026-12-01",
-      "dateTimeGMT": "2026-12-01T08:00:00",
-      "teams": [
-        "South Africa A",
-        "England Lions"
-      ],
-      "teamInfo": [
-        {
-          "name": "England Lions",
-          "shortname": "ENGL",
-          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
-        },
-        {
-          "name": "South Africa A",
-          "shortname": "SA-A",
-          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 282,
-          "w": 6,
-          "o": 50,
-          "inning": "South Africa A Inning 1"
-        },
-        {
-          "r": 283,
-          "w": 9,
-          "o": 49,
-          "inning": "England Lions Inning 1"
-        }
-      ],
-      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
