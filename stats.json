@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-05T14:03:16.108Z",
+  "lastUpdated": "2026-12-05T20:02:25.670Z",
   "recentMatches": [
     {
       "id": "63bc98f1-734a-4cd2-b4d7-2da5b8ab4544",
       "name": "Meru Thunders vs Punjab Titans, 5th Match, Super 90 League 2026",
       "matchType": "t20",
-      "status": "Meru Thunders need 84 runs in 49 balls",
+      "status": "Punjab Titans won by 1 run",
       "venue": "Gymkhana Club Ground, Nairobi",
       "date": "2026-12-05",
       "dateTimeGMT": "2026-12-05T11:00:00",
@@ -31,9 +31,9 @@
           "inning": "punjab titans Inning 1"
         },
         {
-          "r": 45,
-          "w": 2,
-          "o": 6.5,
+          "r": 127,
+          "w": 6,
+          "o": 15,
           "inning": "Meru Thunders,Punjab Titans Inning 1"
         }
       ],
@@ -42,7 +42,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "8faaa8dc-cfa3-479a-a47b-13bfbe1d8a1c",
@@ -621,10 +621,53 @@
       "matchEnded": true
     },
     {
+      "id": "5cab2235-dc47-40cc-aeac-33261e9a44c9",
+      "name": "Chola Kings Tamilnadu vs Assam Rhinos, 41st Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Chola Kings Tamilnadu won by 4 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-05",
+      "dateTimeGMT": "2026-12-05T15:30:00",
+      "teams": [
+        "Chola Kings Tamilnadu",
+        "Assam Rhinos"
+      ],
+      "teamInfo": [
+        {
+          "name": "Assam Rhinos",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Chola Kings Tamilnadu",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 59,
+          "w": 9,
+          "o": 9,
+          "inning": "Assam Rhinos Inning 1"
+        },
+        {
+          "r": 61,
+          "w": 6,
+          "o": 8.1,
+          "inning": "Chola Kings Tamilnadu Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
       "id": "c98c529a-e2fe-438f-968b-9df54ffa2bab",
       "name": "UP Purvanchal vs OD Kalinga Knights, 40th Match, Group C, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "OD Kalinga Knights opt to bowl",
+      "status": "UP Purvanchal won by 10 runs",
       "venue": "Acharya Stadium, Bengaluru",
       "date": "2026-12-05",
       "dateTimeGMT": "2026-12-05T13:30:00",
@@ -644,10 +687,16 @@
       ],
       "score": [
         {
-          "r": 4,
-          "w": 0,
-          "o": 0.3,
+          "r": 66,
+          "w": 9,
+          "o": 9,
           "inning": "UP Purvanchal Inning 1"
+        },
+        {
+          "r": 56,
+          "w": 8,
+          "o": 9,
+          "inning": "OD Kalinga Knights Inning 1"
         }
       ],
       "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
@@ -655,7 +704,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "e1d31932-ae8c-4b42-863f-99f7040a7fd7",
@@ -1035,49 +1084,6 @@
           "w": 3,
           "o": 8.2,
           "inning": "WB Maa Dugga Warriors Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "d46b5a96-532f-4477-962f-02a6d708ddf2",
-      "name": "Andhra Warriors vs Chandigarh Royal Strikers, 30th Match, Super 16 (B2 V B4), Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Andhra Warriors won by 23 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-03",
-      "dateTimeGMT": "2026-12-03T09:30:00",
-      "teams": [
-        "Andhra Warriors",
-        "Chandigarh Royal Strikers"
-      ],
-      "teamInfo": [
-        {
-          "name": "Andhra Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Chandigarh Royal Strikers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 87,
-          "w": 6,
-          "o": 9,
-          "inning": "Andhra Warriors Inning 1"
-        },
-        {
-          "r": 64,
-          "w": 7,
-          "o": 9,
-          "inning": "Chandigarh Royal Strikers Inning 1"
         }
       ],
       "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
