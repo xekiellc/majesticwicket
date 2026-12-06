@@ -1,6 +1,36 @@
 {
-  "lastUpdated": "2026-12-06T08:00:59.623Z",
+  "lastUpdated": "2026-12-06T14:01:28.595Z",
   "articles": [
+    {
+      "title": "'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth",
+      "url": "https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS",
+      "description": "\"I hope that what everyone comes to enjoy is the cricket,\" Head said about the possibility of Western Australian fans booing the Australians to support their local hero Cameron Bancroft",
+      "publishedAt": "2026-12-06T08:02:54.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Weatherald earns Australia recall after stunning Shield run",
+      "url": "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS",
+      "description": "Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options",
+      "publishedAt": "2026-12-06T07:59:31.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+      "url": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+      "description": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
+      "publishedAt": "2026-12-05T17:53:12.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
     {
       "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
       "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
@@ -12,30 +42,20 @@
       "urlToImage": null
     },
     {
-      "title": "Lyon takes five in push for India but Elliott stars to put WA in control",
-      "url": "https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS",
-      "description": "The WA lower order earned them a handy lean and they took four wickets before the close",
-      "publishedAt": "2026-12-05T07:47:10.000Z",
+      "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
+      "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+      "description": "Najmul Hossain Shanto's century in the chase went in vain as South Africa took a 2-0 lead",
+      "publishedAt": "2026-12-04T20:04:10.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
       "urlToImage": null
     },
     {
-      "title": "Australia's selections for New Zealand make sense, but not all have done",
-      "url": "https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS",
-      "description": "Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows",
-      "publishedAt": "2026-12-05T06:48:24.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
-      "url": "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
-      "description": "Decision to withhold NOCs for eight English players comes after independent legal advice",
-      "publishedAt": "2026-12-04T21:38:25.000Z",
+      "title": "SA recall Pretorius, Bedingham for England Tests; Bavuma, Ngidi also back",
+      "url": "https://www.cricinfo.com/ci/content/story/1565627.html?ex_cid=OTC-RSS",
+      "description": "South Africa will be led by regular captain Temba Bavuma, who was forced out of their most recent fixture against Bangladesh with a calf strain",
+      "publishedAt": "2026-12-04T10:34:29.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -62,16 +82,6 @@
       "urlToImage": null
     },
     {
-      "title": "Magnificent Marsh towers above all as Australia seal consolation win",
-      "url": "https://www.cricinfo.com/ci/content/story/1565481.html?ex_cid=OTC-RSS",
-      "description": "Dramatic England collapse allows hosts to salvage 3-2 scoreline in final T20I",
-      "publishedAt": "2026-12-02T12:19:10.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
       "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
       "url": "https://www.cricinfo.com/ci/content/story/1564893.html?ex_cid=OTC-RSS",
       "description": "While South Africa are comfortably placed at the top, Australia, New Zealand and India have series against one another in the next few months",
@@ -92,72 +102,62 @@
       "urlToImage": null
     },
     {
-      "title": "Life after Lyon: Australia's spin bowling future",
-      "url": "https://www.cricinfo.com/ci/content/story/1564705.html?ex_cid=OTC-RSS",
-      "description": "Corey Rocchiccioli will get the first chance this season but a number of spinners will travel to India in January",
-      "publishedAt": "2026-11-30T02:55:10.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "'Focus on playing as a batter': Rohit Sharma's advice to Harmanpreet Kaur ahead of inaugural Women's Champions Trophy",
-      "url": "https://www.crictracker.com/cricket-news/focus-on-playing-as-a-batter-rohit-sharmas-advice-to-harmanpreet-kaur-ahead-of-inaugural-womens-champions-trophy-0513/",
-      "description": "Rohit Sharma shares his experience of stepping down from captaincy and encourages Harmanpreet Kaur to concentrate on controllable factors as India prepares for the inaugural Women's Champions Trophy.",
-      "publishedAt": "2026-12-06T07:44:22.000Z",
+      "title": "Erin Burns announces WBBL retirement after 2026 final",
+      "url": "https://www.crictracker.com/cricket-news/erin-burns-announces-wbbl-retirement-after-2026-final/",
+      "description": "Sydney Sixers all-rounder Erin Burns, aged 38, has ended her 138-match Women's Big Bash League career after the December 5 final at North Sydney Oval, where Perth Scorchers won by one wicket.",
+      "publishedAt": "2026-12-06T13:41:48.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "Sophie Devine announces WBBL retirement after final defeat against Sixers",
-      "url": "https://www.crictracker.com/cricket-news/sophie-devine-announces-wbbl-retirement-after-final-defeat-against-sixers-9712/",
-      "description": "The New Zealander, aged 37, shared the news with her Perth Scorchers teammates in an emotional address at North Sydney Oval on December 5, 2026.",
-      "publishedAt": "2026-12-06T07:43:32.000Z",
+      "title": "Tristan Stubbs surpasses David Miller to create new South African ODI record",
+      "url": "https://www.crictracker.com/cricket-news/tristan-stubbs-surpasses-david-miller-to-create-new-south-african-odi-record-0391/",
+      "description": "The 25-year-old's second ODI century at Gqeberha surpassed David Miller's long-standing record and powered South Africa to a 123-run victory and an unassailable 2-0 series lead.",
+      "publishedAt": "2026-12-06T13:09:42.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "\"Nothing can compare to that night\" - Travis Head ranks 2023 WC final ton against India as his no. 1 career moment",
-      "url": "https://www.crictracker.com/cricket-news/nothing-can-compare-to-that-night-travis-head-ranks-2023-wc-final-ton-against-india-as-his-no-1-career-moment-2606/",
-      "description": "Travis Head has named his 137 in the 2023 ODI World Cup final at Ahmedabad's Narendra Modi Stadium as the single greatest moment of his career.",
-      "publishedAt": "2026-12-06T07:06:49.000Z",
+      "title": "Nathan Lyon's 2017 relationship controversy left Australian teammates feeling 'betrayed', reveals Khawaja",
+      "url": "https://www.crictracker.com/cricket-news/nathan-lyons-2017-relationship-controversy-left-australian-teammates-feeling-betrayed-reveals-khawaja-7742/",
+      "description": "Usman Khawaja's autobiography Sabr discloses how Nathan Lyon's relationship situation during the 2017-18 Ashes created tension among Australian players and their partners.",
+      "publishedAt": "2026-12-06T12:32:44.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "'Apologise or resign': Javed Akhtar demands Gautam Gambhir step down over Gavaskar remarks",
-      "url": "https://www.crictracker.com/cricket-news/apologise-or-resign-javed-akhtar-demands-gautam-gambhir-step-down-over-gavaskar-remarks-3856/",
-      "description": "Lyricist Javed Akhtar has demanded India head coach Gautam Gambhir either apologise or resign following comments widely interpreted as targeting Sunil Gavaskar and other commentators.",
-      "publishedAt": "2026-12-06T06:16:59.000Z",
+      "title": "England speedster Josh Tongue ruled out of South Africa tour with toe injury",
+      "url": "https://www.crictracker.com/cricket-news/england-speedster-josh-tongue-ruled-out-of-south-africa-tour-with-toe-injury/",
+      "description": "The England seamer will miss the entire three-Test series and three ODIs after sustaining a left big toe injury during Pakistan's one-day tri-series in October.",
+      "publishedAt": "2026-12-06T10:45:26.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "Vinod Kambli hospitalised at Jupiter Hospital Thane with blood clot in brain",
-      "url": "https://www.crictracker.com/cricket-news/vinod-kambli-hospitalised-at-jupiter-hospital-thane-with-blood-clot-in-brain/",
-      "description": "The 54-year-old former India left-handed batter was admitted to Jupiter Hospital in Thane on the night of December 3, 2026, after a blood clot was detected in his brain.",
-      "publishedAt": "2026-12-05T17:00:45.000Z",
+      "title": "Jake Weatherald recalled to Australia squad for Perth Test against New Zealand",
+      "url": "https://www.crictracker.com/cricket-news/jake-weatherald-recalled-to-australia-squad-for-perth-test-against-new-zealand-1916/",
+      "description": "The 32-year-old South Australia opener earns a recall as the 14th member of Australia's squad for the first Test against New Zealand at Perth, beginning December 9.",
+      "publishedAt": "2026-12-06T08:12:43.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "Vaibhav Sooryavanshi set to taste captaincy in List A cricket during Vijay Hazare Trophy",
-      "url": "https://www.crictracker.com/cricket-news/vaibhav-sooryavanshi-set-to-taste-captaincy-in-list-a-cricket-during-vijay-hazare-trophy/",
-      "description": "The 15-year-old opener is in line to skipper Bihar in their List A fixtures against Tamil Nadu and Baroda, adding another captaincy milestone to a remarkable early career.",
-      "publishedAt": "2026-12-05T15:20:00.000Z",
+      "title": "Highlights: Royal Challengers Bengaluru vs Gujarat Titans | Final | TATA IPL 2026 - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazMwV0lObFpLSzZaSXl6d1hwYkFsZ251QW9Rb3R0cjEwUzhISUlZMTB2SmJUX1pWU01QSmpsSl9FcE1JM2V6NHV6SlpZVm9KOTJZS001OUM3V1g1dnB0UHhyQW91WnZWemZ5NGF3c1FSRzllYWxuR3d3ZFk3SFNaRjdZWnZTcVVxQVhYZU5SSkdPV0R4TUE4Snd3?oc=5",
+      "description": "Highlights: Royal Challengers Bengaluru vs Gujarat Titans | Final | TATA IPL 2026&nbsp;&nbsp;Cricbuzz",
+      "publishedAt": "2026-12-06T10:04:08.000Z",
       "source": {
-        "name": "CricTracker"
+        "name": "Google News"
       },
       "urlToImage": null
     },
@@ -172,110 +172,30 @@
       "urlToImage": null
     },
     {
-      "title": "Stubbs, Pretorius tons power South Africa to series win over Bangladesh - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmJpVjd5TTVfaVFHZDBXVjVNakdSNVI5NTZKc0hUWjdZdzRiNEpUWmJDcXVOS0VoVTRreXE5RWc3Q3M4ZmpGaWtFSHk3TFR1M3IxeG5RMzZkckpFcTY3Vnl4WXhYNFFpTWx5VElvNl9rZFpTQkk4bmd5emZaRVlmSWQ4SGdudjUxU0E4c1RsUEZBRjQ5TnhoalVocHJPVFZrdnhNeFhLSnFKSWJCSkdLdlZhazNETHdqc3c?oc=5",
-      "description": "Stubbs, Pretorius tons power South Africa to series win over Bangladesh&nbsp;&nbsp;Reuters",
-      "publishedAt": "2026-12-04T21:08:40.000Z",
+      "title": "Pretorius, Ngidi named in South Africa squad for England Tests - Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0ZHMHFLWkd5dlBSMGd4bW1NUVVWSzlSRkw4RDBCNWsycUI1OGRmTE5QempFRms5NzVjME1ja2FfWS1OUW1GS2VXVW9WX2ZqdWFrX2dDckttMHlWSXUtX20yRjBvUW9SUlpkeThkZGp5ZWNWbWRmMmdsZmllUmNOWVNyNUEwTUh1eTA2UW1rZlA5QnF1VmZsYmFjem5ZZXFnZlQtdV9VUFpUS3RlMGZ2dTVhRkJGbkpNVHc?oc=5",
+      "description": "Pretorius, Ngidi named in South Africa squad for England Tests&nbsp;&nbsp;Cricbuzz",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "England step up Ashes preparation with Bengaluru training camp - ICC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmp6clREWGlYbDlfZ2hiV3ZOd2N5SUxILUxjZ0hYX1daMVMzVVBLdkdkN0hvWHUwUS14ai0wemNNRXRqUDJYVUVDYW4wRTFpMjYtWE1rOVhscG93RmhhR0pLbDA0dFgya3MteGNpd3RrSHFhOTdhRFBHZjFzRGUzOXV0cG5ub0hzMGVxSTBvNzdKTHZjTjFGVkt5NA?oc=5",
-      "description": "England step up Ashes preparation with Bengaluru training camp&nbsp;&nbsp;ICC",
-      "publishedAt": "2026-12-04T00:43:34.000Z",
+      "title": "The Hundred confirms 2027 dates and move to semi-finals - England and Wales Cricket Board (ECB)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFJNYlZKeC1wZkJheGZ2VUdBTEhteF9qX1BmYm55Ml9GX2R0R0s5cjU2eG41ekc4Q01hNDBRVF9WTEw2ejVoNGZUcERQRll5cURkdERqdGQwQTNaWW05ZE85OVB1RFltUlVheWstRDZmN04zTUtZQXdEQlJvcUpRZFl3VnJZYmhCSWJmRDRsNk16aEk?oc=5",
+      "description": "The Hundred confirms 2027 dates and move to semi-finals&nbsp;&nbsp;England and Wales Cricket Board (ECB)",
+      "publishedAt": "2026-12-02T10:38:59.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTnctRTU5VmhSLU91bWtnRUU3ZkVrcG5ieTl2WTVwZU9aVUUtckRlcklULVdKT1FrQnUzX001by1oS0w1cFV2R05Za3JmUG1LcWl0VU5XXzU5YVlxT1M4VWltcmxOOXBfQzRfRHhuLURGTlVoRkszMXVYSGFGOElkd1EzMzc3TVFoaTJ6ejNWWmIyaktjNjBtX1VNUlpINjU1alJzWFA0NklDVTNTb1dWcmdGMlR5bm11dHB0N1p1UW5vMU54UlZYMTAyVXBKZUdfOW9HR1l0TnBrOWNZRHNBTmQ5Z1NHTDlpd1dzZnlnOWlwNHRudWfSAfsBQVVfeXFMTTRqZC04ekNTR21NV2VpT2Nwem1CUVJMR3ZsX1RKOTctb2c5UG1JOWtjSW9FanF4RzREdWE0Y2p0TTB4ZzNnMUpFbGZnVGNscTFYLXBvSHRBbG1ZZGhVMng5RzFTeDlBRW9Sa0twc3BtRnBiY2M0d21jWVFoRlJLaGpfQWduZ2ZrcGtmUnJaZmdBdnktX01yODh0SlNHaUdtQWpXNXJBRzh0bTY0UHJCMk1aTUlMME1TNVlBWHR2T1ZqX3c1U1BKRDRJcWxlOGcwaFZKcGMyenpEVlcwU204UHRBUFhXclN0cUJyQjhNQ2RKYlVUT3U4VF9JYlE?oc=5",
-      "description": "Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club&nbsp;&nbsp;The Times of India",
-      "publishedAt": "2026-12-05T02:28:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "'I don't think he should have retired': Travis Head makes big Virat Kohli admission ahead of BGT - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmF4a2xkYXMxYXEwYjhMRTBEQW1tV2V2cVVwb3hzaHdSX2c5TTdIS1k0a1VCT0hXVVVORnc3ZVBZTkt3M21qSHFpRUlvUDZpTnJ2ejZvd1JpS0VKMktmN3RIVi1JQ0xvS1A2ZENITDEyV09CN1BycEpRVHZGeV9nQUJESnljVWFXSkNfZktlWnY?oc=5",
-      "description": "'I don't think he should have retired': Travis Head makes big Virat Kohli admission ahead of BGT&nbsp;&nbsp;Yahoo Sports",
-      "publishedAt": "2026-12-04T12:46:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Not Kohli, not Gambhir's man: Can Shubman Gill captain India his way? - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSDU5M2R3S3JwUjRwWVdZZi12N1UxeklVaU9hM2xMTV8tVXllZ2g2dHl4YTB0RmtKdkRjNEg2RWJEWFNfR1hqQ0ltRzNYVEdIWWZZOFBKcDI1cndOUnRwUWR0dDRtWWtBXzQ2WGpra2x6bS1BTnhQS0hxWGppa1BRZjhtbVpVS2wwWkJYYzJfZjFPNGl4cnpVM2hVUVRHX2Njcm80eEs0SUNLQVgtQlRIM1RZb3hYMWwwODVsMzR5c3l6OWE3Vnhvd3p2T05zekEzdG5QcjZNcGNrd9IB3wFBVV95cUxPWVZ5YmNiOUd1MTJfN1k5QWM4Vkc0ZlIzc3dNNzJwRHZiZE5lcmNEczJZV3ZwRWN3Q3VMb2QyWUtod0lKZ1BKRGlVeEd1b3c5dk5SNUxzUFFua3ZjY1JaekRrYWJWUDd6dFRsWGVuNTJJUmxaNEVROEJpM2xHQ2hEYi04MU9ybzZmTDhtSEtueU1rQTZ2SEFjMExTNU85OVk4UFhqS3A0WERjUTU4d2oxblNHeWc1NnN0dTgwam1yeHkzMWxDWE5wNHZER1diX3E3eFFEQVkyY2tTWlFweHhZ?oc=5",
-      "description": "Not Kohli, not Gambhir's man: Can Shubman Gill captain India his way?&nbsp;&nbsp;India Today",
-      "publishedAt": "2026-12-06T04:04:37.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Stokes urges Australia captain Cummins to ride out Sandpapergate storm - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRnpHMGtwbjEzYmU0akNwb2RRZGRoSzhKOWxXRnk2X0VobWRKSExuRjBjd3k5ZlVpX2ItNC1mb21wZTl4VVk1MDNYVFE4b0RodVBPQ2w3NENSWl95UFJxRU9ubW5OVERYNkFpb1pDM3F3WHhHQ0RYZTJucldMVGFSS0M5WVVlNDJ6WmdHYXh2VmJ4S0NkOVlINnlvNm12UGhZaTVXNWVoYWN4aU0xSmdlcnJoLWlHUExNeHc?oc=5",
-      "description": "Stokes urges Australia captain Cummins to ride out Sandpapergate storm&nbsp;&nbsp;Reuters",
-      "publishedAt": "2026-12-03T06:52:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "'I think he would get a louder scream than Jesus Christ': Ben Stokes in awe of 'Thala' Dhoni - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTgtblpXd0M4VWNMNU5FUUk3OUNYN0o1REk0MjBsSlhkb29SdklheTFHSzVnZWRtMmNpV3FJYnkxNnBLVi1mU2YwMHI0S3F0N2kxY0xLYVFtaDA2MTNjalJNTC1tUVpiTXI0ZU9sYzAzQW9GbldKc2piNGZlZl9vRlZGQ1JBM3JtZ2puS0xSbkZBcGc1WUhWaWxJWHdjNmhuanRBRTJEWTJpbDc5TElCemVlSlhVb01jQTJrbA?oc=5",
-      "description": "'I think he would get a louder scream than Jesus Christ': Ben Stokes in awe of 'Thala' Dhoni&nbsp;&nbsp;Deccan Herald",
-      "publishedAt": "2026-12-03T11:17:39.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "IPL 2027 Auction: Ben Stokes, Deepak Chahar, Rachin Ravindra Among 25 Players In Marquee Rs 2 Crore Bracket - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1pJZjZlTzdybkw5ZHhqRDVfTXh4dlNfb2J4SUtwWUdQaWhIYi1wRF9FNjRlRWVLU1ZTWEw5OHJ6MTdidF8yNWhXTUhhVlZOU2VNNWZ6d2lZaHJzdS03alpCUHk1SkxXREM2aERoMmd3NWxYNmZWZ3hWdlFoNlh3N2thOUZZMDZvT19oRlljaEZ3ajVOSkhHLW9ydDlSRkhSZEhYSHlWX2tzT2ZhMEJHeGFkbFF1QzFYTkZaSU02blZIN3kwaEVKTkVyc1Zoc0w1NGw0ZElVNlJ6WXFZU3c5VHpTajJxQmd2aGZRdkgxMUZ5NE5xbGVMTkFCVHNqV1Q1N3hXUNIBhwJBVV95cUxOdlZTSWdfZHFULWRweUwycUJHSVhHbm1kWmxaajZiQ3JGMDB4bUphaGI5bUxGLUVjS0pTSDZJOGZ5dnJQOXZsckFOTXZzMWlxaTB2b1JjbmMzRmE3M1lFMlJMRmkwUk9Mb2ExWjFLejFmQ0dsLXl1U0h4YTZ3bG9XeG11ZnJVXzhpbE45U1BPSDJXLWFXUm1tZGdKU3gtYy1KM1Y0d0FESE0wQUJzU0VKaVlIV3BIcUlyRjBuVDc0c280R0w5VnNpRmdFaU9SV2UtWTFhZW9pN1JzUklRQXp6UUJrOWJYTU93QjN4ajlpQWJzdXFmTnc2OGthN05GbTNMaWh4ejhlQQ?oc=5",
-      "description": "IPL 2027 Auction: Ben Stokes, Deepak Chahar, Rachin Ravindra Among 25 Players In Marquee Rs 2 Crore Bracket&nbsp;&nbsp;Rediff.com",
-      "publishedAt": "2026-12-03T16:19:35.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Ben Stokes rules out England Test comeback, fears back injury - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT19SOGE4VUxzdjZlN0kzR09XLWJiXzF5V1B5OHpTZGtBM0UzVWVYRFJKYlFaeE9GTnVWYlFNLVVUQ3RMalYzOEZCRlZBZkY3X1p4MjNQcGRsTHNueGtROEEtUWJybTRzWEVqQlMwNWlNRm1xWFZqRTNGTFNZWl9NLW9hMzYtMEluZV9rN0tZWEhKQmJoWWZSX2oyOUJ3TUxPRXRwZHRobTdxZVHSAb4BQVVfeXFMTzJBalZnX0pERkE0bDRSVnUxU2UxcGxORmJBOUNSejh3VlJnTW1FcEhOeWNEeElOM09Ua3BzbVh0U2k2SjdFaVJZRFk0QzE5OTR2eWcxY3c1TmN3YWI2NzlBVUw3YmdMLU9rdGdGaGFVRnp3elFZa0R1SFdrNEVFUGY4M0lFY2xQMDdaTjZMcFl4ZmVkbzRON3BZakdpeUpKZGVxb1BxeGY4VXUtYk93RTZINzNqSkFLQ1Q4elRYUQ?oc=5",
-      "description": "Ben Stokes rules out England Test comeback, fears back injury&nbsp;&nbsp;Gulf News",
-      "publishedAt": "2026-12-03T08:24:38.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "No scores to settle: Inside Stokes' fresh start with Strikers - cricket.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2FmOXMySm1makkyYVNmcWRPMkg1TDVYUW0wb29XdGNabHduRUhaVUJydHJHUFNhZ05fMTljbDRUdnFhSWMxZzZnQ29lNEwzTFdIVVJKb1FIY2dyUHVOczZCM3NfQk5UcnJPS196WUl3UGExeU5KSFpkY3NJU1ZKZW1TVGtqTk5PY3IxZ3psOHp2WXFLNDFRaEs2LVE3RzE0TzdBTVNGcjJBV3p4U3lycVlELVUtbi1FYXBCSGdmZTk2aVJxR001dW5DLXh1aDN5WWN4YUlLU19CQQ?oc=5",
-      "description": "No scores to settle: Inside Stokes' fresh start with Strikers&nbsp;&nbsp;cricket.com.au",
-      "publishedAt": "2026-12-04T04:47:13.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "IPL 2027 Auction: Ben Stokes, Aaryavir Sehwag Among Short-Listed 282 Players - NDTV Sports",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTFOTTJxRGxBV3Ria3c4YmQ5bmhJVzVWY1BMQjQwMDVlX2dyLUhRSFM0SE1POUZXOGFySHZ5RmpkM2F6OWtnMFZ0eExhczVINjNIdVpnbmU2MDJaNVZ1TFZ1ejctTlBZY2dZNzJaWWJsX2RfLTNHS013RFVLalhES0lvTE1pTHluWkFPX3JDWGdRd3l0VHdIdXpCQU0yQmhXMzZ4U0hTSktQUVJlSGU4b1g1eExvQQ?oc=5",
-      "description": "IPL 2027 Auction: Ben Stokes, Aaryavir Sehwag Among Short-Listed 282 Players&nbsp;&nbsp;NDTV Sports",
-      "publishedAt": "2026-12-03T16:58:16.000Z",
+      "title": "Tickets go live for ICC Women’s Champions Trophy 2027 - ICC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUNRZTVXSDRuVFZPY1hwTEkzOXVOZm04dEpnMGpFYTRYSWZjTkFCdHp3RWE2aXYwaE05V2MxRlg3MjFjQkRXYkJIRlF4TlJKQVRXYzV6bjJndEVKQWF5MTNkN1l4eFZ3QnE4ai0wVDMyRnRwUmhKdkJTZF95enJPZC1RVEdXd2JTQkJ1THNlSzBoOVdVUF94LQ?oc=5",
+      "description": "Tickets go live for ICC Women’s Champions Trophy 2027&nbsp;&nbsp;ICC",
+      "publishedAt": "2026-12-05T05:11:47.000Z",
       "source": {
         "name": "Google News"
       },
@@ -283,36 +203,6 @@
     }
   ],
   "culture": [
-    {
-      "title": "Twenty20 cricket | Rules, History, World Cup, 2026, Scores, Matches, Highlights, Rankings, Schedule, & Facts - Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Odk91S3pNRGZOaml6OS16elJSRHhxMkxaZ09ERmFveVNnU2FuNmRaSGk4OVZvSGdFb1hveG1DRGZWZi1XQzVxNUdlV08tLXRDS2Q5U1docjJKWHY4b0c4?oc=5",
-      "description": "Twenty20 cricket | Rules, History, World Cup, 2026, Scores, Matches, Highlights, Rankings, Schedule, & Facts&nbsp;&nbsp;Britannica",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "A beginner's guide to Sandpapergate and the ongoing fallout - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3lPbDB6T3JKc3ZfLXBmdzRpUUVVS1MyaUJpcXdRSTFYT095ZGJZOE9PXzEzd1ZGT25HVFNDTFJudEdlN1lzQ044dDAyWW8zZ3RPcU1kOGl6SG44QWEtOGtNUHVJbnhmUWxCUVNmbkNnRDRjQ1B5azlSNjE2TWdvV1pfTE1sSTJCUjJPSXNn?oc=5",
-      "description": "A beginner's guide to Sandpapergate and the ongoing fallout&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
-      "publishedAt": "2026-11-21T08:00:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Cricket World Cup | Schedule, Matches, Winners, Women’s Edition, & Facts - Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51MXFtQ0xFbEJ5WFExU1Zqd0hqa3Y4bjZ6d19LdUE2cy03X0VYR3h2NkdXME1MYXFZMW1BRDduZnQ2VTAxOFV3ZG1VMEtNdkRrSzRRUHJMeU5qa2pRd0g4OA?oc=5",
-      "description": "Cricket World Cup | Schedule, Matches, Winners, Women’s Edition, & Facts&nbsp;&nbsp;Britannica",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
     {
       "title": "All 28 sixes as Sooryavanshi obliterates records - Fox Sports",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSVJibTF6eENKUk9tS01kaEMxMVFDRmdlSDJuWDRTaGVpMXctT3RFd1djVEVqaDJfR1hOd0QwVGR1aE5ZZW9FWEVac1g2NTM3b0Ryekp5QjA1V1hrZFpVYmszSFU3Q1M2Z1lVWXg2ZFo4Q0M4c21RZUE4TTE4T1Jjb3hpc2NtMlhjbG9wUTVLN1Ezc2J5OU5JTnNrek1QXzZ1SktCYmZtTDdhc19fekxnaGo3WjVjaUxuN2ZTMzlndw?oc=5",
