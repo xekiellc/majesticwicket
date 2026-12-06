@@ -1,6 +1,90 @@
 {
-  "lastUpdated": "2026-12-06T02:01:07.326Z",
+  "lastUpdated": "2026-12-06T08:00:59.623Z",
   "recentMatches": [
+    {
+      "id": "26c90ef7-0584-4739-bed7-9047b6084b3d",
+      "name": "Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Innings Break",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-06",
+      "dateTimeGMT": "2026-12-06T03:15:00",
+      "teams": [
+        "Italy",
+        "Namibia"
+      ],
+      "teamInfo": [
+        {
+          "name": "Italy",
+          "shortname": "ITA",
+          "img": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48"
+        },
+        {
+          "name": "Namibia",
+          "shortname": "NAM",
+          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 271,
+          "w": 4,
+          "o": 47,
+          "inning": "Namibia Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "0f28e951-2b1c-4900-aadd-dab6b9fa1ec2",
+      "name": "Nepal vs Uganda, 5th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Uganda need 163 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "date": "2026-12-06",
+      "dateTimeGMT": "2026-12-06T03:15:00",
+      "teams": [
+        "Nepal",
+        "Uganda"
+      ],
+      "teamInfo": [
+        {
+          "name": "Nepal",
+          "shortname": "NEP",
+          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+        },
+        {
+          "name": "Uganda",
+          "shortname": "UGA",
+          "img": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 209,
+          "w": 10,
+          "o": 47.3,
+          "inning": "Nepal Inning 1"
+        },
+        {
+          "r": 47,
+          "w": 1,
+          "o": 11.3,
+          "inning": "Uganda Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
     {
       "id": "63bc98f1-734a-4cd2-b4d7-2da5b8ab4544",
       "name": "Meru Thunders vs Punjab Titans, 5th Match, Super 90 League 2026",
@@ -998,92 +1082,6 @@
           "w": 7,
           "o": 8.5,
           "inning": "UP Purvanchal,Himachal Titans Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "1498f760-0f02-44e7-bb1a-3716786b48df",
-      "name": "Gujarat Gladiators vs Assam Rhinos, 32nd Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Gujarat Gladiators won by 10 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-03",
-      "dateTimeGMT": "2026-12-03T13:30:00",
-      "teams": [
-        "Gujarat Gladiators",
-        "Assam Rhinos"
-      ],
-      "teamInfo": [
-        {
-          "name": "Assam Rhinos",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Gujarat Gladiators",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 33,
-          "w": 8,
-          "o": 9,
-          "inning": "Assam Rhinos Inning 1"
-        },
-        {
-          "r": 36,
-          "w": 0,
-          "o": 2,
-          "inning": "Gujarat Gladiators Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "ec3e59b2-a50b-4557-9df0-f9a1a88807de",
-      "name": "WB Maa Dugga Warriors vs OD Kalinga Knights, 31st Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "OD Kalinga Knights won by 7 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-03",
-      "dateTimeGMT": "2026-12-03T11:30:00",
-      "teams": [
-        "WB Maa Dugga Warriors",
-        "OD Kalinga Knights"
-      ],
-      "teamInfo": [
-        {
-          "name": "Od Kalinga Knights",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Wb Maa Dugga Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 97,
-          "w": 5,
-          "o": 9,
-          "inning": "OD Kalinga Knights Inning 1"
-        },
-        {
-          "r": 99,
-          "w": 3,
-          "o": 8.2,
-          "inning": "WB Maa Dugga Warriors Inning 1"
         }
       ],
       "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
