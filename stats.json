@@ -1,6 +1,96 @@
 {
-  "lastUpdated": "2026-12-07T02:02:52.403Z",
+  "lastUpdated": "2026-12-07T08:02:50.007Z",
   "recentMatches": [
+    {
+      "id": "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340",
+      "name": "Kuwait vs Jersey, 7th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Jersey need 140 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "date": "2026-12-07",
+      "dateTimeGMT": "2026-12-07T03:15:00",
+      "teams": [
+        "Kuwait",
+        "Jersey"
+      ],
+      "teamInfo": [
+        {
+          "name": "Jersey",
+          "shortname": "JER",
+          "img": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48"
+        },
+        {
+          "name": "Kuwait",
+          "shortname": "KUW",
+          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 175,
+          "w": 7,
+          "o": 50,
+          "inning": "kuwait Inning 1"
+        },
+        {
+          "r": 36,
+          "w": 2,
+          "o": 8,
+          "inning": "Kuwait,Jersey Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "d50ffc7b-945b-4d2e-84e3-8d8d1a8fee0b",
+      "name": "Canada vs United Arab Emirates, 8th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Canada need 210 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-07",
+      "dateTimeGMT": "2026-12-07T03:15:00",
+      "teams": [
+        "Canada",
+        "United Arab Emirates"
+      ],
+      "teamInfo": [
+        {
+          "name": "Canada",
+          "shortname": "CAN",
+          "img": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=48"
+        },
+        {
+          "name": "United Arab Emirates",
+          "shortname": "UAE",
+          "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 219,
+          "w": 10,
+          "o": 48.4,
+          "inning": "United Arab Emirates Inning 1"
+        },
+        {
+          "r": 10,
+          "w": 0,
+          "o": 4.2,
+          "inning": "Canada Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
     {
       "id": "26c90ef7-0584-4739-bed7-9047b6084b3d",
       "name": "Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026",
@@ -344,6 +434,51 @@
         }
       ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "0ab5503a-f88f-4a4d-9584-65ba4aafb875",
+      "name": "Bahrain vs Maldives, 5th Match, Gelephu Mens T20I Series, 2026",
+      "matchType": "t20",
+      "status": "Bahrain won by 10 wkts  -  9 over game due to wet outfield",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-07",
+      "dateTimeGMT": "2026-12-07T03:30:00",
+      "teams": [
+        "Bahrain",
+        "Maldives"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bahrain",
+          "shortname": "BHR",
+          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
+        },
+        {
+          "name": "Maldives",
+          "shortname": "MDV",
+          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 44,
+          "w": 5,
+          "o": 9,
+          "inning": "maldives Inning 1"
+        },
+        {
+          "r": 47,
+          "w": 0,
+          "o": 4,
+          "inning": "Bahrain,Maldives Inning 1"
+        }
+      ],
+      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -957,135 +1092,6 @@
         },
         {
           "r": 78,
-          "w": 8,
-          "o": 9,
-          "inning": "OD Kalinga Knights Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "32b048a7-18ba-4b88-bab7-53dd0354afc7",
-      "name": "Delhi Dare Strikers vs Himachal Titans, 42nd Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Himachal Titans won by 9 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-06",
-      "dateTimeGMT": "2026-12-06T09:30:00",
-      "teams": [
-        "Delhi Dare Strikers",
-        "Himachal Titans"
-      ],
-      "teamInfo": [
-        {
-          "name": "Delhi Dare Strikers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Himachal Titans",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 70,
-          "w": 9,
-          "o": 9,
-          "inning": "himachal titans Inning 1"
-        },
-        {
-          "r": 61,
-          "w": 10,
-          "o": 8.5,
-          "inning": "Delhi Dare Strikers,Himachal Titans Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "5cab2235-dc47-40cc-aeac-33261e9a44c9",
-      "name": "Chola Kings Tamilnadu vs Assam Rhinos, 41st Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Chola Kings Tamilnadu won by 4 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T15:30:00",
-      "teams": [
-        "Chola Kings Tamilnadu",
-        "Assam Rhinos"
-      ],
-      "teamInfo": [
-        {
-          "name": "Assam Rhinos",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Chola Kings Tamilnadu",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 59,
-          "w": 9,
-          "o": 9,
-          "inning": "Assam Rhinos Inning 1"
-        },
-        {
-          "r": 61,
-          "w": 6,
-          "o": 8.1,
-          "inning": "Chola Kings Tamilnadu Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "c98c529a-e2fe-438f-968b-9df54ffa2bab",
-      "name": "UP Purvanchal vs OD Kalinga Knights, 40th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "UP Purvanchal won by 10 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T13:30:00",
-      "teams": [
-        "UP Purvanchal",
-        "OD Kalinga Knights"
-      ],
-      "teamInfo": [
-        {
-          "name": "Od Kalinga Knights",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Up Purvanchal",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 66,
-          "w": 9,
-          "o": 9,
-          "inning": "UP Purvanchal Inning 1"
-        },
-        {
-          "r": 56,
           "w": 8,
           "o": 9,
           "inning": "OD Kalinga Knights Inning 1"
