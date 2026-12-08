@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:01:04.162Z",
+  "lastUpdated": "2026-12-08T14:01:24.802Z",
   "recentMatches": [
     {
       "id": "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340",
@@ -175,6 +175,93 @@
         }
       ],
       "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "990e1d7d-6e1d-4a1e-8e48-3c7e101476bd",
+      "name": "London Giants vs Delhi Royals, 11th Match, Super 90 League 2026",
+      "matchType": "t20",
+      "status": "Delhi Royals won by 8 wkts",
+      "venue": "Gymkhana Club Ground, Nairobi",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T11:00:00",
+      "teams": [
+        "London Giants",
+        "Delhi Royals"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi Royals",
+          "shortname": "DR",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "London Giants",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 97,
+          "w": 10,
+          "o": 15,
+          "inning": "london giants Inning 1"
+        },
+        {
+          "r": 100,
+          "w": 2,
+          "o": 12,
+          "inning": "London Giants,Delhi Royals Inning 1"
+        }
+      ],
+      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "a0820613-5290-47ad-8c0d-1e8d6ab25d19",
+      "name": "Nairobi Lions vs Meru Thunders, 10th Match, Super 90 League 2026",
+      "matchType": "t20",
+      "status": "Nairobi Lions won by 6 wkts",
+      "venue": "Gymkhana Club Ground, Nairobi",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T08:00:00",
+      "teams": [
+        "Nairobi Lions",
+        "Meru Thunders"
+      ],
+      "teamInfo": [
+        {
+          "name": "Meru Thunders",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Nairobi Lions",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 160,
+          "w": 5,
+          "o": 15,
+          "inning": "Meru Thunders Inning 1"
+        },
+        {
+          "r": 164,
+          "w": 4,
+          "o": 14.3,
+          "inning": "Nairobi Lions Inning 1"
+        }
+      ],
+      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -477,6 +564,51 @@
         }
       ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "e2570232-69fc-4174-b978-116d6c8ccf40",
+      "name": "Bhutan vs Maldives, 8th Match, Gelephu Mens T20I Series, 2026",
+      "matchType": "t20",
+      "status": "Bhutan won by 26 runs (DLS method due to rain)",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T07:30:00",
+      "teams": [
+        "Bhutan",
+        "Maldives"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bhutan",
+          "shortname": "BHU",
+          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
+        },
+        {
+          "name": "Maldives",
+          "shortname": "MDV",
+          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 181,
+          "w": 7,
+          "o": 16,
+          "inning": "Bhutan Inning 1"
+        },
+        {
+          "r": 143,
+          "w": 8,
+          "o": 15,
+          "inning": "Maldives Inning 1"
+        }
+      ],
+      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -969,137 +1101,6 @@
         }
       ],
       "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "8202aa69-d762-433b-a157-0794045ccc6e",
-      "name": "South Africa A vs England Lions, 3rd Unofficial ODI, England Lions tour of South Africa, 2026",
-      "status": "England Lions won by 6 wkts",
-      "venue": "Boland Park, Paarl",
-      "date": "2026-12-06",
-      "dateTimeGMT": "2026-12-06T08:00:00",
-      "teams": [
-        "South Africa A",
-        "England Lions"
-      ],
-      "teamInfo": [
-        {
-          "name": "England Lions",
-          "shortname": "ENGL",
-          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
-        },
-        {
-          "name": "South Africa A",
-          "shortname": "SA-A",
-          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 319,
-          "w": 8,
-          "o": 50,
-          "inning": "south africa a Inning 1"
-        },
-        {
-          "r": 320,
-          "w": 4,
-          "o": 50,
-          "inning": "South Africa A,England Lions Inning 1"
-        }
-      ],
-      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "78977a00-b24c-4fd9-8865-62ff0f1a9c95",
-      "name": "Gujarat Badgers vs Chola Kings Tamilnadu, 49th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Gujarat Badgers won by 21 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-07",
-      "dateTimeGMT": "2026-12-07T15:30:00",
-      "teams": [
-        "Gujarat Badgers",
-        "Chola Kings Tamilnadu"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chola Kings Tamilnadu",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Gujarat Badgers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 103,
-          "w": 5,
-          "o": 9,
-          "inning": "Gujarat Badgers Inning 1"
-        },
-        {
-          "r": 82,
-          "w": 5,
-          "o": 9,
-          "inning": "Chola Kings Tamilnadu Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "b8bef8f1-5791-4fd4-8ceb-bc5ce4fad98e",
-      "name": "South Africa A vs England Lions, 2nd Unofficial ODI, England Lions tour of South Africa, 2026",
-      "status": "South Africa A won by 4 wkts",
-      "venue": "Boland Park, Paarl",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T08:00:00",
-      "teams": [
-        "South Africa A",
-        "England Lions"
-      ],
-      "teamInfo": [
-        {
-          "name": "England Lions",
-          "shortname": "ENGL",
-          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
-        },
-        {
-          "name": "South Africa A",
-          "shortname": "SA-A",
-          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 251,
-          "w": 10,
-          "o": 49.4,
-          "inning": "England Lions Inning 1"
-        },
-        {
-          "r": 252,
-          "w": 6,
-          "o": 40,
-          "inning": "South Africa A Inning 1"
-        }
-      ],
-      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
