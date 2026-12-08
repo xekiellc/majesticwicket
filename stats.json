@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T14:01:24.802Z",
+  "lastUpdated": "2026-12-08T20:02:35.308Z",
   "recentMatches": [
     {
       "id": "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340",
@@ -484,93 +484,6 @@
       "matchEnded": true
     },
     {
-      "id": "73a10ae8-3d74-4a3d-83f3-c316daecb403",
-      "name": "Haryana Warriors vs Delhi Royals, 3rd Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Haryana Warriors won by 45 runs",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T00:00:00",
-      "teams": [
-        "Haryana Warriors",
-        "Delhi Royals"
-      ],
-      "teamInfo": [
-        {
-          "name": "Delhi Royals",
-          "shortname": "DR",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Haryana Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 210,
-          "w": 2,
-          "o": 15,
-          "inning": "Haryana Warriors Inning 1"
-        },
-        {
-          "r": 165,
-          "w": 5,
-          "o": 15,
-          "inning": "Delhi Royals Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "8ab12d68-32ed-4e97-928c-ff8452fafa22",
-      "name": "Nairobi Lions vs London Giants, 2nd Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Nairobi Lions won by 14 runs",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T00:00:00",
-      "teams": [
-        "Nairobi Lions",
-        "London Giants"
-      ],
-      "teamInfo": [
-        {
-          "name": "London Giants",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Nairobi Lions",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 168,
-          "w": 3,
-          "o": 15,
-          "inning": "Nairobi Lions Inning 1"
-        },
-        {
-          "r": 154,
-          "w": 6,
-          "o": 15,
-          "inning": "London Giants Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
       "id": "e2570232-69fc-4174-b978-116d6c8ccf40",
       "name": "Bhutan vs Maldives, 8th Match, Gelephu Mens T20I Series, 2026",
       "matchType": "t20",
@@ -839,95 +752,6 @@
       "matchEnded": true
     },
     {
-      "id": "c2ba2efb-eb2f-4c61-92f6-53bd67e1ed43",
-      "name": "Maldives vs Thailand, 2nd Match, Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 6 wkts",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T08:00:00",
-      "teams": [
-        "Maldives",
-        "Thailand"
-      ],
-      "teamInfo": [
-        {
-          "name": "Maldives",
-          "shortname": "MDV",
-          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
-        },
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 67,
-          "w": 10,
-          "o": 12.5,
-          "inning": "maldives Inning 1"
-        },
-        {
-          "r": 70,
-          "w": 4,
-          "o": 12.1,
-          "inning": "Maldives,Thailand Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "00d4b802-4616-4a32-9c59-1d0276ffbb81",
-      "name": "Bhutan vs Nepal A, 1st Match, Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Nepal A won by 99 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T04:00:00",
-      "teams": [
-        "Bhutan",
-        "Nepal A"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bhutan",
-          "shortname": "BHU",
-          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
-        },
-        {
-          "name": "Nepal A",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 183,
-          "w": 3,
-          "o": 20,
-          "inning": "Nepal A Inning 1"
-        },
-        {
-          "r": 84,
-          "w": 10,
-          "o": 15.4,
-          "inning": "Bhutan Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
       "id": "576a2223-eb50-4583-b7db-3719bc38c7b5",
       "name": "Kuwait vs Canada, 4th Match, ICC Cricket World Cup Qualifier Play-off 2026",
       "matchType": "t20",
@@ -1018,44 +842,42 @@
       "matchEnded": true
     },
     {
-      "id": "ac44efa3-e65e-4ee6-9e4b-1af7793eb4f0",
-      "name": "Namibia vs Uganda, 2nd Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "id": "ccfb41e5-6c4f-416a-9bf7-2d4418aeef13",
+      "name": "Gujarat Badgers vs Himachal Titans, 51st Match, Group C, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "Namibia won by 108 runs",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T04:15:00",
+      "status": "Gujarat Badgers won by 4 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T15:30:00",
       "teams": [
-        "Namibia",
-        "Uganda"
+        "Gujarat Badgers",
+        "Himachal Titans"
       ],
       "teamInfo": [
         {
-          "name": "Namibia",
-          "shortname": "NAM",
-          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
+          "name": "Gujarat Badgers",
+          "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "Uganda",
-          "shortname": "UGA",
-          "img": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48"
+          "name": "Himachal Titans",
+          "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 262,
-          "w": 8,
-          "o": 50,
-          "inning": "Namibia Inning 1"
+          "r": 69,
+          "w": 10,
+          "o": 8.5,
+          "inning": "himachal titans Inning 1"
         },
         {
-          "r": 154,
-          "w": 10,
-          "o": 40.3,
-          "inning": "Uganda Inning 1"
+          "r": 70,
+          "w": 6,
+          "o": 8,
+          "inning": "Gujarat Badgers,Himachal Titans Inning 1"
         }
       ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -1063,44 +885,215 @@
       "matchEnded": true
     },
     {
-      "id": "75a5d0e1-84d2-4610-b26f-3f01bc1820b0",
-      "name": "Nepal vs Italy, 1st Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "id": "631025b2-ba48-46c3-b405-14b83a945b75",
+      "name": "Assam Rhinos vs OD Kalinga Knights, 52nd Match, Group C, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "Italy won by 7 wkts",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-12-04",
-      "dateTimeGMT": "2026-12-04T04:15:00",
+      "status": "OD Kalinga Knights won by 7 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T13:30:00",
       "teams": [
-        "Nepal",
-        "Italy"
+        "Assam Rhinos",
+        "OD Kalinga Knights"
       ],
       "teamInfo": [
         {
-          "name": "Italy",
-          "shortname": "ITA",
-          "img": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48"
+          "name": "Assam Rhinos",
+          "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "Nepal",
-          "shortname": "NEP",
-          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+          "name": "Od Kalinga Knights",
+          "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 157,
-          "w": 10,
-          "o": 46.3,
-          "inning": "Nepal Inning 1"
+          "r": 52,
+          "w": 8,
+          "o": 9,
+          "inning": "assam rhinos Inning 1"
         },
         {
-          "r": 158,
+          "r": 54,
           "w": 3,
-          "o": 34.2,
-          "inning": "Italy Inning 1"
+          "o": 6,
+          "inning": "Assam Rhinos,OD Kalinga Knights Inning 1"
         }
       ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "02ea41ad-4c32-4669-8916-d7ee03d4ae36",
+      "name": "Delhi Dare Strikers vs UP Purvanchal, 53rd Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Delhi Dare Strikers won by 9 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T11:30:00",
+      "teams": [
+        "Delhi Dare Strikers",
+        "UP Purvanchal"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi Dare Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Up Purvanchal",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 74,
+          "w": 8,
+          "o": 9,
+          "inning": "delhi dare strikers Inning 1"
+        },
+        {
+          "r": 65,
+          "w": 4,
+          "o": 9,
+          "inning": "Delhi Dare Strikers,UP Purvanchal Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "ca371161-21f6-459b-9feb-caa21d76c7ff",
+      "name": "WB Maa Dugga Warriors vs UP Purvanchal, 50th Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "UP Purvanchal won by 3 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T09:30:00",
+      "teams": [
+        "WB Maa Dugga Warriors",
+        "UP Purvanchal"
+      ],
+      "teamInfo": [
+        {
+          "name": "Up Purvanchal",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Wb Maa Dugga Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 113,
+          "w": 4,
+          "o": 9,
+          "inning": "WB Maa Dugga Warriors Inning 1"
+        },
+        {
+          "r": 114,
+          "w": 7,
+          "o": 8.5,
+          "inning": "UP Purvanchal Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "8202aa69-d762-433b-a157-0794045ccc6e",
+      "name": "South Africa A vs England Lions, 3rd Unofficial ODI, England Lions tour of South Africa, 2026",
+      "status": "England Lions won by 6 wkts",
+      "venue": "Boland Park, Paarl",
+      "date": "2026-12-06",
+      "dateTimeGMT": "2026-12-06T08:00:00",
+      "teams": [
+        "South Africa A",
+        "England Lions"
+      ],
+      "teamInfo": [
+        {
+          "name": "England Lions",
+          "shortname": "ENGL",
+          "img": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=48"
+        },
+        {
+          "name": "South Africa A",
+          "shortname": "SA-A",
+          "img": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 319,
+          "w": 8,
+          "o": 50,
+          "inning": "south africa a Inning 1"
+        },
+        {
+          "r": 320,
+          "w": 4,
+          "o": 50,
+          "inning": "South Africa A,England Lions Inning 1"
+        }
+      ],
+      "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "78977a00-b24c-4fd9-8865-62ff0f1a9c95",
+      "name": "Gujarat Badgers vs Chola Kings Tamilnadu, 49th Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Gujarat Badgers won by 21 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-07",
+      "dateTimeGMT": "2026-12-07T15:30:00",
+      "teams": [
+        "Gujarat Badgers",
+        "Chola Kings Tamilnadu"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chola Kings Tamilnadu",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Gujarat Badgers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 103,
+          "w": 5,
+          "o": 9,
+          "inning": "Gujarat Badgers Inning 1"
+        },
+        {
+          "r": 82,
+          "w": 5,
+          "o": 9,
+          "inning": "Chola Kings Tamilnadu Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,

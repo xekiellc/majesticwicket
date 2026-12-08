@@ -1,6 +1,16 @@
 {
-  "lastUpdated": "2026-12-08T14:01:24.802Z",
+  "lastUpdated": "2026-12-08T20:02:35.308Z",
   "articles": [
+    {
+      "title": "Rocchiccioli to debut in Perth; Boland picked over Hazlewood",
+      "url": "https://www.cricinfo.com/ci/content/story/1566025.html?ex_cid=OTC-RSS",
+      "description": "Jack Clayton will bat at No. 3 in his first Test with Steven Smith remaining at No. 4 against NZ",
+      "publishedAt": "2026-12-08T07:58:56.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
     {
       "title": "Heather Knight retires from professional cricket",
       "url": "https://www.cricinfo.com/ci/content/story/1565993.html?ex_cid=OTC-RSS",
@@ -15,17 +25,7 @@
       "title": "Stokes warns sandpaper saga is entering 'dangerous territory'",
       "url": "https://www.cricinfo.com/ci/content/story/1565576.html?ex_cid=OTC-RSS",
       "description": "Ben Stokes says the renewed scrutiny of the 2018 scandal risks taking a toll on people who were not responsible and calls for the issue to be resolved",
-      "publishedAt": "2026-12-04T01:38:15.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "International cricket still most important, but Tests lose ground in player survey",
-      "url": "https://www.cricinfo.com/ci/content/story/1565546.html?ex_cid=OTC-RSS",
-      "description": "The World Cricketers' Association released its report on the state of the game on Thursday",
-      "publishedAt": "2026-12-03T11:28:47.000Z",
+      "publishedAt": "2026-12-08T16:40:52.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -42,16 +42,6 @@
       "urlToImage": null
     },
     {
-      "title": "Jansen's IPL retirement puts spotlight on current league model",
-      "url": "https://www.cricinfo.com/ci/content/story/1566013.html?ex_cid=OTC-RSS",
-      "description": "Paid handsomely in SA20, Jansen is now less reliant on IPL, whose contract system doesn't allow bargaining on a year-on-year basis",
-      "publishedAt": "2026-12-08T03:45:42.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
       "title": "Australia are vulnerable, but history is against New Zealand",
       "url": "https://www.cricinfo.com/ci/content/story/1566048.html?ex_cid=OTC-RSS",
       "description": "The home side confirmed their XI with two debutants against a team they have historically dominated, but could this time be different?",
@@ -62,20 +52,30 @@
       "urlToImage": null
     },
     {
-      "title": "Trott to take over as Bangladesh coach after South Africa tour",
-      "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
-      "description": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-      "publishedAt": "2026-12-07T10:05:43.000Z",
+      "title": "Weatherald earns Australia recall after stunning Shield run",
+      "url": "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS",
+      "description": "Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options",
+      "publishedAt": "2026-12-06T07:59:31.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
       "urlToImage": null
     },
     {
-      "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years",
-      "url": "https://www.cricinfo.com/ci/content/story/1565973.html?ex_cid=OTC-RSS",
-      "description": "Sangakkara welcomed the change that aims to decouple the running of SLC from the nation's government",
-      "publishedAt": "2026-12-08T08:45:28.000Z",
+      "title": "International cricket still most important, but Tests lose ground in player survey",
+      "url": "https://www.cricinfo.com/ci/content/story/1565546.html?ex_cid=OTC-RSS",
+      "description": "The World Cricketers' Association released its report on the state of the game on Thursday",
+      "publishedAt": "2026-12-03T11:28:47.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Trott to take over as Bangladesh coach after South Africa tour",
+      "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
+      "description": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
+      "publishedAt": "2026-12-07T10:05:43.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -102,10 +102,50 @@
       "urlToImage": null
     },
     {
+      "title": "'Not good for Baggy Green and its reputation' - Steve Waugh joins sandpapergate debate ahead of Australia's BGT prep versus India",
+      "url": "https://www.crictracker.com/cricket-news/not-good-for-baggy-green-and-its-reputation-steve-waugh-joins-sandpapergate-debate-ahead-of-australias-bgt-prep-versus-india/",
+      "description": "Waugh addressed the sandpaper controversy, calling on current players to uphold the Baggy Green's standards.",
+      "publishedAt": "2026-12-08T15:44:18.000Z",
+      "source": {
+        "name": "CricTracker"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "'There are several challenges' - Yashasvi Jaiswal on playing Test cricket amid questions on Gautam Gambhir-led approach",
+      "url": "https://www.crictracker.com/cricket-news/there-are-several-challenges-yashasvi-jaiswal-on-playing-test-cricket-amid-questions-on-gautam-gambhir-led-approach/",
+      "description": "Jaiswal reflected on the drawn New Zealand series and spoke about India's preparations for the five-match Border-Gavaskar Trophy beginning January 21.",
+      "publishedAt": "2026-12-08T13:35:08.000Z",
+      "source": {
+        "name": "CricTracker"
+      },
+      "urlToImage": null
+    },
+    {
       "title": "'Shame that current players don’t play in front of those big crowds' - Steve Waugh reacts to Kolkata, Mumbai not hosting BGT matches",
       "url": "https://www.crictracker.com/cricket-news/shame-that-current-players-dont-play-in-front-of-those-big-crowds-steve-waugh-reacts-to-kolkata-mumbai-not-hosting-bgt-matches/",
       "description": "The former Australia captain reflected on the absence of Eden Gardens and Wankhede Stadium from the Border-Gavaskar Trophy schedule, recalling the electric atmosphere of past India-Australia Tests.",
       "publishedAt": "2026-12-08T13:02:52.000Z",
+      "source": {
+        "name": "CricTracker"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Tiaan van Vuuren earns Proteas T20I call-up after composed Newlands ODI debut",
+      "url": "https://www.crictracker.com/cricket-news/tiaan-van-vuuren-earns-proteas-t20i-call-up-after-composed-newlands-odi-debut-7380/",
+      "description": "The 25-year-old Flexbrands Knights all-rounder steps into the Emeris T20I squad against Bangladesh, replacing Duan Jansen who has been ruled out with a left scapula stress fracture.",
+      "publishedAt": "2026-12-08T12:47:59.000Z",
+      "source": {
+        "name": "CricTracker"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Ricky Ponting builds his ultimate fast bowler, giving Shoaib Akhtar double honours",
+      "url": "https://www.crictracker.com/social-tracker-cricket/ricky-ponting-builds-his-ultimate-fast-bowler-giving-shoaib-akhtar-double-honours-7064/",
+      "description": "The former Australia captain assembled a six-bowler composite, with the Rawalpindi Express earning the pace and yorker slots simultaneously.",
+      "publishedAt": "2026-12-08T12:33:15.000Z",
       "source": {
         "name": "CricTracker"
       },
@@ -122,97 +162,46 @@
       "urlToImage": null
     },
     {
-      "title": "Boland in as Australia confirm Rocchiccioli, Clayton debuts - cricket.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3ZSX0V3dElVbndrYUM1X1k3VjJrcWpNQm5OOWszMnNiUTdPT2d5bEhyOHVvTjJNNnU5aHhwVXBjYmNOTE5fQ3pNc0RrVXdFNV85czllMFNub2V5bThqTXlTQkNidTJOV2t0TG9xRElRTkd6TGJwZ3hNS2tGZWRWOHNZYTBXdTYxUFBuX1BXT0s1UjlzSWNqZUIxdzRPMmczOFZoMHMzbHNzc3paVWpwRXVaNHBZMjJMV2hSb0EyX2dTZkxFQ09mcDQ3Rk13cmJxY2g3OUFudVJqcUxoWDZ6ZG9wSDZFdFFURHZCWFA5Smp6Z0g4YjVUdVpTR3NwNXJ6X2ZHUmIydDdxc00?oc=5",
-      "description": "Boland in as Australia confirm Rocchiccioli, Clayton debuts&nbsp;&nbsp;cricket.com.au",
-      "publishedAt": "2026-12-08T07:34:00.000Z",
+      "title": "Justin Langer backs Cam Green to claim Australia's No.3 Test spot",
+      "url": "https://www.crictracker.com/cricket-news/justin-langer-backs-cam-green-to-claim-australias-no3-test-spot/",
+      "description": "With Jack Clayton handed the No.3 role on debut at Perth's Optus Stadium, former coach Justin Langer believes 27-year-old Cam Green is the long-term answer for Australia.",
+      "publishedAt": "2026-12-08T12:22:10.000Z",
       "source": {
-        "name": "Google News"
+        "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "Weatherald earns Test recall after Shield ton blitz - cricket.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajV5bUswbDNMOE1wZDRWNXlWTll6eXdkemZCdExwQTBsUkNYVVZfb1hvSFhHRWJ1M1FPV0tITU03VlY1MU4yZF9FbTRlcmFnekdWN1d4UTFPaXdjRnIyOC13U1RFc3JzTGdnYWtfUzVRNFNKZ3ZYMk4tNWhXVjRORXpTLUFrRmhBd2VSdnJDQl9xMExqVkdGcnJLZk1sYXhxUXpfLXdiY0F6aEx2SVlvczRuVnVVQjY2dUJVLVduWmhCZTZHNGVxejBUTDFIN3VZNzFmQkcxek1pMEozTUE?oc=5",
-      "description": "Weatherald earns Test recall after Shield ton blitz&nbsp;&nbsp;cricket.com.au",
-      "publishedAt": "2026-12-06T07:27:01.000Z",
+      "title": "Mohammed Siraj likely to be benched throughout Sri Lanka ODI series amid Test snub row",
+      "url": "https://www.crictracker.com/cricket-news/mohammed-siraj-likely-to-be-benched-throughout-sri-lanka-odi-series-amid-test-snub-row/",
+      "description": "Siraj has been included in both India's ODI and T20I squads for the home series against Sri Lanka, which begins December 13.",
+      "publishedAt": "2026-12-08T14:09:22.000Z",
       "source": {
-        "name": "Google News"
+        "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "ICC revamp formats for marquee men’s events - ICC",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTNHeHdNVl9qR2tXNS1mXzhhaFBtTFJsYmFBZVBpazdvbVNuSzVGNWlrS1FPRzNmQzk5Zlc2RlF6bnNBYTVnTUdLVmNWeFRaanlFcVlSdFB1T2JvSGZ5cHFLMFdNbFZIeUxPRGpLVEFrek9VMjlHNXVXUnRlQUNva0xoWENqYVlpVmJramtXbHdYczJxR1lwTnFFTnBIUjFsOUpocjBEdHpaazdrZXEwYXQ2dGtkTmE3?oc=5",
-      "description": "ICC revamp formats for marquee men’s events&nbsp;&nbsp;ICC",
-      "publishedAt": "2026-12-08T07:52:12.000Z",
+      "title": "'I enjoy his calmness': Ryan Rickelton names Indian superstar he wants in SA20",
+      "url": "https://www.crictracker.com/cricket-news/i-enjoy-his-calmness-ryan-rickelton-names-indian-superstar-he-wants-in-sa20-2602/",
+      "description": "The South African batter expressed his admiration for the Mumbai Indians captain during SA20 India Day media engagement, naming him as the Indian superstar he would love to see in the league.",
+      "publishedAt": "2026-12-08T13:14:50.000Z",
       "source": {
-        "name": "Google News"
+        "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap - ICC",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWI3ODRmX0FQX2ZaenBfRDZRclpFb0ZBZ0xNTXhVREJxamtuQzFnMlVVczhSbUkxODVSQU5tWmhHQWNiSDlPekx0N1ctUVBIeW5yblFKVjBxcmU3bzFxSnpxTlpDQnUzQW4wSWdzS05vNnhwSXE2R1dtZ1pkUVJHaGhrN3ZfOHR0SWdwcXktRUduamM?oc=5",
-      "description": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap&nbsp;&nbsp;ICC",
-      "publishedAt": "2026-12-07T09:18:52.000Z",
+      "title": "'Even on PS5, hitting 200 off 50 balls is difficult' - Tilak Varma on Vaibhav Sooryavanshi",
+      "url": "https://www.crictracker.com/cricket-news/even-on-ps5-hitting-200-off-50-balls-is-difficult-tilak-varma-on-vaibhav-sooryavanshi-3581/",
+      "description": "Tilak Varma praised Vaibhav Sooryavanshi's extraordinary 204-run knock during the Asia Cup Rising Stars 2026, calling the achievement nearly impossible even in video games.",
+      "publishedAt": "2026-12-08T12:50:57.000Z",
       "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "FOR SALE: Half of all Big Bash clubs join Cricket Australia's bold '$1 billion' plan - Fox Sports",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkFwRFRVbzhWYURJS0QxLXdaR3RzdHAyQ241YkpfcktVTzhrMlhkWUEtTFowYWIxRklyNGZGQnVqWk5JX05sQUliWDdhUGN0TkRUT2t3LTBjWldJVzJoTG5KLUtCRjNqSUFzUV9SeWt1cTFQN1VmeTVsVG5NUS1udnNvVHNvLUxleDRpVm9oNGd6YzYzWElmY1RnNDBDbG0wbWtSbjF4MHRXQThBVGlYWVNZR3A2NlZEeEhnN1hMcmF4S1V1V0Y1ZQ?oc=5",
-      "description": "FOR SALE: Half of all Big Bash clubs join Cricket Australia's bold '$1 billion' plan&nbsp;&nbsp;Fox Sports",
-      "publishedAt": "2026-12-08T04:53:21.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Big Bash League splits with two more clubs to join controversial private sell-off - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVnNnYllCdlpzTHZBTzlPcTFXV0NOSHlRUnV6bmV2Y0RlOG8yQVdoSExxTE9mME9oc3ZqRDZsWWk5eFh4QjVaOWZWejRGTFVmTnQtVVNac3c0ODBPejdtNmZoSk9lODZUcFo0cFZaYThxcnhjNF9HSDlmOWVmaXpjYmROdWdveHB1LTduVENqaktsSEhRWXBRNzFtdDhVa1hadk5iSUU5SEYwcHNtUGo0MGx4SXVYQTZ5anc?oc=5",
-      "description": "Big Bash League splits with two more clubs to join controversial private sell-off&nbsp;&nbsp;The Guardian",
-      "publishedAt": "2026-12-03T22:27:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "'Virat Kohli shouldn't have retired from Test cricket, still had plenty of runs in him': Travis Head - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaUlCSTNvaEwtajVGSUZLYWFtNXNIUzUzc0s3N2RGSy0weUV1MVVLRENiN1p2NXNxNXZDdDZ0aDJXUUx4OExMVXNiSTh0WWptcDVsZUQ3dXQ4aEJqU2o2d3dMQjBCeEo4ZHFRQmI0dW12OGt5RmdpaktkdWdFU1FZZVdIR05ZT0tOZ3hjc214cDJRVldIaHkwcFF4bTFOaXpTRGlUOWFCYzhMYjk3S2NoTmJqcEZSWnNLNG5TRzJxUUtOcmFkX3NRNFhPTnNnekJGSF9GS3lYblhiQWRLT3BKMXN3UERoZnhhczBsNzVKeDJJOFNHekhUQ3ZpcW9oN2NJTFlET9IBhwJBVV95cUxPWTNxWEVZTTAxWlFPT2Q5S0hkNnFNYUxVYWtMMmdKdDdHYWM4N2V2STE2cjlUZFVrTXNHUk5oX3ZRczFGcjYtRjZqWk9jc0NJem5VWmhuNV9FaFVKVGV5TUcxRmtpckcwN1JhVEh6WlMtbnRHb2x3V281VGFta1c2amFtczdQMndhTmRCVTdXdnBwczJfdGJJdGVobGVwMmtZZmV5bW56TnlGckNBOVBya0ZYbk1pU05OVWc1RTRkY1BrN2Y5amlzYzVsY3BvTlp4NGNqVGFRVzRTNVdteEttam1iSE90YmlYbUNLN2ZBSFVSXzN4anlHVXE1cWtldUZMd2hycFdEZw?oc=5",
-      "description": "'Virat Kohli shouldn't have retired from Test cricket, still had plenty of runs in him': Travis Head&nbsp;&nbsp;Rediff.com",
-      "publishedAt": "2026-12-06T06:58:20.000Z",
-      "source": {
-        "name": "Google News"
+        "name": "CricTracker"
       },
       "urlToImage": null
     }
   ],
-  "culture": [
-    {
-      "title": "All 28 sixes as Sooryavanshi obliterates records - Fox Sports",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSVJibTF6eENKUk9tS01kaEMxMVFDRmdlSDJuWDRTaGVpMXctT3RFd1djVEVqaDJfR1hOd0QwVGR1aE5ZZW9FWEVac1g2NTM3b0Ryekp5QjA1V1hrZFpVYmszSFU3Q1M2Z1lVWXg2ZFo4Q0M4c21RZUE4TTE4T1Jjb3hpc2NtMlhjbG9wUTVLN1Ezc2J5OU5JTnNrek1QXzZ1SktCYmZtTDdhc19fekxnaGo3WjVjaUxuN2ZTMzlndw?oc=5",
-      "description": "All 28 sixes as Sooryavanshi obliterates records&nbsp;&nbsp;Fox Sports",
-      "publishedAt": "2026-11-24T08:00:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Basin Reserve: History, Records and India's Memorable Test Moments at Wellington - Cricketnmore",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWZoMWx2RXh5b0QxdFB6WTFmeDQzcWVjcWJ2bF9qT2hNOTBXdjFScUhFZ2FpRk5aMWpZU1hRNUxPM21qVkpfT1ZkZHlnVEdaREtXSmREcklqNzd1Z0FBX3JtUUR4REQxWExHOHgwaFFkOWNkeWRGOFJIQm5WeHlBTVFvdTNBdUVFTnlnM1BtYUdzMmxLWC1JVFZDamdDbDd2LW1BN0tFbHMtaTN5WW01U0RlaVJ2WVhTRGJJWVhyN1RnWjhO0gHKAUFVX3lxTFBqRUVjQ2phYUduS1BfM1ExQUpoRmRTZDQzeEpsN0lrREJqbFhMQXVhNHRPcDV1T1VNN1BzYVNrQVZWTTFjR3Q3Y3B5dU1oQUNDTEwzeUdNUDd2OF92bHdrMkRUTHRQWHRJVnlIRmVodUU2aV9taExfdG9aMEVUemtzaTR1T1dhV3BxVmF2LXdFYnoxT1l3WDN2NHk3OG1OQlVIZzBXeG5FeEV5R1VFZFJuNjVuTGVFT0RfY0pYUV9qRWxVYkh0a0VUYVE?oc=5",
-      "description": "Basin Reserve: History, Records and India's Memorable Test Moments at Wellington&nbsp;&nbsp;Cricketnmore",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    }
-  ],
+  "culture": [],
   "videos": []
 }
