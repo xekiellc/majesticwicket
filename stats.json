@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T02:02:39.501Z",
+  "lastUpdated": "2026-12-08T08:01:04.162Z",
   "recentMatches": [
     {
       "id": "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340",
@@ -477,6 +477,50 @@
         }
       ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "bde8fb8b-982b-4dd3-9d66-e4fc08168ab4",
+      "name": "Bahrain vs Nepal A, 7th Match, Gelephu Mens T20I Series, 2026",
+      "matchType": "t20",
+      "status": "Bahrain won by 6 runs  -  18 over game due to wet outfield",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T03:30:00",
+      "teams": [
+        "Bahrain",
+        "Nepal A"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bahrain",
+          "shortname": "BHR",
+          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
+        },
+        {
+          "name": "Nepal A",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 146,
+          "w": 6,
+          "o": 18,
+          "inning": "Bahrain Inning 1"
+        },
+        {
+          "r": 140,
+          "w": 9,
+          "o": 18,
+          "inning": "Nepal A Inning 1"
+        }
+      ],
+      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -1056,49 +1100,6 @@
         }
       ],
       "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "6e862bec-81a8-4104-84f1-7a7bfe5d68d3",
-      "name": "Himachal Titans vs Assam Rhinos, 48th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Himachal Titans won by 7 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-07",
-      "dateTimeGMT": "2026-12-07T13:30:00",
-      "teams": [
-        "Himachal Titans",
-        "Assam Rhinos"
-      ],
-      "teamInfo": [
-        {
-          "name": "Assam Rhinos",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Himachal Titans",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 66,
-          "w": 4,
-          "o": 9,
-          "inning": "himachal titans Inning 1"
-        },
-        {
-          "r": 59,
-          "w": 4,
-          "o": 9,
-          "inning": "Himachal Titans,Assam Rhinos Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
