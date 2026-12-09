@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T02:03:01.051Z",
+  "lastUpdated": "2026-12-09T08:01:00.449Z",
   "articles": [
     {
       "title": "Heather Knight retires from professional cricket",
@@ -12,10 +12,20 @@
       "urlToImage": null
     },
     {
-      "title": "Stokes warns sandpaper saga is entering 'dangerous territory'",
-      "url": "https://www.cricinfo.com/ci/content/story/1565576.html?ex_cid=OTC-RSS",
-      "description": "Ben Stokes says the renewed scrutiny of the 2018 scandal risks taking a toll on people who were not responsible and calls for the issue to be resolved",
-      "publishedAt": "2026-12-08T16:40:52.000Z",
+      "title": "Ben Stokes signs 'flexible' contract with Durham for 2027 season",
+      "url": "https://www.cricinfo.com/ci/content/story/1566103.html?ex_cid=OTC-RSS",
+      "description": "One-year deal allows Stokes to \"tailor his availability\" around expected franchise commitments",
+      "publishedAt": "2026-12-08T18:20:20.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "CA could recompense Smith, Warner and Bancroft if forum finds 2018 punishment unjust",
+      "url": "https://www.cricinfo.com/ci/content/story/1566182.html?ex_cid=OTC-RSS",
+      "description": "CEO Greenberg said they will wait for the forum's findings even as he keeps \"an open mind\" to recompense",
+      "publishedAt": "2026-12-09T05:47:03.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -32,40 +42,10 @@
       "urlToImage": null
     },
     {
-      "title": "Australia are vulnerable, but history is against New Zealand",
-      "url": "https://www.cricinfo.com/ci/content/story/1566048.html?ex_cid=OTC-RSS",
-      "description": "The home side confirmed their XI with two debutants against a team they have historically dominated, but could this time be different?",
-      "publishedAt": "2026-12-08T13:21:15.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Rocchiccioli to debut in Perth; Boland picked over Hazlewood",
-      "url": "https://www.cricinfo.com/ci/content/story/1566025.html?ex_cid=OTC-RSS",
-      "description": "Jack Clayton will bat at No. 3 in his first Test with Steven Smith remaining at No. 4 against NZ",
-      "publishedAt": "2026-12-08T07:58:56.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Latham wary of Australia being brought together by recent drama",
-      "url": "https://www.cricinfo.com/ci/content/story/1566016.html?ex_cid=OTC-RSS",
-      "description": "New Zealand's captain confirmed that Will O'Rourke was good to go for the first Test but the XI won't be confirmed until the morning of the game",
-      "publishedAt": "2026-12-08T04:13:35.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Weatherald earns Australia recall after stunning Shield run",
-      "url": "https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS",
-      "description": "Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options",
-      "publishedAt": "2026-12-06T07:59:31.000Z",
+      "title": "Langer: Bowlers' ball-tampering statement in 2021 left 'nowhere to go'",
+      "url": "https://www.cricinfo.com/ci/content/story/1565520.html?ex_cid=OTC-RSS",
+      "description": "Former head coach said he had no idea bowlers were about to respond to Cameron Bancroft's comment in 2021",
+      "publishedAt": "2026-12-03T11:59:22.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -82,6 +62,26 @@
       "urlToImage": null
     },
     {
+      "title": "Courtney Walsh appointed Zimbabwe men's head coach",
+      "url": "https://www.cricinfo.com/ci/content/story/1565983.html?ex_cid=OTC-RSS",
+      "description": "Dave Houghton has meanwhile been named the Zimbabwe women's head coach, succeeding Mark Coles in the role",
+      "publishedAt": "2026-12-07T17:13:14.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Jacob Oram appointed New Zealand women's head coach",
+      "url": "https://www.cricinfo.com/ci/content/story/1566008.html?ex_cid=OTC-RSS",
+      "description": "Oram's contract will run from January 11, 2027 to October 2029 at White Ferns, where he will work with captain Melie Kerr",
+      "publishedAt": "2026-12-08T05:24:48.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
       "title": "International cricket still most important, but Tests lose ground in player survey",
       "url": "https://www.cricinfo.com/ci/content/story/1565546.html?ex_cid=OTC-RSS",
       "description": "The World Cricketers' Association released its report on the state of the game on Thursday",
@@ -92,86 +92,197 @@
       "urlToImage": null
     },
     {
-      "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
-      "url": "https://www.cricinfo.com/ci/content/story/1566089.html?ex_cid=OTC-RSS",
-      "description": "Laura Wolvaardt believes Test cricket brings out her natural batting instincts as she prepares to lead an inexperienced side against India",
-      "publishedAt": "2026-12-08T15:58:04.000Z",
-      "source": {
-        "name": "ESPNcricinfo"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Mohammed Siraj likely to be benched throughout Sri Lanka ODI series amid Test snub row",
-      "url": "https://www.crictracker.com/cricket-news/mohammed-siraj-likely-to-be-benched-throughout-sri-lanka-odi-series-amid-test-snub-row/",
-      "description": "Siraj has been included in both India's ODI and T20I squads for the home series against Sri Lanka, which begins December 13.",
-      "publishedAt": "2026-12-08T14:09:22.000Z",
+      "title": "Carse and Crocombe head Lions pace group pushing for Test spots, as Fleming backs Leach recall",
+      "url": "https://www.crictracker.com/cricket-news/carse-and-crocombe-head-lions-pace-group-pushing-for-test-spots-as-fleming-backs-leach-recall-6468/",
+      "description": "England Lions begin a four-day match in Pretoria on December 10, with Stephen Fleming watching closely as Brydon Carse and Henry Crocombe compete for places in the Test squad against South Africa.",
+      "publishedAt": "2026-12-09T05:32:53.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "'There are several challenges' - Yashasvi Jaiswal on playing Test cricket amid questions on Gautam Gambhir-led approach",
-      "url": "https://www.crictracker.com/cricket-news/there-are-several-challenges-yashasvi-jaiswal-on-playing-test-cricket-amid-questions-on-gautam-gambhir-led-approach/",
-      "description": "Jaiswal reflected on the drawn New Zealand series and spoke about India's preparations for the five-match Border-Gavaskar Trophy beginning January 21.",
-      "publishedAt": "2026-12-08T13:35:08.000Z",
+      "title": "I feel like I would be well-suited to Test cricket, says Laura Wolvaardt",
+      "url": "https://www.crictracker.com/cricket-news/i-feel-like-i-would-be-well-suited-to-test-cricket-says-laura-wolvaardt-6909/",
+      "description": "South Africa's captain expresses her natural affinity for the longest format ahead of the Proteas' Test against India in Gqeberha.",
+      "publishedAt": "2026-12-09T04:49:23.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "'Shame that current players don’t play in front of those big crowds' - Steve Waugh reacts to Kolkata, Mumbai not hosting BGT matches",
-      "url": "https://www.crictracker.com/cricket-news/shame-that-current-players-dont-play-in-front-of-those-big-crowds-steve-waugh-reacts-to-kolkata-mumbai-not-hosting-bgt-matches/",
-      "description": "The former Australia captain reflected on the absence of Eden Gardens and Wankhede Stadium from the Border-Gavaskar Trophy schedule, recalling the electric atmosphere of past India-Australia Tests.",
-      "publishedAt": "2026-12-08T13:02:52.000Z",
+      "title": "'Not good for Baggy Green and its reputation' - Steve Waugh joins sandpapergate debate ahead of Australia's BGT prep versus India",
+      "url": "https://www.crictracker.com/cricket-news/not-good-for-baggy-green-and-its-reputation-steve-waugh-joins-sandpapergate-debate-ahead-of-australias-bgt-prep-versus-india/",
+      "description": "Waugh addressed the sandpaper controversy, calling on current players to uphold the Baggy Green's standards.",
+      "publishedAt": "2026-12-08T15:44:18.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "Tiaan van Vuuren earns Proteas T20I call-up after composed Newlands ODI debut",
-      "url": "https://www.crictracker.com/cricket-news/tiaan-van-vuuren-earns-proteas-t20i-call-up-after-composed-newlands-odi-debut-7380/",
-      "description": "The 25-year-old Flexbrands Knights all-rounder steps into the Emeris T20I squad against Bangladesh, replacing Duan Jansen who has been ruled out with a left scapula stress fracture.",
-      "publishedAt": "2026-12-08T12:47:59.000Z",
+      "title": "Australia v New Zealand, first Test: match preview - cricket.com.au",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRWtlVUhSdEluV0xjb3JJcUJtRDd1V21BQlZiUlBqYUszLURPM1YtSk92NWZ6R0hHUlU3dUlDa25ZOVU5S2w4S19mMHhKLU93LTVjeW5ZTWs2cnFGbE9YbUtpbkNJWGVfc1RyYzVVZHFpZks2VWxGMjNjUm9ZeXlPZlkzVzByTHBNVlVFVEZoMFQzZGdSRzVzYWlaRlAtSEZYZGJVZS14SG9oal9fckU1dTl2NDVialA3VDRlNmV5QnhDc2dzcDZEQ0hnQXR6Sml6U0VMZXNjc1ExRFJfUF82TjJiRnc1T2NpYzNQcnhSWVBkeUF5d2t1c0xraGFnRWVwWnhEWA?oc=5",
+      "description": "Australia v New Zealand, first Test: match preview&nbsp;&nbsp;cricket.com.au",
+      "publishedAt": "2026-12-09T05:29:14.000Z",
       "source": {
-        "name": "CricTracker"
+        "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Ricky Ponting builds his ultimate fast bowler, giving Shoaib Akhtar double honours",
-      "url": "https://www.crictracker.com/social-tracker-cricket/ricky-ponting-builds-his-ultimate-fast-bowler-giving-shoaib-akhtar-double-honours-7064/",
-      "description": "The former Australia captain assembled a six-bowler composite, with the Rawalpindi Express earning the pace and yorker slots simultaneously.",
-      "publishedAt": "2026-12-08T12:33:15.000Z",
+      "title": "Black Caps' key man limps off injured, Australia make hay in Perth heat - NZ Herald",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONVNjcDNZNS1VY3pGNVRiSnBYN0xhcnBVdGpxRS0tVGRlWUVSZ0xpTkJBQk0zdzlNbnJOUE0zR29pd2RvV3prejRnUTNjWXU4LTQyWERDUEVGd3NtSGRoazNMbXZoWXJOQW5tdVYzWGtWaHo2aEZ2N0ZycHk0a3JLTGg4M0d0NEQ5eXZESU5KbDRTcm1zX1NaRDZxb0FmM1YyU0dCdlJZMWRkS2pwbW9KNm5aSkNrZGc2c21WTktwOE9TWndILUJBNkhFanFmNVVLcjZiYTZiQlZ1eW1YLWNkTGNUSWpNSS04c3g5dEhUREc1Zw?oc=5",
+      "description": "Black Caps' key man limps off injured, Australia make hay in Perth heat&nbsp;&nbsp;NZ Herald",
+      "publishedAt": "2026-12-09T06:15:08.000Z",
       "source": {
-        "name": "CricTracker"
+        "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "'Tests are the ultimate format': Smriti Mandhana on leading India in red-ball cricket",
-      "url": "https://www.crictracker.com/cricket-news/tests-are-the-ultimate-format-smriti-mandhana-on-leading-india-in-red-ball-cricket-6691/",
-      "description": "The left-handed batter will lead India in her first Test as captain against South Africa on December 9, 2026, in Gqeberha, marking India's 44th match in red-ball cricket.",
-      "publishedAt": "2026-12-08T12:27:03.000Z",
+      "title": "Boland in as Australia confirm Rocchiccioli, Clayton debuts - cricket.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3ZSX0V3dElVbndrYUM1X1k3VjJrcWpNQm5OOWszMnNiUTdPT2d5bEhyOHVvTjJNNnU5aHhwVXBjYmNOTE5fQ3pNc0RrVXdFNV85czllMFNub2V5bThqTXlTQkNidTJOV2t0TG9xRElRTkd6TGJwZ3hNS2tGZWRWOHNZYTBXdTYxUFBuX1BXT0s1UjlzSWNqZUIxdzRPMmczOFZoMHMzbHNzc3paVWpwRXVaNHBZMjJMV2hSb0EyX2dTZkxFQ09mcDQ3Rk13cmJxY2g3OUFudVJqcUxoWDZ6ZG9wSDZFdFFURHZCWFA5Smp6Z0g4YjVUdVpTR3NwNXJ6X2ZHUmIydDdxc00?oc=5",
+      "description": "Boland in as Australia confirm Rocchiccioli, Clayton debuts&nbsp;&nbsp;cricket.com.au",
+      "publishedAt": "2026-12-08T07:35:00.000Z",
       "source": {
-        "name": "CricTracker"
+        "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Justin Langer backs Cam Green to claim Australia's No.3 Test spot",
-      "url": "https://www.crictracker.com/cricket-news/justin-langer-backs-cam-green-to-claim-australias-no3-test-spot/",
-      "description": "With Jack Clayton handed the No.3 role on debut at Perth's Optus Stadium, former coach Justin Langer believes 27-year-old Cam Green is the long-term answer for Australia.",
-      "publishedAt": "2026-12-08T12:22:10.000Z",
+      "title": "ICC revamp formats for marquee men’s events - ICC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTNHeHdNVl9qR2tXNS1mXzhhaFBtTFJsYmFBZVBpazdvbVNuSzVGNWlrS1FPRzNmQzk5Zlc2RlF6bnNBYTVnTUdLVmNWeFRaanlFcVlSdFB1T2JvSGZ5cHFLMFdNbFZIeUxPRGpLVEFrek9VMjlHNXVXUnRlQUNva0xoWENqYVlpVmJramtXbHdYczJxR1lwTnFFTnBIUjFsOUpocjBEdHpaazdrZXEwYXQ2dGtkTmE3?oc=5",
+      "description": "ICC revamp formats for marquee men’s events&nbsp;&nbsp;ICC",
+      "publishedAt": "2026-12-08T07:52:12.000Z",
       "source": {
-        "name": "CricTracker"
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "'Would Be A Real Shame To See Test Cricket Disappear': Kane Williamson's Big Warning - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSlpUVE1ZT1VxbWhGRmMtSjQ3NTI3QkgxRGtOR2JlbW44SEdlbzZnY3o5bkNiWV9sYXA0bVllc1R5Q0hoa0FZczFWdVJDa2d4dzg4UWJuR3JMSkhMc1Q4cG90aEItaXptZEMtSHZTRU9JUWFnbThzMFptckhZVkFXYUd1YXZmcWw1ZUJBaWdoOWtLcnpxMC1NLVVER3F4UHZtWEYwdnIybWdqYy1Ld3dqazBFYktiRzQyZ1Bya3IyNzhROXdHZkR3RmdjTdIBzgFBVV95cUxPem82ZC1JWjNDakZxQUVEbXJVM3V1UHI3VXJ5UlVKQTVYSWhENjR2TUNvMXoxVld0SWhfTVFROTYwcnpIUVBRbTlXNTZFb2IzYWtGZmMycjZGc1d6SW9GT0RSZ0tvTkhXY0dMcTlDdDVrNlRHaWtrTkk4dG1Nbk53UUNTV0pJeHhtQnZrcGdIQ2lWbWVPZGpJWHdpYmUwT3JDdjlqRVo4YUd4UXo0aGxfVDRBUExJYWRUeGtvVTFjQ0h1WWItQXVTOXJhdklvQQ?oc=5",
+      "description": "'Would Be A Real Shame To See Test Cricket Disappear': Kane Williamson's Big Warning&nbsp;&nbsp;Rediff.com",
+      "publishedAt": "2026-12-06T11:45:31.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "'Do I really need to be doing this any more?' Ben Stokes on Pat Cummins captaincy dilemma - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWhrdlJWNFBVZVJMTXZWQkZJVEhORDlUU04zd1VsdTIyVWI0bFpXMUhZNWJxNllBQlBMd0lDMUEtZGxVdkZ5MUV0VFc2Z3JQTXVxekNsakdEOE5yU3pJdzBwOE5mNlJOQV9GYTVoM1JoVFVxVDJTQlVhYURJTk1FVENMSnhoNEwzcDdLeElR?oc=5",
+      "description": "'Do I really need to be doing this any more?' Ben Stokes on Pat Cummins captaincy dilemma&nbsp;&nbsp;Yahoo Sports",
+      "publishedAt": "2026-12-04T08:39:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen's shock IPL exit - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWFnYTRRTFE4ZkNoYk05bms5YmlNN1FleEtKeXJVRlFCc1VmR1dLV1pVUzZOeVlCdmxmMUxqVGdWcXN5eUxoR01kN1VkMEt1ZWZWdFdPemJPZWVQSmQ4aDlvY0V1bzI0VGQwSkJ1bWFmXzlpWWs1eTVrZV9fbmlyaGM3elAyTFp6R1Itd0FiUVE3QTl2?oc=5",
+      "description": "'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen's shock IPL exit&nbsp;&nbsp;Yahoo Sports",
+      "publishedAt": "2026-12-04T09:16:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Ben Stokes tipped to become ‘cult hero’ at Adelaide Strikers - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYThJWTQ1c2ZCeXplS0FpOEtmcHBWOS1uYXg5VmFPZlJUaHZEUUpLVEN5cEI4N2xMQTk1S3cyN0YwWUZ4bGF6Sk1EVEFzMy12VmYtSHFMTVNyR2kxTTZGMVZYMHNwaXFMcVljck55MUdERVpsSGg5MUxqODBjYnhRRmRRcW1XQ01ZTkJncDYtS3E5bWh2Y1BHeko4SmUycktPMkd2QzlodkVFLXRHczNv?oc=5",
+      "description": "Ben Stokes tipped to become ‘cult hero’ at Adelaide Strikers&nbsp;&nbsp;The Independent",
+      "publishedAt": "2026-12-07T10:25:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Ben Stokes rules out England Test comeback, fears back injury - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT19SOGE4VUxzdjZlN0kzR09XLWJiXzF5V1B5OHpTZGtBM0UzVWVYRFJKYlFaeE9GTnVWYlFNLVVUQ3RMalYzOEZCRlZBZkY3X1p4MjNQcGRsTHNueGtROEEtUWJybTRzWEVqQlMwNWlNRm1xWFZqRTNGTFNZWl9NLW9hMzYtMEluZV9rN0tZWEhKQmJoWWZSX2oyOUJ3TUxPRXRwZHRobTdxZVHSAb4BQVVfeXFMTzJBalZnX0pERkE0bDRSVnUxU2UxcGxORmJBOUNSejh3VlJnTW1FcEhOeWNEeElOM09Ua3BzbVh0U2k2SjdFaVJZRFk0QzE5OTR2eWcxY3c1TmN3YWI2NzlBVUw3YmdMLU9rdGdGaGFVRnp3elFZa0R1SFdrNEVFUGY4M0lFY2xQMDdaTjZMcFl4ZmVkbzRON3BZakdpeUpKZGVxb1BxeGY4VXUtYk93RTZINzNqSkFLQ1Q4elRYUQ?oc=5",
+      "description": "Ben Stokes rules out England Test comeback, fears back injury&nbsp;&nbsp;Gulf News",
+      "publishedAt": "2026-12-03T08:24:38.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "CEAT Cricket awards 2026: Full list of winners as Shai Hope named Cricketer of the Year award - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTTE3QkItLTB3SVF2b0dHNXJXaHduR3FwVkgtakZ0M0g2OEgweGVzeGd3ODZjeU1YYlF6WVJVTHMxOFIxa2tUV0NIUDhRTTd4VFFSNXBfaGxxeFZOcDQ0ZHNCMUZ4Z2tfQVh3SU5GaG9FVmVuV0ZkNThWV2NGeHlsWV9uR1NCaDhFYVhwS2RBOA?oc=5",
+      "description": "CEAT Cricket awards 2026: Full list of winners as Shai Hope named Cricketer of the Year award&nbsp;&nbsp;Yahoo Sports",
+      "publishedAt": "2026-12-08T15:49:19.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Fatima Sana returns to lead Pakistan Women against West Indies - Cricket World",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVHZVczVy02M19kTTNTOWNVTDZLM2pMajd0QVRLV2N4aTV1Y2VsaHgxbXdrX1VtUldYb0piYkpkdTRFajdYbTJvR29rUjdRUTRheXZoRVd6dVpFNUdJQUh5TkZoMWlSSWl2ck9ObFNFLWNIRW84MVRVNHFQZjg4MU9FRmN6Ti1QUS1jdXo1UExKc19CamQ0SGtOTUpsbXRQdzJRTQ?oc=5",
+      "description": "Fatima Sana returns to lead Pakistan Women against West Indies&nbsp;&nbsp;Cricket World",
+      "publishedAt": "2026-12-08T11:36:05.000Z",
+      "source": {
+        "name": "Google News"
       },
       "urlToImage": null
     }
   ],
-  "culture": [],
+  "culture": [
+    {
+      "title": "Twenty20 cricket | Rules, History, World Cup, 2026, Scores, Matches, Highlights, Rankings, Schedule, & Facts - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Odk91S3pNRGZOaml6OS16elJSRHhxMkxaZ09ERmFveVNnU2FuNmRaSGk4OVZvSGdFb1hveG1DRGZWZi1XQzVxNUdlV08tLXRDS2Q5U1docjJKWHY4b0c4?oc=5",
+      "description": "Twenty20 cricket | Rules, History, World Cup, 2026, Scores, Matches, Highlights, Rankings, Schedule, & Facts&nbsp;&nbsp;Britannica",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Cricket World Cup | Schedule, Matches, Winners, Women’s Edition, & Facts - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51MXFtQ0xFbEJ5WFExU1Zqd0hqa3Y4bjZ6d19LdUE2cy03X0VYR3h2NkdXME1MYXFZMW1BRDduZnQ2VTAxOFV3ZG1VMEtNdkRrSzRRUHJMeU5qa2pRd0g4OA?oc=5",
+      "description": "Cricket World Cup | Schedule, Matches, Winners, Women’s Edition, & Facts&nbsp;&nbsp;Britannica",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "A beginner's guide to Sandpapergate and the ongoing fallout - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3lPbDB6T3JKc3ZfLXBmdzRpUUVVS1MyaUJpcXdRSTFYT095ZGJZOE9PXzEzd1ZGT25HVFNDTFJudEdlN1lzQ044dDAyWW8zZ3RPcU1kOGl6SG44QWEtOGtNUHVJbnhmUWxCUVNmbkNnRDRjQ1B5azlSNjE2TWdvV1pfTE1sSTJCUjJPSXNn?oc=5",
+      "description": "A beginner's guide to Sandpapergate and the ongoing fallout&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "All 28 sixes as Sooryavanshi obliterates records - Fox Sports",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSVJibTF6eENKUk9tS01kaEMxMVFDRmdlSDJuWDRTaGVpMXctT3RFd1djVEVqaDJfR1hOd0QwVGR1aE5ZZW9FWEVac1g2NTM3b0Ryekp5QjA1V1hrZFpVYmszSFU3Q1M2Z1lVWXg2ZFo4Q0M4c21RZUE4TTE4T1Jjb3hpc2NtMlhjbG9wUTVLN1Ezc2J5OU5JTnNrek1QXzZ1SktCYmZtTDdhc19fekxnaGo3WjVjaUxuN2ZTMzlndw?oc=5",
+      "description": "All 28 sixes as Sooryavanshi obliterates records&nbsp;&nbsp;Fox Sports",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Basin Reserve: History, Records and India's Memorable Test Moments at Wellington - Cricketnmore",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWZoMWx2RXh5b0QxdFB6WTFmeDQzcWVjcWJ2bF9qT2hNOTBXdjFScUhFZ2FpRk5aMWpZU1hRNUxPM21qVkpfT1ZkZHlnVEdaREtXSmREcklqNzd1Z0FBX3JtUUR4REQxWExHOHgwaFFkOWNkeWRGOFJIQm5WeHlBTVFvdTNBdUVFTnlnM1BtYUdzMmxLWC1JVFZDamdDbDd2LW1BN0tFbHMtaTN5WW01U0RlaVJ2WVhTRGJJWVhyN1RnWjhO0gHKAUFVX3lxTFBqRUVjQ2phYUduS1BfM1ExQUpoRmRTZDQzeEpsN0lrREJqbFhMQXVhNHRPcDV1T1VNN1BzYVNrQVZWTTFjR3Q3Y3B5dU1oQUNDTEwzeUdNUDd2OF92bHdrMkRUTHRQWHRJVnlIRmVodUU2aV9taExfdG9aMEVUemtzaTR1T1dhV3BxVmF2LXdFYnoxT1l3WDN2NHk3OG1OQlVIZzBXeG5FeEV5R1VFZFJuNjVuTGVFT0RfY0pYUV9qRWxVYkh0a0VUYVE?oc=5",
+      "description": "Basin Reserve: History, Records and India's Memorable Test Moments at Wellington&nbsp;&nbsp;Cricketnmore",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "source": {
+        "name": "Google News"
+      },
+      "urlToImage": null
+    }
+  ],
   "videos": []
 }
