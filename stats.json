@@ -1,11 +1,41 @@
 {
-  "lastUpdated": "2026-12-09T08:01:00.449Z",
+  "lastUpdated": "2026-12-09T14:02:28.176Z",
   "recentMatches": [
+    {
+      "id": "a1616248-e31a-4011-bb0e-e188f8c48e30",
+      "name": "Singapore vs Uzbekistan, 1st T20I, Uzbekistan tour of Singapore, 2026",
+      "matchType": "t20",
+      "status": "Singapore opt to bat",
+      "venue": "Singapore National Cricket Ground, Singapore",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T10:00:00",
+      "teams": [
+        "Singapore",
+        "Uzbekistan"
+      ],
+      "teamInfo": [
+        {
+          "name": "Singapore",
+          "shortname": "SGP",
+          "img": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48"
+        },
+        {
+          "name": "Uzbekistan",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "17128724-4666-44e3-b4a3-6319b929c140",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
     {
       "id": "9d23263b-4a1d-4c43-81b2-9db0d1ca4b34",
       "name": "Jersey vs Uganda, 10th Match, ICC Cricket World Cup Qualifier Play-off 2026",
       "matchType": "t20",
-      "status": "Jersey need 203 runs",
+      "status": "Uganda won by 32 runs",
       "venue": "Mulpani Cricket Ground, Kathmandu",
       "date": "2026-12-09",
       "dateTimeGMT": "2026-12-09T03:15:00",
@@ -33,9 +63,9 @@
           "inning": "Uganda Inning 1"
         },
         {
-          "r": 89,
-          "w": 1,
-          "o": 12,
+          "r": 259,
+          "w": 10,
+          "o": 49.1,
           "inning": "Jersey Inning 1"
         }
       ],
@@ -44,13 +74,13 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "253bb9f7-f05a-4b70-9f89-792f555e1dfc",
       "name": "Canada vs Italy, 9th Match, ICC Cricket World Cup Qualifier Play-off 2026",
       "matchType": "t20",
-      "status": "Italy need 174 runs",
+      "status": "Italy won by 6 wkts",
       "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
       "date": "2026-12-09",
       "dateTimeGMT": "2026-12-09T03:15:00",
@@ -78,9 +108,9 @@
           "inning": "Canada Inning 1"
         },
         {
-          "r": 60,
-          "w": 2,
-          "o": 12.2,
+          "r": 234,
+          "w": 4,
+          "o": 46.4,
           "inning": "Italy Inning 1"
         }
       ],
@@ -89,7 +119,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340",
@@ -265,6 +295,92 @@
         }
       ],
       "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "153cbda3-d0df-4193-a520-78b9ca272b68",
+      "name": "Haryana Warriors vs Meru Thunders, 13th Match, Super 90 League 2026",
+      "matchType": "t20",
+      "status": "Haryana Warriors need 76 runs in 48 balls",
+      "venue": "Gymkhana Club Ground, Nairobi",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T11:00:00",
+      "teams": [
+        "Haryana Warriors",
+        "Meru Thunders"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Meru Thunders",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 166,
+          "w": 3,
+          "o": 15,
+          "inning": "Meru Thunders Inning 1"
+        },
+        {
+          "r": 91,
+          "w": 0,
+          "o": 7,
+          "inning": "Haryana Warriors Inning 1"
+        }
+      ],
+      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "2d64da76-3700-4d7d-8eff-5742b62cb002",
+      "name": "Punjab Titans vs Eldoret Tigers, 12th Match, Super 90 League 2026",
+      "matchType": "t20",
+      "status": "Punjab Titans won by 22 runs",
+      "venue": "Gymkhana Club Ground, Nairobi",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T08:00:00",
+      "teams": [
+        "Punjab Titans",
+        "Eldoret Tigers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Eldoret Tigers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Punjab Titans",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 123,
+          "w": 9,
+          "o": 15,
+          "inning": "punjab titans Inning 1"
+        },
+        {
+          "r": 101,
+          "w": 9,
+          "o": 15,
+          "inning": "Punjab Titans,Eldoret Tigers Inning 1"
+        }
+      ],
+      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -577,7 +693,7 @@
       "id": "2f49daa3-4414-48b0-87ba-ba47f3285e75",
       "name": "Maldives vs Nepal A, 10th Match, Gelephu Mens T20I Series, 2026",
       "matchType": "t20",
-      "status": "Nepal A opt to bat",
+      "status": "Nepal A won by 164 runs",
       "venue": "Gelephu International Cricket Ground, Gelephu",
       "date": "2026-12-09",
       "dateTimeGMT": "2026-12-09T07:30:00",
@@ -598,10 +714,16 @@
       ],
       "score": [
         {
-          "r": 13,
-          "w": 0,
-          "o": 2,
+          "r": 271,
+          "w": 3,
+          "o": 20,
           "inning": "nepal a Inning 1"
+        },
+        {
+          "r": 101,
+          "w": 10,
+          "o": 17.4,
+          "inning": "Maldives,Nepal A Inning 1"
         }
       ],
       "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
@@ -609,7 +731,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "9e4c4771-73bb-465a-96d7-858c882d6d00",
@@ -963,139 +1085,6 @@
         }
       ],
       "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "576a2223-eb50-4583-b7db-3719bc38c7b5",
-      "name": "Kuwait vs Canada, 4th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Kuwait won by 3 wkts",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T04:15:00",
-      "teams": [
-        "Kuwait",
-        "Canada"
-      ],
-      "teamInfo": [
-        {
-          "name": "Canada",
-          "shortname": "CAN",
-          "img": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=48"
-        },
-        {
-          "name": "Kuwait",
-          "shortname": "KUW",
-          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 172,
-          "w": 10,
-          "o": 48,
-          "inning": "Canada Inning 1"
-        },
-        {
-          "r": 177,
-          "w": 7,
-          "o": 40.1,
-          "inning": "Kuwait Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "c395d6d0-e219-491b-b168-9692b883829f",
-      "name": "United Arab Emirates vs Jersey, 3rd Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "United Arab Emirates won by 8 wkts",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T04:15:00",
-      "teams": [
-        "United Arab Emirates",
-        "Jersey"
-      ],
-      "teamInfo": [
-        {
-          "name": "Jersey",
-          "shortname": "JER",
-          "img": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48"
-        },
-        {
-          "name": "United Arab Emirates",
-          "shortname": "UAE",
-          "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 105,
-          "w": 10,
-          "o": 38.1,
-          "inning": "Jersey Inning 1"
-        },
-        {
-          "r": 106,
-          "w": 2,
-          "o": 19.4,
-          "inning": "United Arab Emirates Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "ccfb41e5-6c4f-416a-9bf7-2d4418aeef13",
-      "name": "Gujarat Badgers vs Himachal Titans, 51st Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Gujarat Badgers won by 4 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-08",
-      "dateTimeGMT": "2026-12-08T15:30:00",
-      "teams": [
-        "Gujarat Badgers",
-        "Himachal Titans"
-      ],
-      "teamInfo": [
-        {
-          "name": "Gujarat Badgers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Himachal Titans",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 69,
-          "w": 10,
-          "o": 8.5,
-          "inning": "himachal titans Inning 1"
-        },
-        {
-          "r": 70,
-          "w": 6,
-          "o": 8,
-          "inning": "Gujarat Badgers,Himachal Titans Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
