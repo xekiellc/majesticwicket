@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:02:35.308Z",
+  "lastUpdated": "2026-12-09T02:03:01.051Z",
   "recentMatches": [
     {
       "id": "d45e1f27-c9f6-48c5-b6dc-1d74a2f99340",
@@ -573,6 +573,51 @@
       "matchEnded": true
     },
     {
+      "id": "032c2fd6-3526-4ada-add3-ec06d1f76427",
+      "name": "West Indies Women vs Pakistan Women, 1st T20I, Pakistan Women tour of West Indies, 2026",
+      "matchType": "t20",
+      "status": "West Indies Women won by 6 wkts",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "date": "2026-12-08",
+      "dateTimeGMT": "2026-12-08T22:30:00",
+      "teams": [
+        "West Indies Women",
+        "Pakistan Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Pakistan Women",
+          "shortname": "PAKW",
+          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
+        },
+        {
+          "name": "West Indies Women",
+          "shortname": "WIW",
+          "img": "https://g.cricapi.com/iapi/102-637877078650138806.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 135,
+          "w": 7,
+          "o": 20,
+          "inning": "Pakistan Women Inning 1"
+        },
+        {
+          "r": 136,
+          "w": 4,
+          "o": 17.1,
+          "inning": "West Indies Women Inning 1"
+        }
+      ],
+      "series_id": "bcc7dccd-731b-4adf-8a62-8abee635a397",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
       "id": "f4a28590-2a1f-42eb-906c-fcb965520466",
       "name": "Bhutan vs Thailand, 6th Match, Gelephu Mens T20I Series, 2026",
       "matchType": "t20",
@@ -1051,49 +1096,6 @@
         }
       ],
       "series_id": "51e89ccc-40d2-4655-9df9-3f4349db1ba5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "78977a00-b24c-4fd9-8865-62ff0f1a9c95",
-      "name": "Gujarat Badgers vs Chola Kings Tamilnadu, 49th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Gujarat Badgers won by 21 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-07",
-      "dateTimeGMT": "2026-12-07T15:30:00",
-      "teams": [
-        "Gujarat Badgers",
-        "Chola Kings Tamilnadu"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chola Kings Tamilnadu",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Gujarat Badgers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 103,
-          "w": 5,
-          "o": 9,
-          "inning": "Gujarat Badgers Inning 1"
-        },
-        {
-          "r": 82,
-          "w": 5,
-          "o": 9,
-          "inning": "Chola Kings Tamilnadu Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
