@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T14:02:28.176Z",
+  "lastUpdated": "2026-12-09T20:03:41.036Z",
   "recentMatches": [
     {
       "id": "a1616248-e31a-4011-bb0e-e188f8c48e30",
@@ -305,7 +305,7 @@
       "id": "153cbda3-d0df-4193-a520-78b9ca272b68",
       "name": "Haryana Warriors vs Meru Thunders, 13th Match, Super 90 League 2026",
       "matchType": "t20",
-      "status": "Haryana Warriors need 76 runs in 48 balls",
+      "status": "Haryana Warriors won by 7 wkts",
       "venue": "Gymkhana Club Ground, Nairobi",
       "date": "2026-12-09",
       "dateTimeGMT": "2026-12-09T11:00:00",
@@ -331,9 +331,9 @@
           "inning": "Meru Thunders Inning 1"
         },
         {
-          "r": 91,
-          "w": 0,
-          "o": 7,
+          "r": 167,
+          "w": 3,
+          "o": 12.2,
           "inning": "Haryana Warriors Inning 1"
         }
       ],
@@ -342,7 +342,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "2d64da76-3700-4d7d-8eff-5742b62cb002",
@@ -594,92 +594,6 @@
           "w": 3,
           "o": 14.3,
           "inning": "London Giants,Meru Thunders Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "63bc98f1-734a-4cd2-b4d7-2da5b8ab4544",
-      "name": "Meru Thunders vs Punjab Titans, 5th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Punjab Titans won by 1 run",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T11:00:00",
-      "teams": [
-        "Meru Thunders",
-        "Punjab Titans"
-      ],
-      "teamInfo": [
-        {
-          "name": "Meru Thunders",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Punjab Titans",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 128,
-          "w": 9,
-          "o": 15,
-          "inning": "punjab titans Inning 1"
-        },
-        {
-          "r": 127,
-          "w": 6,
-          "o": 15,
-          "inning": "Meru Thunders,Punjab Titans Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "8faaa8dc-cfa3-479a-a47b-13bfbe1d8a1c",
-      "name": "London Giants vs Eldoret Tigers, 4th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Eldoret Tigers won by 15 runs",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T08:00:00",
-      "teams": [
-        "London Giants",
-        "Eldoret Tigers"
-      ],
-      "teamInfo": [
-        {
-          "name": "Eldoret Tigers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "London Giants",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 102,
-          "w": 8,
-          "o": 15,
-          "inning": "eldoret tigers Inning 1"
-        },
-        {
-          "r": 87,
-          "w": 8,
-          "o": 15,
-          "inning": "London Giants,Eldoret Tigers Inning 1"
         }
       ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
@@ -1003,43 +917,42 @@
       "matchEnded": true
     },
     {
-      "id": "3da553bb-1b0a-457b-91c9-afcb41f7269f",
-      "name": "Nepal A vs Thailand, 4th Match, Gelephu Mens T20I Series, 2026",
+      "id": "b50868e0-cb32-4ad9-b3af-4cf868b9bb15",
+      "name": "Chola Kings Tamilnadu vs UP Purvanchal, 57th Match, Group C, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "Nepal A won by 76 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T07:30:00",
+      "status": "Chola Kings Tamilnadu won by 4 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T15:30:00",
       "teams": [
-        "Nepal A",
-        "Thailand"
+        "Chola Kings Tamilnadu",
+        "UP Purvanchal"
       ],
       "teamInfo": [
         {
-          "name": "Nepal A",
+          "name": "Chola Kings Tamilnadu",
           "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
+          "name": "Up Purvanchal",
+          "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 154,
-          "w": 8,
-          "o": 20,
-          "inning": "nepal a Inning 1"
+          "r": 44,
+          "w": 10,
+          "o": 8.5,
+          "inning": "UP Purvanchal Inning 1"
         },
         {
-          "r": 78,
+          "r": 40,
           "w": 10,
-          "o": 17.3,
-          "inning": "Nepal A,Thailand Inning 1"
+          "o": 9,
+          "inning": "Chola Kings Tamilnadu Inning 1"
         }
       ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -1047,44 +960,128 @@
       "matchEnded": true
     },
     {
-      "id": "dc25443c-c471-4675-907a-7d2ecefa2ce5",
-      "name": "Bahrain vs Bhutan, 3rd Match, Gelephu Mens T20I Series, 2026",
+      "id": "ab722b45-d830-4c61-9be4-c44dd484518f",
+      "name": "Assam Rhinos vs WB Maa Dugga Warriors, 56th Match, Group C, Indian Softball Cricket League 2026",
       "matchType": "t20",
-      "status": "Bahrain won by 8 wkts",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-05",
-      "dateTimeGMT": "2026-12-05T03:30:00",
+      "status": "WB Maa Dugga Warriors won by 2 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T13:30:00",
       "teams": [
-        "Bahrain",
-        "Bhutan"
+        "Assam Rhinos",
+        "WB Maa Dugga Warriors"
       ],
       "teamInfo": [
         {
-          "name": "Bahrain",
-          "shortname": "BHR",
-          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
+          "name": "Assam Rhinos",
+          "img": "https://h.cricapi.com/img/icon512.png"
         },
         {
-          "name": "Bhutan",
-          "shortname": "BHU",
-          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
+          "name": "Wb Maa Dugga Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
       "score": [
         {
-          "r": 93,
-          "w": 10,
-          "o": 19.1,
-          "inning": "Bhutan Inning 1"
+          "r": 69,
+          "w": 6,
+          "o": 9,
+          "inning": "assam rhinos Inning 1"
         },
         {
-          "r": 96,
-          "w": 2,
-          "o": 14.4,
-          "inning": "Bahrain Inning 1"
+          "r": 71,
+          "w": 8,
+          "o": 6.5,
+          "inning": "Assam Rhinos,WB Maa Dugga Warriors Inning 1"
         }
       ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "59cf9c1b-6ded-470a-9656-41d328f0ffdf",
+      "name": "Himachal Titans vs OD Kalinga Knights, 55th Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Himachal Titans won by 7 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T11:30:00",
+      "teams": [
+        "Himachal Titans",
+        "OD Kalinga Knights"
+      ],
+      "teamInfo": [
+        {
+          "name": "Himachal Titans",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Od Kalinga Knights",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 81,
+          "w": 9,
+          "o": 9,
+          "inning": "himachal titans Inning 1"
+        },
+        {
+          "r": 74,
+          "w": 6,
+          "o": 9,
+          "inning": "Himachal Titans,OD Kalinga Knights Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "4af67481-f00e-47ed-a306-8b3411a2b2e2",
+      "name": "WB Maa Dugga Warriors vs Chola Kings Tamilnadu, 54th Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "WB Maa Dugga Warriors won by 10 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-09",
+      "dateTimeGMT": "2026-12-09T09:30:00",
+      "teams": [
+        "WB Maa Dugga Warriors",
+        "Chola Kings Tamilnadu"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chola Kings Tamilnadu",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Wb Maa Dugga Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 139,
+          "w": 5,
+          "o": 9,
+          "inning": "WB Maa Dugga Warriors Inning 1"
+        },
+        {
+          "r": 129,
+          "w": 7,
+          "o": 9,
+          "inning": "Chola Kings Tamilnadu Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
