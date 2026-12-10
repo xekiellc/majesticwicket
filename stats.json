@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-10T02:02:52.571Z",
+  "lastUpdated": "2026-12-10T08:02:41.713Z",
   "recentMatches": [
     {
       "id": "a1616248-e31a-4011-bb0e-e188f8c48e30",
       "name": "Singapore vs Uzbekistan, 1st T20I, Uzbekistan tour of Singapore, 2026",
       "matchType": "t20",
-      "status": "Singapore opt to bat",
+      "status": "Singapore won by 119 runs",
       "venue": "Singapore National Cricket Ground, Singapore",
       "date": "2026-12-09",
       "dateTimeGMT": "2026-12-09T10:00:00",
@@ -24,8 +24,112 @@
           "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
+      "score": [
+        {
+          "r": 230,
+          "w": 4,
+          "o": 20,
+          "inning": "singapore Inning 1"
+        },
+        {
+          "r": 111,
+          "w": 7,
+          "o": 20,
+          "inning": "Singapore,Uzbekistan Inning 1"
+        }
+      ],
       "series_id": "17128724-4666-44e3-b4a3-6319b929c140",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "e7a8b281-cb88-4753-b4fa-5054d0650d45",
+      "name": "Kuwait vs Namibia, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Kuwait need 367 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T03:15:00",
+      "teams": [
+        "Kuwait",
+        "Namibia"
+      ],
+      "teamInfo": [
+        {
+          "name": "Kuwait",
+          "shortname": "KUW",
+          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
+        },
+        {
+          "name": "Namibia",
+          "shortname": "NAM",
+          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 391,
+          "w": 5,
+          "o": 50,
+          "inning": "namibia Inning 1"
+        },
+        {
+          "r": 25,
+          "w": 3,
+          "o": 5,
+          "inning": "Kuwait,Namibia Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "1d00e75a-133c-43b9-9c34-76497b86f2a7",
+      "name": "Nepal vs United Arab Emirates, 11th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "United Arab Emirates need 127 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T03:15:00",
+      "teams": [
+        "Nepal",
+        "United Arab Emirates"
+      ],
+      "teamInfo": [
+        {
+          "name": "Nepal",
+          "shortname": "NEP",
+          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+        },
+        {
+          "name": "United Arab Emirates",
+          "shortname": "UAE",
+          "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 141,
+          "w": 10,
+          "o": 39.2,
+          "inning": "Nepal Inning 1"
+        },
+        {
+          "r": 15,
+          "w": 4,
+          "o": 5.1,
+          "inning": "United Arab Emirates Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -300,6 +404,36 @@
       "hasSquad": false,
       "matchStarted": true,
       "matchEnded": true
+    },
+    {
+      "id": "7912ea0f-3246-42b2-8a87-dcef09115a69",
+      "name": "Delhi Royals vs Nairobi Lions, 14th Match, Super 90 League 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 10, 08:30 GMT",
+      "venue": "Gymkhana Club Ground, Nairobi",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T08:00:00",
+      "teams": [
+        "Delhi Royals",
+        "Nairobi Lions"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi Royals",
+          "shortname": "DR",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Nairobi Lions",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
     },
     {
       "id": "153cbda3-d0df-4193-a520-78b9ca272b68",
@@ -948,135 +1082,6 @@
         {
           "r": 40,
           "w": 10,
-          "o": 9,
-          "inning": "Chola Kings Tamilnadu Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "ab722b45-d830-4c61-9be4-c44dd484518f",
-      "name": "Assam Rhinos vs WB Maa Dugga Warriors, 56th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "WB Maa Dugga Warriors won by 2 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-09",
-      "dateTimeGMT": "2026-12-09T13:30:00",
-      "teams": [
-        "Assam Rhinos",
-        "WB Maa Dugga Warriors"
-      ],
-      "teamInfo": [
-        {
-          "name": "Assam Rhinos",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Wb Maa Dugga Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 69,
-          "w": 6,
-          "o": 9,
-          "inning": "assam rhinos Inning 1"
-        },
-        {
-          "r": 71,
-          "w": 8,
-          "o": 6.5,
-          "inning": "Assam Rhinos,WB Maa Dugga Warriors Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "59cf9c1b-6ded-470a-9656-41d328f0ffdf",
-      "name": "Himachal Titans vs OD Kalinga Knights, 55th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Himachal Titans won by 7 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-09",
-      "dateTimeGMT": "2026-12-09T11:30:00",
-      "teams": [
-        "Himachal Titans",
-        "OD Kalinga Knights"
-      ],
-      "teamInfo": [
-        {
-          "name": "Himachal Titans",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Od Kalinga Knights",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 81,
-          "w": 9,
-          "o": 9,
-          "inning": "himachal titans Inning 1"
-        },
-        {
-          "r": 74,
-          "w": 6,
-          "o": 9,
-          "inning": "Himachal Titans,OD Kalinga Knights Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "4af67481-f00e-47ed-a306-8b3411a2b2e2",
-      "name": "WB Maa Dugga Warriors vs Chola Kings Tamilnadu, 54th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "WB Maa Dugga Warriors won by 10 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-09",
-      "dateTimeGMT": "2026-12-09T09:30:00",
-      "teams": [
-        "WB Maa Dugga Warriors",
-        "Chola Kings Tamilnadu"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chola Kings Tamilnadu",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Wb Maa Dugga Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 139,
-          "w": 5,
-          "o": 9,
-          "inning": "WB Maa Dugga Warriors Inning 1"
-        },
-        {
-          "r": 129,
-          "w": 7,
           "o": 9,
           "inning": "Chola Kings Tamilnadu Inning 1"
         }
