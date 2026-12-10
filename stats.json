@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T08:02:41.713Z",
+  "lastUpdated": "2026-12-10T14:01:27.792Z",
   "recentMatches": [
     {
       "id": "a1616248-e31a-4011-bb0e-e188f8c48e30",
@@ -49,7 +49,7 @@
       "id": "e7a8b281-cb88-4753-b4fa-5054d0650d45",
       "name": "Kuwait vs Namibia, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026",
       "matchType": "t20",
-      "status": "Kuwait need 367 runs",
+      "status": "Namibia won by 240 runs",
       "venue": "Mulpani Cricket Ground, Kathmandu",
       "date": "2026-12-10",
       "dateTimeGMT": "2026-12-10T03:15:00",
@@ -77,9 +77,9 @@
           "inning": "namibia Inning 1"
         },
         {
-          "r": 25,
-          "w": 3,
-          "o": 5,
+          "r": 151,
+          "w": 10,
+          "o": 33.5,
           "inning": "Kuwait,Namibia Inning 1"
         }
       ],
@@ -88,13 +88,13 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "1d00e75a-133c-43b9-9c34-76497b86f2a7",
       "name": "Nepal vs United Arab Emirates, 11th Match, ICC Cricket World Cup Qualifier Play-off 2026",
       "matchType": "t20",
-      "status": "United Arab Emirates need 127 runs",
+      "status": "Nepal won by 64 runs",
       "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
       "date": "2026-12-10",
       "dateTimeGMT": "2026-12-10T03:15:00",
@@ -122,9 +122,9 @@
           "inning": "Nepal Inning 1"
         },
         {
-          "r": 15,
-          "w": 4,
-          "o": 5.1,
+          "r": 77,
+          "w": 10,
+          "o": 25.3,
           "inning": "United Arab Emirates Inning 1"
         }
       ],
@@ -133,7 +133,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "9d23263b-4a1d-4c43-81b2-9db0d1ca4b34",
@@ -406,10 +406,53 @@
       "matchEnded": true
     },
     {
+      "id": "88ccc7b8-b4a7-4415-a331-992e54db5cc1",
+      "name": "London Giants vs Punjab Titans, 15th Match, Super 90 League 2026",
+      "matchType": "t20",
+      "status": "London Giants need 56 runs in 40 balls",
+      "venue": "Gymkhana Club Ground, Nairobi",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T11:00:00",
+      "teams": [
+        "London Giants",
+        "Punjab Titans"
+      ],
+      "teamInfo": [
+        {
+          "name": "London Giants",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Punjab Titans",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 134,
+          "w": 10,
+          "o": 15,
+          "inning": "Punjab Titans Inning 1"
+        },
+        {
+          "r": 79,
+          "w": 4,
+          "o": 8.2,
+          "inning": "London Giants Inning 1"
+        }
+      ],
+      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
       "id": "7912ea0f-3246-42b2-8a87-dcef09115a69",
       "name": "Delhi Royals vs Nairobi Lions, 14th Match, Super 90 League 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 10, 08:30 GMT",
+      "status": "Nairobi Lions won by 9 wkts",
       "venue": "Gymkhana Club Ground, Nairobi",
       "date": "2026-12-10",
       "dateTimeGMT": "2026-12-10T08:00:00",
@@ -428,12 +471,26 @@
           "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
+      "score": [
+        {
+          "r": 162,
+          "w": 4,
+          "o": 15,
+          "inning": "Delhi Royals Inning 1"
+        },
+        {
+          "r": 163,
+          "w": 1,
+          "o": 10.4,
+          "inning": "Nairobi Lions Inning 1"
+        }
+      ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "153cbda3-d0df-4193-a520-78b9ca272b68",
@@ -1044,49 +1101,6 @@
         }
       ],
       "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "b50868e0-cb32-4ad9-b3af-4cf868b9bb15",
-      "name": "Chola Kings Tamilnadu vs UP Purvanchal, 57th Match, Group C, Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Chola Kings Tamilnadu won by 4 runs",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-09",
-      "dateTimeGMT": "2026-12-09T15:30:00",
-      "teams": [
-        "Chola Kings Tamilnadu",
-        "UP Purvanchal"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chola Kings Tamilnadu",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Up Purvanchal",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 44,
-          "w": 10,
-          "o": 8.5,
-          "inning": "UP Purvanchal Inning 1"
-        },
-        {
-          "r": 40,
-          "w": 10,
-          "o": 9,
-          "inning": "Chola Kings Tamilnadu Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
