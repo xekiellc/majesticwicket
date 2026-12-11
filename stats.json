@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T14:01:27.792Z",
+  "lastUpdated": "2026-12-11T02:01:04.723Z",
   "recentMatches": [
     {
       "id": "a1616248-e31a-4011-bb0e-e188f8c48e30",
@@ -316,100 +316,10 @@
       "matchEnded": true
     },
     {
-      "id": "26c90ef7-0584-4739-bed7-9047b6084b3d",
-      "name": "Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Namibia won by 159 runs (47 Overs game due to fog)",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "date": "2026-12-06",
-      "dateTimeGMT": "2026-12-06T03:15:00",
-      "teams": [
-        "Italy",
-        "Namibia"
-      ],
-      "teamInfo": [
-        {
-          "name": "Italy",
-          "shortname": "ITA",
-          "img": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48"
-        },
-        {
-          "name": "Namibia",
-          "shortname": "NAM",
-          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 271,
-          "w": 4,
-          "o": 47,
-          "inning": "Namibia Inning 1"
-        },
-        {
-          "r": 112,
-          "w": 10,
-          "o": 24.4,
-          "inning": "Italy Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "0f28e951-2b1c-4900-aadd-dab6b9fa1ec2",
-      "name": "Nepal vs Uganda, 5th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Nepal won by 66 runs",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-12-06",
-      "dateTimeGMT": "2026-12-06T03:15:00",
-      "teams": [
-        "Nepal",
-        "Uganda"
-      ],
-      "teamInfo": [
-        {
-          "name": "Nepal",
-          "shortname": "NEP",
-          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
-        },
-        {
-          "name": "Uganda",
-          "shortname": "UGA",
-          "img": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 209,
-          "w": 10,
-          "o": 47.3,
-          "inning": "Nepal Inning 1"
-        },
-        {
-          "r": 143,
-          "w": 10,
-          "o": 42.2,
-          "inning": "Uganda Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
       "id": "88ccc7b8-b4a7-4415-a331-992e54db5cc1",
       "name": "London Giants vs Punjab Titans, 15th Match, Super 90 League 2026",
       "matchType": "t20",
-      "status": "London Giants need 56 runs in 40 balls",
+      "status": "Punjab Titans won by 28 runs",
       "venue": "Gymkhana Club Ground, Nairobi",
       "date": "2026-12-10",
       "dateTimeGMT": "2026-12-10T11:00:00",
@@ -435,9 +345,9 @@
           "inning": "Punjab Titans Inning 1"
         },
         {
-          "r": 79,
-          "w": 4,
-          "o": 8.2,
+          "r": 106,
+          "w": 10,
+          "o": 13.4,
           "inning": "London Giants Inning 1"
         }
       ],
@@ -446,7 +356,7 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
-      "matchEnded": false
+      "matchEnded": true
     },
     {
       "id": "7912ea0f-3246-42b2-8a87-dcef09115a69",
@@ -699,92 +609,6 @@
           "w": 3,
           "o": 7,
           "inning": "Punjab Titans Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "cc56e29c-7d6d-4400-9262-f25e09e97ca8",
-      "name": "Nairobi Lions vs Haryana Warriors, 7th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Nairobi Lions won by 6 wkts",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-06",
-      "dateTimeGMT": "2026-12-06T11:00:00",
-      "teams": [
-        "Nairobi Lions",
-        "Haryana Warriors"
-      ],
-      "teamInfo": [
-        {
-          "name": "Haryana Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Nairobi Lions",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 112,
-          "w": 7,
-          "o": 15,
-          "inning": "Haryana Warriors Inning 1"
-        },
-        {
-          "r": 115,
-          "w": 4,
-          "o": 12.5,
-          "inning": "Nairobi Lions Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "a03fcb42-136a-4210-87b7-528f7160301e",
-      "name": "London Giants vs Meru Thunders, 6th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Meru Thunders won by 7 wkts",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-06",
-      "dateTimeGMT": "2026-12-06T08:00:00",
-      "teams": [
-        "London Giants",
-        "Meru Thunders"
-      ],
-      "teamInfo": [
-        {
-          "name": "London Giants",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Meru Thunders",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 154,
-          "w": 8,
-          "o": 15,
-          "inning": "london giants Inning 1"
-        },
-        {
-          "r": 155,
-          "w": 3,
-          "o": 14.3,
-          "inning": "London Giants,Meru Thunders Inning 1"
         }
       ],
       "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
@@ -1101,6 +925,178 @@
         }
       ],
       "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "935520f3-99be-42ba-b533-df5e339b1367",
+      "name": "Chhattisgarh Cheetahs vs Kadhamba Kings Goa, 59th Match, Group A, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Kadhamba Kings Goa won by 26 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T15:30:00",
+      "teams": [
+        "Chhattisgarh Cheetahs",
+        "Kadhamba Kings Goa"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chhattisgarh Cheetahs",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Kadhamba Kings Goa",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 106,
+          "w": 6,
+          "o": 9,
+          "inning": "kadhamba kings goa Inning 1"
+        },
+        {
+          "r": 80,
+          "w": 6,
+          "o": 9,
+          "inning": "Chhattisgarh Cheetahs,Kadhamba Kings Goa Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "8d6589dc-489a-4696-b078-9c970f06d0a2",
+      "name": "Delhi Dare Strikers vs WB Maa Dugga Warriors, 61st Match, Super 16 (C2 V C4), Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "WB Maa Dugga Warriors won by 3 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T13:30:00",
+      "teams": [
+        "Delhi Dare Strikers",
+        "WB Maa Dugga Warriors"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi Dare Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Wb Maa Dugga Warriors",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 71,
+          "w": 9,
+          "o": 9,
+          "inning": "delhi dare strikers Inning 1"
+        },
+        {
+          "r": 72,
+          "w": 7,
+          "o": 9,
+          "inning": "Delhi Dare Strikers,WB Maa Dugga Warriors Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "d4b08bee-33f2-4298-80a4-c328211d0505",
+      "name": "Gujarat Badgers vs OD Kalinga Knights, 60th Match, Super 16 (C1 V C3), Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Gujarat Badgers won by 9 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T11:30:00",
+      "teams": [
+        "Gujarat Badgers",
+        "OD Kalinga Knights"
+      ],
+      "teamInfo": [
+        {
+          "name": "Gujarat Badgers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Od Kalinga Knights",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 38,
+          "w": 9,
+          "o": 9,
+          "inning": "OD Kalinga Knights Inning 1"
+        },
+        {
+          "r": 40,
+          "w": 1,
+          "o": 3,
+          "inning": "Gujarat Badgers Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "611ff48f-e13d-43c3-ab6f-87a83eed3110",
+      "name": "Delhi Dare Strikers vs Gujarat Badgers, 58th Match, Group C, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Delhi Dare Strikers won by 8 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T09:30:00",
+      "teams": [
+        "Delhi Dare Strikers",
+        "Gujarat Badgers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi Dare Strikers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Gujarat Badgers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 104,
+          "w": 3,
+          "o": 9,
+          "inning": "Gujarat Badgers Inning 1"
+        },
+        {
+          "r": 108,
+          "w": 2,
+          "o": 8.2,
+          "inning": "Delhi Dare Strikers Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
