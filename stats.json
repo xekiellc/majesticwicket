@@ -1,6 +1,816 @@
 {
-  "lastUpdated": "2026-12-14T02:01:07.444Z",
+  "lastUpdated": "2026-12-15T02:01:08.039Z",
   "recentMatches": [
+    {
+      "id": "9440a994-f4f9-4b71-9e7b-03ce7d5d179c",
+      "name": "Saurashtra vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Saurashtra won by 5 wkts",
+      "venue": "KSCA Cricket (2) Ground, Alur",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Saurashtra",
+        "Jharkhand"
+      ],
+      "teamInfo": [
+        {
+          "name": "Jharkhand",
+          "shortname": "JHKD",
+          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
+        },
+        {
+          "name": "Saurashtra",
+          "shortname": "SAUR",
+          "img": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 284,
+          "w": 6,
+          "o": 50,
+          "inning": "Jharkhand Inning 1"
+        },
+        {
+          "r": 289,
+          "w": 5,
+          "o": 47.2,
+          "inning": "Saurashtra Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "9b64f49d-a2bd-44bd-9066-c3dada58a7ad",
+      "name": "Jammu and Kashmir vs Gujarat, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Gujarat won by 124 runs",
+      "venue": "KSCA Cricket Ground, Alur",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Jammu and Kashmir",
+        "Gujarat"
+      ],
+      "teamInfo": [
+        {
+          "name": "Gujarat",
+          "shortname": "GUJ",
+          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
+        },
+        {
+          "name": "Jammu and Kashmir",
+          "shortname": "JK",
+          "img": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 414,
+          "w": 6,
+          "o": 50,
+          "inning": "Gujarat Inning 1"
+        },
+        {
+          "r": 290,
+          "w": 10,
+          "o": 46.5,
+          "inning": "Jammu and Kashmir Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "e3b7108b-ba09-4b1b-879a-68ee5365c2fc",
+      "name": "Haryana vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Hyderabad won by 4 runs",
+      "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Haryana",
+        "Hyderabad"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana",
+          "shortname": "HAR",
+          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
+        },
+        {
+          "name": "Hyderabad",
+          "shortname": "HYD",
+          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 283,
+          "w": 10,
+          "o": 50,
+          "inning": "Hyderabad Inning 1"
+        },
+        {
+          "r": 279,
+          "w": 8,
+          "o": 50,
+          "inning": "Haryana Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3c284155-d42a-4387-a46f-cf29fb24ee24",
+      "name": "Madhya Pradesh vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Andhra won by 4 wkts",
+      "venue": "Sanosara Cricket Ground B, Rajkot",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Madhya Pradesh",
+        "Andhra"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andhra",
+          "shortname": "AP",
+          "img": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=48"
+        },
+        {
+          "name": "Madhya Pradesh",
+          "shortname": "MP",
+          "img": "https://g.cricapi.com/iapi/44-637897797618832180.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 259,
+          "w": 8,
+          "o": 50,
+          "inning": "Madhya Pradesh Inning 1"
+        },
+        {
+          "r": 263,
+          "w": 6,
+          "o": 49.3,
+          "inning": "Andhra Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "84ede10e-a5b7-4705-826c-230db6988f63",
+      "name": "Tamil Nadu vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Tamil Nadu won by 4 runs",
+      "venue": "Sanosara Cricket Ground A, Rajkot",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Tamil Nadu",
+        "Bihar"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bihar",
+          "shortname": "BIH",
+          "img": "https://g.cricapi.com/iapi/13-637897789593616439.png?w=48"
+        },
+        {
+          "name": "Tamil Nadu",
+          "shortname": "TN",
+          "img": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 422,
+          "w": 6,
+          "o": 50,
+          "inning": "Tamil Nadu Inning 1"
+        },
+        {
+          "r": 418,
+          "w": 8,
+          "o": 50,
+          "inning": "Bihar Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "9c52ff6d-14fc-48ac-b10b-7b57ad2433fc",
+      "name": "Railways vs Uttarakhand, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Railways won by 8 wkts",
+      "venue": "Niranjan Shah Stadium C, Rajkot",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Railways",
+        "Uttarakhand"
+      ],
+      "teamInfo": [
+        {
+          "name": "Railways",
+          "shortname": "RLYS",
+          "img": "https://g.cricapi.com/iapi/75-637897802979231020.png?w=48"
+        },
+        {
+          "name": "Uttarakhand",
+          "shortname": "UTK",
+          "img": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 313,
+          "w": 8,
+          "o": 50,
+          "inning": "Uttarakhand Inning 1"
+        },
+        {
+          "r": 317,
+          "w": 2,
+          "o": 49.3,
+          "inning": "Railways Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "87de7c25-cf9b-4640-96ad-8f88f246e623",
+      "name": "Services vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Mumbai won by 100 runs",
+      "venue": "KSCA Cricket (3) Ground, Alur",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Services",
+        "Mumbai"
+      ],
+      "teamInfo": [
+        {
+          "name": "Mumbai",
+          "shortname": "MUM",
+          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
+        },
+        {
+          "name": "Services",
+          "shortname": "SER",
+          "img": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 387,
+          "w": 8,
+          "o": 50,
+          "inning": "Mumbai Inning 1"
+        },
+        {
+          "r": 287,
+          "w": 8,
+          "o": 50,
+          "inning": "Services Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "50f9d47a-1c79-4770-9ef3-04d2e82cb636",
+      "name": "Maharashtra vs Chhattisgarh, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Chhattisgarh won by 8 runs",
+      "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Maharashtra",
+        "Chhattisgarh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chhattisgarh",
+          "shortname": "CG",
+          "img": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=48"
+        },
+        {
+          "name": "Maharashtra",
+          "shortname": "MAH",
+          "img": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 347,
+          "w": 9,
+          "o": 50,
+          "inning": "Chhattisgarh Inning 1"
+        },
+        {
+          "r": 339,
+          "w": 9,
+          "o": 50,
+          "inning": "Maharashtra Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "8f1bb3cc-79e5-4a55-a7cf-44ffb7fcd524",
+      "name": "Punjab vs Himachal Pradesh, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Himachal Pradesh won by 58 runs",
+      "venue": "Gujarat College Ground, Ahmedabad",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Punjab",
+        "Himachal Pradesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Himachal Pradesh",
+          "shortname": "HP",
+          "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
+        },
+        {
+          "name": "Punjab",
+          "shortname": "PUN",
+          "img": "https://g.cricapi.com/iapi/72-637897801965344275.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 317,
+          "w": 9,
+          "o": 50,
+          "inning": "Himachal Pradesh Inning 1"
+        },
+        {
+          "r": 259,
+          "w": 10,
+          "o": 42.4,
+          "inning": "Punjab Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "5fbe4b71-df15-4cb5-94a8-7835fd27f35c",
+      "name": "Chandigarh vs Rajasthan, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Rajasthan won by 66 runs",
+      "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Chandigarh",
+        "Rajasthan"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chandigarh",
+          "shortname": "CDG",
+          "img": "https://g.cricapi.com/iapi/17-637897790786615930.png?w=48"
+        },
+        {
+          "name": "Rajasthan",
+          "shortname": "RAJ",
+          "img": "https://g.cricapi.com/iapi/76-637897803285904034.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 326,
+          "w": 6,
+          "o": 50,
+          "inning": "Rajasthan Inning 1"
+        },
+        {
+          "r": 260,
+          "w": 10,
+          "o": 46.4,
+          "inning": "Chandigarh Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "6f33b7cd-dbc9-4cf9-84c0-39bee48bd7e4",
+      "name": "Goa vs Delhi, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Goa won by 24 runs",
+      "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Goa",
+        "Delhi"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi",
+          "shortname": "DEL",
+          "img": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=48"
+        },
+        {
+          "name": "Goa",
+          "shortname": "GOA",
+          "img": "https://g.cricapi.com/iapi/26-637897792202678375.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 267,
+          "w": 8,
+          "o": 50,
+          "inning": "Goa Inning 1"
+        },
+        {
+          "r": 243,
+          "w": 10,
+          "o": 49.1,
+          "inning": "Delhi Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "e24b899e-0094-48af-90d0-3ff961601fd8",
+      "name": "Assam vs Kerala, Group D, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Kerala won by 27 runs",
+      "venue": "JSCA International Stadium Complex, Ranchi",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Assam",
+        "Kerala"
+      ],
+      "teamInfo": [
+        {
+          "name": "Assam",
+          "shortname": "ASM",
+          "img": "https://g.cricapi.com/iapi/4-637897788303626448.png?w=48"
+        },
+        {
+          "name": "Kerala",
+          "shortname": "KER",
+          "img": "https://g.cricapi.com/iapi/39-637897797224429950.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 283,
+          "w": 10,
+          "o": 50,
+          "inning": "Kerala Inning 1"
+        },
+        {
+          "r": 256,
+          "w": 10,
+          "o": 49.3,
+          "inning": "Assam Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "6b764a03-cefd-445e-9af1-2f3de1363eea",
+      "name": "Karnataka vs Tripura, Group D, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Karnataka won by 6 wkts",
+      "venue": "JSCA Oval Ground, Ranchi",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Karnataka",
+        "Tripura"
+      ],
+      "teamInfo": [
+        {
+          "name": "Karnataka",
+          "shortname": "KAR",
+          "img": "https://g.cricapi.com/iapi/38-637897796420763611.png?w=48"
+        },
+        {
+          "name": "Tripura",
+          "shortname": "TRI",
+          "img": "https://g.cricapi.com/iapi/90-637897805085647315.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 292,
+          "w": 9,
+          "o": 50,
+          "inning": "Tripura Inning 1"
+        },
+        {
+          "r": 294,
+          "w": 4,
+          "o": 43.2,
+          "inning": "Karnataka Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "8b67f22a-cccd-44e3-a5f4-c335b7f80d21",
+      "name": "Puducherry vs Odisha, Group D, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Puducherry won by 98 runs",
+      "venue": "Usha Martin Ground, Ranchi",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Puducherry",
+        "Odisha"
+      ],
+      "teamInfo": [
+        {
+          "name": "Odisha",
+          "shortname": "ODSA",
+          "img": "https://g.cricapi.com/iapi/63-637897801546556330.png?w=48"
+        },
+        {
+          "name": "Puducherry",
+          "shortname": "PDC",
+          "img": "https://g.cricapi.com/iapi/71-637897802638820789.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 306,
+          "w": 8,
+          "o": 50,
+          "inning": "Puducherry Inning 1"
+        },
+        {
+          "r": 208,
+          "w": 10,
+          "o": 43.4,
+          "inning": "Odisha Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "407c246c-6395-4f43-abca-2276dc3d5f8d",
+      "name": "Uttar Pradesh vs Bengal, Group D, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Uttar Pradesh won by 33 runs",
+      "venue": "Taurian World School Ground, Ranchi",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Uttar Pradesh",
+        "Bengal"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bengal",
+          "shortname": "BEN",
+          "img": "https://g.cricapi.com/iapi/12-637897789312826453.png?w=48"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "shortname": "UP",
+          "img": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 273,
+          "w": 9,
+          "o": 50,
+          "inning": "Uttar Pradesh Inning 1"
+        },
+        {
+          "r": 238,
+          "w": 10,
+          "o": 46.5,
+          "inning": "Bengal Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "f247d9bf-5c8a-4912-af37-1416827fe797",
+      "name": "Baroda vs Vidarbha, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha won by 193 runs",
+      "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T03:30:00",
+      "teams": [
+        "Baroda",
+        "Vidarbha"
+      ],
+      "teamInfo": [
+        {
+          "name": "Baroda",
+          "shortname": "BRD",
+          "img": "https://g.cricapi.com/iapi/11-637897788547716432.png?w=48"
+        },
+        {
+          "name": "Vidarbha",
+          "shortname": "VID",
+          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 373,
+          "w": 5,
+          "o": 50,
+          "inning": "Vidarbha Inning 1"
+        },
+        {
+          "r": 180,
+          "w": 10,
+          "o": 36,
+          "inning": "Baroda Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "68cd621e-c22d-47cd-9b1d-9752fa22c1d7",
+      "name": "Bangladesh Women U19 vs Nepal Women U19, 8th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Bangladesh Women U19 won by 6 wkts",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T09:00:00",
+      "teams": [
+        "Bangladesh Women U19",
+        "Nepal Women U19"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh Women U19",
+          "shortname": "BANW-U19",
+          "img": "https://g.cricapi.com/iapi/4186-638101640087652963.png?w=48"
+        },
+        {
+          "name": "Nepal Women U19",
+          "shortname": "NEP",
+          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 85,
+          "w": 9,
+          "o": 20,
+          "inning": "nepal women u19 Inning 1"
+        },
+        {
+          "r": 86,
+          "w": 4,
+          "o": 15.4,
+          "inning": "Bangladesh Women U19,Nepal Women U19 Inning 1"
+        }
+      ],
+      "series_id": "307334d5-ea49-43fd-8d19-086303667623",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "5c824904-623b-43cf-b431-6a01fe5a8886",
+      "name": "Sri Lanka Women U19 vs United Arab Emirates Women U19, 7th Match, Group B, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Sri Lanka Women U19 won by 89 runs",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-14",
+      "dateTimeGMT": "2026-12-14T04:30:00",
+      "teams": [
+        "Sri Lanka Women U19",
+        "United Arab Emirates Women U19"
+      ],
+      "teamInfo": [
+        {
+          "name": "Sri Lanka Women U19",
+          "shortname": "SLW-U19",
+          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+        },
+        {
+          "name": "United Arab Emirates Women U19",
+          "shortname": "UAEW-U19",
+          "img": "https://g.cricapi.com/iapi/4192-638101638882923044.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 116,
+          "w": 7,
+          "o": 20,
+          "inning": "Sri Lanka Women U19 Inning 1"
+        },
+        {
+          "r": 27,
+          "w": 10,
+          "o": 12.3,
+          "inning": "United Arab Emirates Women U19 Inning 1"
+        }
+      ],
+      "series_id": "307334d5-ea49-43fd-8d19-086303667623",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
     {
       "id": "3f3f18e5-52db-4e52-8828-13023553963b",
       "name": "India Women U19 vs Pakistan Women U19, 6th Match, Group A, ACC Womens U19 Asia Cup 2026",
@@ -309,805 +1119,6 @@
         }
       ],
       "series_id": "307334d5-ea49-43fd-8d19-086303667623",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "4d3508d2-6037-4e8c-b269-f859f6843c5b",
-      "name": "Pakistan Women U19 vs Thailand Women U19, 1st Match, Group A, ACC Womens U19 Asia Cup 2026",
-      "matchType": "t20",
-      "status": "Pakistan Women U19 won by 86 runs",
-      "venue": "ICC Academy Ground No 2, Dubai",
-      "date": "2026-12-11",
-      "dateTimeGMT": "2026-12-11T04:30:00",
-      "teams": [
-        "Pakistan Women U19",
-        "Thailand Women U19"
-      ],
-      "teamInfo": [
-        {
-          "name": "Pakistan Women U19",
-          "shortname": "PAKW-U19",
-          "img": "https://g.cricapi.com/iapi/4217-638101636632423042.webp?w=48"
-        },
-        {
-          "name": "Thailand Women U19",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 139,
-          "w": 7,
-          "o": 20,
-          "inning": "Pakistan Women U19 Inning 1"
-        },
-        {
-          "r": 53,
-          "w": 8,
-          "o": 20,
-          "inning": "Thailand Women U19 Inning 1"
-        }
-      ],
-      "series_id": "307334d5-ea49-43fd-8d19-086303667623",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "05ee9de3-08fa-4b67-8250-e54df12c9422",
-      "name": "Uganda vs Kuwait, 15th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Uganda won by 15 runs",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-12-13",
-      "dateTimeGMT": "2026-12-13T03:15:00",
-      "teams": [
-        "Uganda",
-        "Kuwait"
-      ],
-      "teamInfo": [
-        {
-          "name": "Kuwait",
-          "shortname": "KUW",
-          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
-        },
-        {
-          "name": "Uganda",
-          "shortname": "UGA",
-          "img": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 246,
-          "w": 10,
-          "o": 50,
-          "inning": "uganda Inning 1"
-        },
-        {
-          "r": 231,
-          "w": 10,
-          "o": 48.3,
-          "inning": "Uganda,Kuwait Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "d073d629-e2f1-4dc3-afcd-5a5de3c68c10",
-      "name": "United Arab Emirates vs Italy, 16th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "United Arab Emirates won by 6 wkts",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "date": "2026-12-13",
-      "dateTimeGMT": "2026-12-13T03:15:00",
-      "teams": [
-        "United Arab Emirates",
-        "Italy"
-      ],
-      "teamInfo": [
-        {
-          "name": "Italy",
-          "shortname": "ITA",
-          "img": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48"
-        },
-        {
-          "name": "United Arab Emirates",
-          "shortname": "UAE",
-          "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 187,
-          "w": 10,
-          "o": 42.5,
-          "inning": "Italy Inning 1"
-        },
-        {
-          "r": 193,
-          "w": 4,
-          "o": 45.5,
-          "inning": "United Arab Emirates Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "2eeaedfb-49d6-41d6-bfd3-67313d766dfe",
-      "name": "Namibia vs Canada, 14th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Canada won by 6 wkts",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "date": "2026-12-12",
-      "dateTimeGMT": "2026-12-12T03:15:00",
-      "teams": [
-        "Namibia",
-        "Canada"
-      ],
-      "teamInfo": [
-        {
-          "name": "Canada",
-          "shortname": "CAN",
-          "img": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=48"
-        },
-        {
-          "name": "Namibia",
-          "shortname": "NAM",
-          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 209,
-          "w": 6,
-          "o": 50,
-          "inning": "Namibia Inning 1"
-        },
-        {
-          "r": 211,
-          "w": 4,
-          "o": 39.5,
-          "inning": "Canada Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "ffac829d-970c-4958-96df-ea716125d2bc",
-      "name": "Nepal vs Jersey, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Nepal won by 3 wkts",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-12-12",
-      "dateTimeGMT": "2026-12-12T03:15:00",
-      "teams": [
-        "Nepal",
-        "Jersey"
-      ],
-      "teamInfo": [
-        {
-          "name": "Jersey",
-          "shortname": "JER",
-          "img": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48"
-        },
-        {
-          "name": "Nepal",
-          "shortname": "NEP",
-          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 168,
-          "w": 9,
-          "o": 50,
-          "inning": "jersey Inning 1"
-        },
-        {
-          "r": 172,
-          "w": 7,
-          "o": 39.2,
-          "inning": "Nepal,Jersey Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "e7a8b281-cb88-4753-b4fa-5054d0650d45",
-      "name": "Kuwait vs Namibia, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Namibia won by 240 runs",
-      "venue": "Mulpani Cricket Ground, Kathmandu",
-      "date": "2026-12-10",
-      "dateTimeGMT": "2026-12-10T03:15:00",
-      "teams": [
-        "Kuwait",
-        "Namibia"
-      ],
-      "teamInfo": [
-        {
-          "name": "Kuwait",
-          "shortname": "KUW",
-          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
-        },
-        {
-          "name": "Namibia",
-          "shortname": "NAM",
-          "img": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 391,
-          "w": 5,
-          "o": 50,
-          "inning": "namibia Inning 1"
-        },
-        {
-          "r": 151,
-          "w": 10,
-          "o": 33.5,
-          "inning": "Kuwait,Namibia Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "1d00e75a-133c-43b9-9c34-76497b86f2a7",
-      "name": "Nepal vs United Arab Emirates, 11th Match, ICC Cricket World Cup Qualifier Play-off 2026",
-      "matchType": "t20",
-      "status": "Nepal won by 64 runs",
-      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-      "date": "2026-12-10",
-      "dateTimeGMT": "2026-12-10T03:15:00",
-      "teams": [
-        "Nepal",
-        "United Arab Emirates"
-      ],
-      "teamInfo": [
-        {
-          "name": "Nepal",
-          "shortname": "NEP",
-          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
-        },
-        {
-          "name": "United Arab Emirates",
-          "shortname": "UAE",
-          "img": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 141,
-          "w": 10,
-          "o": 39.2,
-          "inning": "Nepal Inning 1"
-        },
-        {
-          "r": 77,
-          "w": 10,
-          "o": 25.3,
-          "inning": "United Arab Emirates Inning 1"
-        }
-      ],
-      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "87226c66-97c0-4a49-9afa-3e5c0d32fc00",
-      "name": "London Giants vs Haryana Warriors, 17th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "London Giants won by 24 runs",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-11",
-      "dateTimeGMT": "2026-12-11T11:00:00",
-      "teams": [
-        "London Giants",
-        "Haryana Warriors"
-      ],
-      "teamInfo": [
-        {
-          "name": "Haryana Warriors",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "London Giants",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 146,
-          "w": 5,
-          "o": 15,
-          "inning": "london giants Inning 1"
-        },
-        {
-          "r": 122,
-          "w": 9,
-          "o": 15,
-          "inning": "London Giants,Haryana Warriors Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "3b58fe08-3841-4be0-8136-30c711070a5c",
-      "name": "Eldoret Tigers vs Meru Thunders, 16th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Eldoret Tigers won by 29 runs",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-11",
-      "dateTimeGMT": "2026-12-11T08:00:00",
-      "teams": [
-        "Eldoret Tigers",
-        "Meru Thunders"
-      ],
-      "teamInfo": [
-        {
-          "name": "Eldoret Tigers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Meru Thunders",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 141,
-          "w": 6,
-          "o": 15,
-          "inning": "Eldoret Tigers Inning 1"
-        },
-        {
-          "r": 112,
-          "w": 6,
-          "o": 15,
-          "inning": "Meru Thunders Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "88ccc7b8-b4a7-4415-a331-992e54db5cc1",
-      "name": "London Giants vs Punjab Titans, 15th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Punjab Titans won by 28 runs",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-10",
-      "dateTimeGMT": "2026-12-10T11:00:00",
-      "teams": [
-        "London Giants",
-        "Punjab Titans"
-      ],
-      "teamInfo": [
-        {
-          "name": "London Giants",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Punjab Titans",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 134,
-          "w": 10,
-          "o": 15,
-          "inning": "Punjab Titans Inning 1"
-        },
-        {
-          "r": 106,
-          "w": 10,
-          "o": 13.4,
-          "inning": "London Giants Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "453fdbb7-c39f-4ea7-b6fd-bff8dbd57f2c",
-      "name": "West Indies Women vs Pakistan Women, 3rd T20I, Pakistan Women tour of West Indies, 2026",
-      "matchType": "t20",
-      "status": "West Indies Women won by 3 wkts",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "date": "2026-12-12",
-      "dateTimeGMT": "2026-12-12T22:30:00",
-      "teams": [
-        "West Indies Women",
-        "Pakistan Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Pakistan Women",
-          "shortname": "PAKW",
-          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
-        },
-        {
-          "name": "West Indies Women",
-          "shortname": "WIW",
-          "img": "https://g.cricapi.com/iapi/102-637877078650138806.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 128,
-          "w": 9,
-          "o": 20,
-          "inning": "Pakistan Women Inning 1"
-        },
-        {
-          "r": 131,
-          "w": 7,
-          "o": 18,
-          "inning": "West Indies Women Inning 1"
-        }
-      ],
-      "series_id": "bcc7dccd-731b-4adf-8a62-8abee635a397",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "7912ea0f-3246-42b2-8a87-dcef09115a69",
-      "name": "Delhi Royals vs Nairobi Lions, 14th Match, Super 90 League 2026",
-      "matchType": "t20",
-      "status": "Nairobi Lions won by 9 wkts",
-      "venue": "Gymkhana Club Ground, Nairobi",
-      "date": "2026-12-10",
-      "dateTimeGMT": "2026-12-10T08:00:00",
-      "teams": [
-        "Delhi Royals",
-        "Nairobi Lions"
-      ],
-      "teamInfo": [
-        {
-          "name": "Delhi Royals",
-          "shortname": "DR",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Nairobi Lions",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 162,
-          "w": 4,
-          "o": 15,
-          "inning": "Delhi Royals Inning 1"
-        },
-        {
-          "r": 163,
-          "w": 1,
-          "o": 10.4,
-          "inning": "Nairobi Lions Inning 1"
-        }
-      ],
-      "series_id": "f9418521-7da0-43c4-b915-fcb4e3f30580",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "717fb4ed-7d62-40d5-94da-58271b76c0a9",
-      "name": "West Indies Women vs Pakistan Women, 2nd T20I, Pakistan Women tour of West Indies, 2026",
-      "matchType": "t20",
-      "status": "Pakistan Women won by 3 runs",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "date": "2026-12-10",
-      "dateTimeGMT": "2026-12-10T22:30:00",
-      "teams": [
-        "West Indies Women",
-        "Pakistan Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Pakistan Women",
-          "shortname": "PAKW",
-          "img": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48"
-        },
-        {
-          "name": "West Indies Women",
-          "shortname": "WIW",
-          "img": "https://g.cricapi.com/iapi/102-637877078650138806.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 176,
-          "w": 8,
-          "o": 20,
-          "inning": "Pakistan Women Inning 1"
-        },
-        {
-          "r": 173,
-          "w": 10,
-          "o": 20,
-          "inning": "West Indies Women Inning 1"
-        }
-      ],
-      "series_id": "bcc7dccd-731b-4adf-8a62-8abee635a397",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "bab28377-78ad-455b-8bac-71fc5c449617",
-      "name": "Bahrain vs Nepal A, Final, Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Nepal A won by 27 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-13",
-      "dateTimeGMT": "2026-12-13T08:00:00",
-      "teams": [
-        "Bahrain",
-        "Nepal A"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bahrain",
-          "shortname": "BHR",
-          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
-        },
-        {
-          "name": "Nepal A",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 118,
-          "w": 10,
-          "o": 20,
-          "inning": "nepal a Inning 1"
-        },
-        {
-          "r": 91,
-          "w": 10,
-          "o": 18.3,
-          "inning": "Bahrain,Nepal A Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "d3ea946b-7acb-4cc6-b677-28be15077576",
-      "name": "Maldives vs Thailand, 4th and 5th Place Play-off, Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Maldives won by 118 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-13",
-      "dateTimeGMT": "2026-12-13T04:00:00",
-      "teams": [
-        "Maldives",
-        "Thailand"
-      ],
-      "teamInfo": [
-        {
-          "name": "Maldives",
-          "shortname": "MDV",
-          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
-        },
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 174,
-          "w": 6,
-          "o": 20,
-          "inning": "Maldives Inning 1"
-        },
-        {
-          "r": 56,
-          "w": 10,
-          "o": 13.1,
-          "inning": "Thailand Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "f0da8e0f-d7c9-4d0c-badf-93ca961334ba",
-      "name": "Bhutan vs Nepal A, Qualifier 1 (W E 1 v W E 2), Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Nepal A won by 146 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-12",
-      "dateTimeGMT": "2026-12-12T04:00:00",
-      "teams": [
-        "Bhutan",
-        "Nepal A"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bhutan",
-          "shortname": "BHU",
-          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
-        },
-        {
-          "name": "Nepal A",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 223,
-          "w": 6,
-          "o": 20,
-          "inning": "nepal a Inning 1"
-        },
-        {
-          "r": 77,
-          "w": 10,
-          "o": 11.5,
-          "inning": "Bhutan,Nepal A Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "bc62626e-4d99-4109-bf3a-888bff86f380",
-      "name": "Bhutan vs Thailand, Eliminator 2 (3 v 4), Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Bhutan won by 29 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-11",
-      "dateTimeGMT": "2026-12-11T07:30:00",
-      "teams": [
-        "Bhutan",
-        "Thailand"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bhutan",
-          "shortname": "BHU",
-          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
-        },
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 124,
-          "w": 10,
-          "o": 19.5,
-          "inning": "bhutan Inning 1"
-        },
-        {
-          "r": 95,
-          "w": 10,
-          "o": 19.1,
-          "inning": "Bhutan,Thailand Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "a4157182-09dc-4296-9f12-4d2583eb41ad",
-      "name": "Maldives vs Nepal A, Eliminator 1 (2 v 5), Gelephu Mens T20I Series, 2026",
-      "matchType": "t20",
-      "status": "Nepal A won by 103 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-11",
-      "dateTimeGMT": "2026-12-11T03:30:00",
-      "teams": [
-        "Maldives",
-        "Nepal A"
-      ],
-      "teamInfo": [
-        {
-          "name": "Maldives",
-          "shortname": "MDV",
-          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
-        },
-        {
-          "name": "Nepal A",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 186,
-          "w": 6,
-          "o": 20,
-          "inning": "Nepal A Inning 1"
-        },
-        {
-          "r": 83,
-          "w": 10,
-          "o": 14.1,
-          "inning": "Maldives Inning 1"
-        }
-      ],
-      "series_id": "aa81d74c-4925-4869-911c-8b048ed5c9e5",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
