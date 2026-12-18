@@ -1,11 +1,31 @@
 {
-  "lastUpdated": "2026-12-17T02:01:13.270Z",
+  "lastUpdated": "2026-12-18T02:01:21.976Z",
   "articles": [
+    {
+      "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+      "url": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
+      "description": "England squander 173-run start without loss in face of quick's six-wicket haul",
+      "publishedAt": "2026-12-17T16:16:37.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
     {
       "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
       "url": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
       "description": "India scored only 125 runs in the last 16 overs but their 397 total eventually proved to be enough despite Wellalage's 94",
       "publishedAt": "2026-12-16T18:15:23.000Z",
+      "source": {
+        "name": "ESPNcricinfo"
+      },
+      "urlToImage": null
+    },
+    {
+      "title": "Harmanpreet Kaur century puts India 1-0 up",
+      "url": "https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS",
+      "description": "N Shree Charani and Sayali Satghare then starred with the ball, picking three wickets apiece",
+      "publishedAt": "2026-12-16T15:55:10.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -32,10 +52,10 @@
       "urlToImage": null
     },
     {
-      "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
-      "url": "https://www.cricinfo.com/ci/content/story/1567093.html?ex_cid=OTC-RSS",
-      "description": "The return of Rodrigues, clubbed with the form of Shafali and Rawal, means one of the three may bat out of position for India",
-      "publishedAt": "2026-12-15T19:40:06.000Z",
+      "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
+      "url": "https://www.cricinfo.com/ci/content/story/1567028.html?ex_cid=OTC-RSS",
+      "description": "It makes him one of the highest-paid players ever in the T20 franchise world",
+      "publishedAt": "2026-12-14T17:58:20.000Z",
       "source": {
         "name": "ESPNcricinfo"
       },
@@ -52,50 +72,40 @@
       "urlToImage": null
     },
     {
-      "title": "Harmanpreet Kaur's 110 powers India Women to 80-run win over South Africa in 1st ODI",
-      "url": "https://www.crictracker.com/cricket-news/harmanpreet-kaurs-110-powers-india-women-to-80-run-win-over-south-africa-in-1st-odi-6312/",
-      "description": "Harmanpreet Kaur's 110 off 103 balls anchored India to 286 at Paarl, and the bowlers dismissed South Africa for 206 to seal an 80-run victory in the first ODI.",
-      "publishedAt": "2026-12-16T16:46:45.000Z",
+      "title": "Ireland name 15-player squad for historic first tour of Pakistan",
+      "url": "https://www.crictracker.com/cricket-news/ireland-name-15-player-squad-for-historic-first-tour-of-pakistan-0509/",
+      "description": "Paul Stirling will captain a 15-player Ireland side for a six-match tour of Pakistan in January 2027, with all fixtures at Gaddafi Stadium in Lahore.",
+      "publishedAt": "2026-12-17T16:54:26.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "Australia vs New Zealand 2026-27: 2nd Test preview",
-      "url": "https://www.crictracker.com/cricket-previews/australia-vs-new-zealand-2026-27-2nd-test-preview/",
-      "description": "There have been multiple injury roadblocks for both sides ahead of the Adelaide Test.",
-      "publishedAt": "2026-12-16T13:47:41.000Z",
+      "title": "Liam Livingstone announces IPL retirement, cites changing family circumstances",
+      "url": "https://www.crictracker.com/cricket-news/liam-livingstone-announces-ipl-retirement-cites-changing-family-circumstances-0018/",
+      "description": "The England batter announced his immediate withdrawal from the Indian Premier League on December 16, 2026, citing changed family circumstances and a desire to spend more time at home.",
+      "publishedAt": "2026-12-17T13:18:42.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "South Africa vs England 2026: First Test match preview",
-      "url": "https://www.crictracker.com/cricket-previews/south-africa-vs-england-2026-first-test-match-preview-2734/",
-      "description": "South Africa take on England in a highly anticipated three-match series, with the first Test set to be played at the Wanderers Stadium in Johannesburg from Thursday, December 17, 2026.",
-      "publishedAt": "2026-12-16T11:05:21.000Z",
+      "title": "Ireland to host India women for first series in 21 years in July 2027",
+      "url": "https://www.crictracker.com/cricket-news/ireland-to-host-india-women-for-first-series-in-21-years-in-july-2027/",
+      "description": "Cricket Ireland confirmed on December 17, 2026 that India will play three ODIs and three T20Is in Ireland in July 2027, marking the first women's tour since 2006.",
+      "publishedAt": "2026-12-17T12:03:20.000Z",
       "source": {
         "name": "CricTracker"
       },
       "urlToImage": null
     },
     {
-      "title": "IPL 2027 mini-auction: Ben Stokes, Shai Hope go to KKR; Nathan Smith to CSK - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUmNIakY4aXVYT3l6UGg5UXAxTUZ3Y1l6Z0c5ckp0TVJyX1BqQzctM3AzMHV3WEpGdVpDUjB1WHdHa29DNGUwQU5CNnB6TzVIUVdJa3FkN05oVkkzaTFRTDdJWXJnNHhCZC1QbVI0RzZENEZUN2V4eVBwdlFJR3lOOXVHb05uT2lBd0NLREdLd180N2s1Wm55SVFSMVlwUHVucEJ1c0FSS0huM3VHNm95M0tQeWhSZ9IBvAFBVV95cUxPemRFUWF2em9sT1VwYXVLTHFtbDJ1Sm1BQmRrRlRGSkFRVGFsWW5MbURaNUwtVzJ2TVdrMm5EUmIteTZWRDZfZ3FMc2xrZTBsdXBId2RvV3RJcTV4bHQzMXVvZkUteG8wbGRRTXNsSUVXWFpxWFJPUHhteTdjYlVOWlBNVFR0cWtiSVNYR1R1ME9WcUU4ckJjWE15c1ZTSklHQ3lyNjViTC14LWlVNXRLWkY0VEcyMTJvc1ZJbw?oc=5",
-      "description": "IPL 2027 mini-auction: Ben Stokes, Shai Hope go to KKR; Nathan Smith to CSK&nbsp;&nbsp;The Hindu",
-      "publishedAt": "2026-12-16T06:58:21.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "IPL 2027 to run from March 27 to May 30 - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1hlQTdJT0VDb2U5R05VWFp5NnEzNHJycl9nMERxV1JHMjV5eENDY3I4dmhoWUFWeHppYUxCSW9LT1dwRUsyRmpCSENtX3dydkphd054dlVZMXFPMUxHcFdNbldUcXhNZDVPRUI2VFdkalhNWU83ckJJa0ZTZUwwN1VjQUNPdjZ5aFlDdnlJS09Ndkw3cVc2cXdhaHRtZw?oc=5",
-      "description": "IPL 2027 to run from March 27 to May 30&nbsp;&nbsp;ANI News",
-      "publishedAt": "2026-12-16T04:38:00.000Z",
+      "title": "Big-money PSL deals pose real questions for cricket with Harry Brook reportedly offered multi-million-dollar contract - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbVBVNFFUTVR5TDFBdFRWR0dJWU1WN3kxeTFCdkxYcTg5eGxyMTRNSUNCSVd2dnU4S2ZHa0g0ams3TnpfaHdYeURPa0dLQkFJWU95ZlFpY19Vell4b3o3S0xRVjlTZ09vSUFLdzlYUWd0eVlYQ0d5WDVwSEYtRmJLTjdfYm4tQVc4QmpUaWs3YWd6R0xPNlQ2OTI5U1Nxei1PRVlKcjkwczl2ZTBhWmxZY2R1cHZoMDFEbkJmYUsxSDYwaWpQVDN6NENDV09telpwX251MlJudXdGYVQ5cVU5cnVnN0VGb0MwUDFpeTktclE5QlNBQ05YTg?oc=5",
+      "description": "Big-money PSL deals pose real questions for cricket with Harry Brook reportedly offered multi-million-dollar contract&nbsp;&nbsp;Sky Sports",
+      "publishedAt": "2026-12-16T11:19:30.000Z",
       "source": {
         "name": "Google News"
       },
@@ -112,40 +122,40 @@
       "urlToImage": null
     },
     {
-      "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer - Cricinfo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaE5reGVCU2ZxbHBzOXVtb3pyTTNjMGItR3ZXdzFtckIxTXFFVWowY1MteG1QMmp5Sl9kQmd0bkktVGhfUFdZWER1T3lVNzNqdlJtQnZfNVYtM2pDYmE3dHJuYy04bDdoSXZPSjZZWG9QQ1RKVXNscWhEY3IxMTh2ei1IcHZfOTlrTWU5N3pTbl8xQklPVDEwWjQ4YnVQZ0NfbVAwbXVOeXVZTnV0NzZ6aUNsUk05RXg0SFBTNmFkU05hQy1R0gHWAUFVX3lxTE5zMWlrb3FZWHBCOVIya2dJY1hfS0VCcGRkR0lpN2lhYzZsaTFES0g0S0p4ZWV6eVVJeDNKMXVkTHBIWFZCc1RtWG8zbjJ1NjAwejVickNJOEMtaEFTcmlVNzFveUhpTWgtTWVBcnVmNEFGclhxc2JUOExCS3VERi0zOUdrcGtSTVMzb29STXlPSFh1QVVSSWJ3R3dEcWJwQWZxSlZRM1RNd1pPNzB4MndNV1YzNklBRExaUlZPdmdJSXpoanNsVXJTWVQ4bUhUSmNfSzdRc2c?oc=5",
-      "description": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer&nbsp;&nbsp;Cricinfo",
-      "publishedAt": "2026-12-15T09:38:00.000Z",
+      "title": "Jake Fraser-McGurk withdraws from IPL auction, chooses Multan Sultans in PSL - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVG9QeUQ0OEJILUNnYWZYV0JhX1hLdXZ2ZnA2MG1jV3FhdDRGekg1a19NU21mTFE5a2hsRVhoRkhERFhmZlZfV1l5WUp3TGhlZlFiWTdNUzhINm1JNmpRd3p6NEdLVDVpSXJmZ01vT0ZHZUY5aHZkMHlndk9vcENQTWJ2SDdhMmJGVVc3Sm1iY0dvam9HX0doWHRZX0pkQ0x4dm1TejgzdmxLMklVSEZCbHlYT1pERmVjSm5CeGswT0VqMVJfbExDSkdoNlhaZw?oc=5",
+      "description": "Jake Fraser-McGurk withdraws from IPL auction, chooses Multan Sultans in PSL&nbsp;&nbsp;ANI News",
+      "publishedAt": "2026-12-14T11:33:00.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England - Cricinfo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkxRQ0JNcTRhWEh5ZEdnV0NvVDBuTWV6UUo1bjZKVW9YdUtpMVYzQXg4RVZfdDhyMnA1Q1RObDRzY29LbExpVURVcUtVUktWaTBsemlON1Jaa2lucnJDUXJ2UlNNdFhHaE96bEZycDc5Yi02aHdJcHVWX0pMUEN6enZZRVMySU5KY19KTVIwR3Z0azMyR1h2TW5fcDk0WkwxSndvWk9aN2t1b2M4a2tNcHJKNzZObkkxSWZ0MWhuRXZHdU9u?oc=5",
-      "description": "Old-school rules as No. 1-ranked South Africa await Fleming's England&nbsp;&nbsp;Cricinfo",
-      "publishedAt": "2026-12-16T14:44:00.000Z",
+      "title": "Sri Lanka Captain Kusal Mendis Chooses PSL Over IPL, Pulls Out Of Mini-Auction - Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVWVUVkgxZkNJVi1mVDJqenM3cldtNnNhT3FmaDNuQlhGNi1zSVZJTV9Md1RwVFhTcGF0WWQ5bk05MGFYeHdiVkdsS01sRUYwbk1pZ2NhaEJTclFDc21HLVFrY2dfMDVKVDVGZWlOcV9fMjdsdUJqdW5tTTBTWFdJNC1HRDk2aXZ4OTUzN1hJS3Raai15UHhLMkczdHdYVUNOQnFndG5KcWo0QW5YUG83VEVtTUVfUmUwSUHSAccBQVVfeXFMTW9aWVFZbUFhcVhJN0dqT216NHFBNTVQOThVQ1h3ZXRrUF9Mc3FKWFlYbTFjWmlnUmdtN1J0UlpzbHhMRVNzcm1tczJweVdFbl96TmhuQ3lWZGtkRldubTlMTjVPR0VITnhQbTFndl9mcUp3X3JjLTZIMDgwLXZScHJZSkp3Tm9JYVB1cFJMcVB4cjBZcnp1TEwtN291MERsVEdxSkpxSzl0ajY1QnRyelhhUGlWSjg4SXRJMWZMN05tSFBGZ1ZQbw?oc=5",
+      "description": "Sri Lanka Captain Kusal Mendis Chooses PSL Over IPL, Pulls Out Of Mini-Auction&nbsp;&nbsp;Outlook India",
+      "publishedAt": "2026-12-13T04:52:14.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Australia unveil strong squad for U19 Women's T20 World Cup | ICC Women's Under-19 T20 World Cup, 2027 - ICC",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaEZwNTVnakd3em0waDdwckxQZU9MOExYWnhfTHFDNkJMRWFMa2pJdHdRMTJiczRZQVNMd3JGMUNMVmxmdGVzYmJvQWRpTGFiY2NEYnpqS2ZLUURKMU45bkl5Sm40dEZWcEJ1eDczNkhFdktvTHNXNS1BU3NJVFhndnhpYkxSaVhlUnJsY2czMjlvYTZGX0czX1Brci1PRVZXeFBTUTgyYmdYSGdFWkxwN3F1UjlkekVzZjVhTC1xV3M5ZG1PVVotWlJENUtCVWxlaWZSY1BqVHZuRjU5?oc=5",
-      "description": "Australia unveil strong squad for U19 Women's T20 World Cup | ICC Women's Under-19 T20 World Cup, 2027&nbsp;&nbsp;ICC",
-      "publishedAt": "2026-12-16T23:07:36.000Z",
+      "title": "2026 in review | Proteas reach No 1 in Tests and eye 2027 World Cup glory after T20 heartbreak - thenational.co.za",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcEkxM0M4UWIySTZkaXFGUVFqeW5xZE5SV1h4dVVtQUx3T2hiTXBVdk9GRnhFMEpoaHY2NmJYczYxakR0aXI0Qnp2cGtmc0lBRVQ3VW5QZnR1VXp0OFkwN0FkX3hPNkcyV0ZyVzBuSzZ0aDhHekRqSGJZV3p0QjBxZ3Y3R0hFNmdnemxSU0o3cG1xQUNPRXBZYUNpajF4NHh2MldqUjFVZkRfQUMwT054ZTZTRXdHSHZiR0JMUEgweExrSVpzMUZNcU95NGlKQ0d3OUE?oc=5",
+      "description": "2026 in review | Proteas reach No 1 in Tests and eye 2027 World Cup glory after T20 heartbreak&nbsp;&nbsp;thenational.co.za",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "India vs Sri Lanka 2nd ODI Highlights: Rohit Sharma Shines With Historic Knock As India Beat Sri Lanka To Level Series - NDTV Sports",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQUUJPYjBSa3VqU0xuNUNVZ3ZvdDBfRklKWjBFUzgtOXhRdEQ3aFZGbFRmUmo3Wl9zdnRQZEtRX2p0ZkUwdWNKaHpEOG5ual95MzlkWmRkRXAwci04X3VsY2NJZllaQmhTUmdVejNzV255Yl8wZHRKZHBYSEJhWDFKZ1RnYnFPUmxqMnV4N194Z3RmOU9DZ3BwNC1aZmR5WG01Q3FwMmVGeGlvQU11RHhYczJLX2dFclFOSXEzaG5fLU1rdmpxS1NKYXRlOHRuWk11RVMtVkJmNGUtR0lCWkxMWV9rNmUtb0RESHBsRDBIVV9QV1BoOFhHSDRUN05MWmxkamVVRXRpNHZBZG9kZThJR2xiaTg1YmxVTmx4VWpR?oc=5",
-      "description": "India vs Sri Lanka 2nd ODI Highlights: Rohit Sharma Shines With Historic Knock As India Beat Sri Lanka To Level Series&nbsp;&nbsp;NDTV Sports",
-      "publishedAt": "2026-12-16T16:46:53.000Z",
+      "title": "Kohli closes in No.1 ranking following Vizag ODI century - ICC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0I4YXh4dmN6SVhNY2JQU0JCblhKSUZycTE4cmFCeUJ6am9idVBTYXlnOFdzT0pxdklvSUR3OFFSTlNhWEFPdXlaUHFKdjBPNldqWnNuWnBsQlF3ZEJRR1g0Z2hoYnljcXFrdlpYcjUxMkw1UlhWcG9nVkFTUVlxWUFpT1JsLU9GRVBaT041QmhMeXM?oc=5",
+      "description": "Kohli closes in No.1 ranking following Vizag ODI century&nbsp;&nbsp;ICC",
+      "publishedAt": "2026-12-16T08:05:47.000Z",
       "source": {
         "name": "Google News"
       },
@@ -162,70 +172,30 @@
       "urlToImage": null
     },
     {
-      "title": "Rohit Sharma scripts history, becomes first opener to smash 600 international sixes - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb3VNU2JlY096bHlpVlpLLVk3Rmh3S1JiUW1jSjIxNl9TWDFnMkFFTUpKZlc1RVRsSDc3ZHBPZE9qY1JERXc2OGdHa0s5Vi1UaE9NeXBGbjhJalJjYVZqdmVSU0wwSFRZV1RUUFRqR0d2TkpDbzVxekZ4bUlnc05hNVc3blhwZTdQVlhqY3J5emp1aVlfVHp1Sg?oc=5",
-      "description": "Rohit Sharma scripts history, becomes first opener to smash 600 international sixes&nbsp;&nbsp;Yahoo Sports",
-      "publishedAt": "2026-12-16T15:51:00.000Z",
+      "title": "IPL mini-auction 2027 | Ben Stokes rakes in the moolah as Kolkata Knight Riders buy him for Rs 14 cr - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUmdPZ2pibGZBQXFmMm5JZ0RzQTZjSF96aWxOeVhxeHJnVVJCbFZ3X3RtcFZ3WUdVY0VEX2Mwd3VTN09ic2FaN2pkMTFET3piT05LZ0FwNFNGVFhDdGIybnJueDQ3WHlwVWJGYlg3a0puOTl6UEdLSGttVkxjODl0cEVXck5EcGNuQmN0eTBUNFFuRUk2dXJ0MnpsRjFvQzZyY2w5Z2ZWdEF2YVRkbkdZWi10UWV4UHd3NWZTOW8xcElZMFhxRDdWX3dUdUlEVUZOUWNIOUxsOGktRmVtWTVRVWtDZXA?oc=5",
+      "description": "IPL mini-auction 2027 | Ben Stokes rakes in the moolah as Kolkata Knight Riders buy him for Rs 14 cr&nbsp;&nbsp;Deccan Herald",
+      "publishedAt": "2026-12-16T06:45:51.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Marco Jansen and Wiaan Mulder prepare to lead South Africa’s revenge act against England | Taha Hashim - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWpXQU15SWk3Z2lVTlNaNTBrb2hvNUZrLUFSODBUa0JXbzBWbEFtejFONWFLTENFM2twcUMyRGhicnotQUJieXJEMU9WUU1jX3Rya0dNRXV6R0FkbnFFLVcyaWxHUlB3Nko5djY0QVdCeXlvSGRweGFmUlNtX0czWnowd3pSbVl2dWpna1B6UXlSVW53X2J6dXY0TXlrMVg1MjlrQklwYUFiZw?oc=5",
-      "description": "Marco Jansen and Wiaan Mulder prepare to lead South Africa’s revenge act against England | Taha Hashim&nbsp;&nbsp;The Guardian",
-      "publishedAt": "2026-12-15T17:28:00.000Z",
+      "title": "Ben Stokes sold to Knight Riders in IPL 2027 auction as Mumbai Indians land Sri Lanka bowler in record deal - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3VIcXl5U3FNczNYamJaTDJGTWE1amlUUk5vcVpnNTAtV1V3a2Z1NmljQXR4eVhNZTRZQmZ2akhqSFNGQnZ2MUl4M3J1RjRjcDEtWU1kdTVaUzVLVzVQMnozQmV2THUzalNtb3NJXzlJVnU2LVNkNHRpX2xVcGtSbGJBOW11dUp0VFhJbVQxVGZnS1hkWnowejNNVXhlM0NMR1plZUxHWUxHcXNaRFBrVDBqM19mZw?oc=5",
+      "description": "Ben Stokes sold to Knight Riders in IPL 2027 auction as Mumbai Indians land Sri Lanka bowler in record deal&nbsp;&nbsp;The Independent",
+      "publishedAt": "2026-12-16T08:55:00.000Z",
       "source": {
         "name": "Google News"
       },
       "urlToImage": null
     },
     {
-      "title": "Inside Fleming's fast start with England as he targets world No 1 - Daily Mail",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2htbk4yMy13c0RUdmZCZ0VKQWZZNmNwSFpwZEJOaTRoY0lEUG9xQkt1d3FCYVUwQXJmWlBHRnNMSGZteE5UczEwd2J3RGtHOEZyZFlPV01Mb0FOS3BsSWlTVFl4eHpVaUUwTzlXbHM4TDVsWHF4TkhXTF8tdTJwU3k0TWNKX2ZaSEVkaVVSLThQRVQ4MGJsNExuRWdHNVFCbTZuYVoyRF9udlhYc2c?oc=5",
-      "description": "Inside Fleming's fast start with England as he targets world No 1&nbsp;&nbsp;Daily Mail",
-      "publishedAt": "2026-12-16T12:00:49.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Sri Lanka's Pathirana breaks IPL auction record, Kolkata sign Stokes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWJ6Z2I4Y3VVcS10Z3FXZElzS2pxWkdUR3gwX2tKUVdHVUtLMFNkcG5kU2t4MktWcVgtY2lOM1BSekFPN0hHWUVEVXpIWVM2RUZkbU10bjFjYV9GaUx5MEZUdmh0a3FsNmN4Z3FBSHIyQk56ZXAwRGVzT1RDQ2tYeTZtV2tDM2w2Z2UybkYyb0xuMDdycXN6VHE0ZmZsVFJfSk1XQkVhOTJxcEZ0Vm5RTmVpOW1COGtsclE?oc=5",
-      "description": "Sri Lanka's Pathirana breaks IPL auction record, Kolkata sign Stokes&nbsp;&nbsp;Reuters",
-      "publishedAt": "2026-12-16T11:33:59.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "'Ben Stokes and Brendon McCullum made cricket fun again': Zak Crawley on England's Bazball era - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZENqX1VVVTE5cWhQTWlSVXBZY04zLUFhUFBlNXlWWHc2OGw1RklGcGR3OXV5dm8tbmJ1eXlqTlVMem1qQlRGOXpjWHNLcHdrVV8wcjdxbGFYYWJDd0Zwa1RycndnYTRYOGc2NW5sTzA5Vks3V3Q4Z1JpbFkzNW5IYzE3dEJGZERXQzVwSk41THJMYkk?oc=5",
-      "description": "'Ben Stokes and Brendon McCullum made cricket fun again': Zak Crawley on England's Bazball era&nbsp;&nbsp;Yahoo Sports",
-      "publishedAt": "2026-12-12T09:26:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "'Not much doubt about KKR's new captain' - Cricinfo",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEZjX1M0YzdJSlUxT3FTVVROWWs4bmtIYVZtQi1GU21yWFFfWmpaSE50elprN1ZuUGVGSlIycDZTT2FYdF9aSUVMTUFhZXk4NTRKRUtYYUpRZG1MbWNkaUozQ281TUlBX0J2WDVBNi1lbWprWGR1WHQ2eFNkdEFtc3lhZUxhMDUyLXY3VFdxY1lqUmVtNk1VMXJvRC0ycGpCSm9SY0ZkUE5BMFJVT1hvcU14TUJBcmM?oc=5",
-      "description": "'Not much doubt about KKR's new captain'&nbsp;&nbsp;Cricinfo",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "source": {
-        "name": "Google News"
-      },
-      "urlToImage": null
-    },
-    {
-      "title": "Have KKR bought their captain in Ben Stokes for Rs 14 crore? R Ashwin weighs in - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTctN3BUdTN1VVFjaENLM2ZnRVhFdktWXzV0aHJxb2l0QmluVVNPLVJ0T3NiV19XdkJDOW1kRzVHaGZYZEx5WWJiRUQyYjY0VE5FODJkSXZPSTRWS1F1WEJOS1NtV3d6d1hLdGQwR0JsOE9NaHhoWHpGaVdPdlVfTnd1QnYtN2NobE9JZ1RoRkcwX3pNYzJOWS0zT3pKMy13VmhVOUxZN2VHM28wa2ZYZDZqRWxqc1Z1ZHJoQ3l6WG5JUURyQ0IwUTIyMXFrc0Q3UE9B0gHTAUFVX3lxTFBlNy03cFR1M3VVUWNoQ0szZmdFWEV2S1ZfNXRocnFvaXRCaW5VU08tUnRPc2JXX1d2QkM5bWRHNUdoZlhkTHlZYmJFRDJiNjRUTkU4MmRJdk9JNFZLUXVYQk5LU21Xd3p3WEt0ZDBHQmw4T01oeGhYekZpV092VV9Od3VCdi03Y2hsT0lnVGhGRzBfek1jMk5ZLTNPekozLXdWaFU5TFk3ZUczbzBrZlhkNmpFbGpzVnVkcmhDeXpYbklRRHJDQjBRMjIxcWtzRDdQT0E?oc=5",
-      "description": "Have KKR bought their captain in Ben Stokes for Rs 14 crore? R Ashwin weighs in&nbsp;&nbsp;India Today",
-      "publishedAt": "2026-12-16T11:29:55.000Z",
+      "title": "Sonny Baker scripts history, leaves Sam Curran and Ben Stokes behind to become IPL's costliest English pl - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSjdKdHFUUnNUUDZIeHBSbjRReHY5LUp4QVYwd0xCbEMyRmtzWnpZNzR1alBkTG5Xd1QxeDFPMXVPdmV2NFp1Vk5xV0RITjY5Tm8zRlI3NmlibTJDSnpzZ2tiSmpsaUI0OW1yQ2JsQkt0ZUkycTEyeDdzUjBqRnhPRnU3Ui1KekQ3aEdNS1hzNk9QbFFKeU00dUlEN2E3UEZhZ3pQSzY3dXlJMnJudXJGQ2ZoQlZBd1ZfWmxYYnIzNWVYZTlxM2haT1Bnc3VnVU42X1VQNXp6ekNKT1VEV2x4TndOYVJhNXVQVTFVdlJrSzYyZ1k1NWh2UGUtdXpDRnJVTjNIOGFLN2JISVRxbmV5V2Y1SnNxX2h1N3lkNktuZHVTLXPSAagCQVVfeXFMTW52cjllcHcxQllSWHZleUVFenQ1MC1qbVNkWkJkZEdQTnNfMmZFc3RCYmh1Yi1TT1NvOV9JR3pnQTAtTWFLOG05SVVhaUxKYzRQeHJLN0VlWWhjZUtLcGxkU08ycUw3YVk1VWMxWTZNaHhueVJNTFZpZmZNVnIxclZYMWR2bFhrU2tEbG9fVV9mVURLZ05ldWt0MmlDZVdSU1FQSElRNFhkcU9Lb2VsZjkzRUliYTVyU3N4dnVXc21SU3pEUWZvLWp3WGpoc3YtMVBLV1ZhZzZKLVdmRzl1SWx0TWFETnZYYjVvVUVGMm9sWGJTSjRxWWQ5VzBaSlVlZjlVb3k3STBxY0JBYnM0Tk9yUncwTENsMnJxWldYQlIwTzRJVmFwTWw?oc=5",
+      "description": "Sonny Baker scripts history, leaves Sam Curran and Ben Stokes behind to become IPL's costliest English pl&nbsp;&nbsp;The Times of India",
+      "publishedAt": "2026-12-16T11:01:00.000Z",
       "source": {
         "name": "Google News"
       },
