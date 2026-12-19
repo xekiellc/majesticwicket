@@ -1,6 +1,231 @@
 {
-  "lastUpdated": "2026-12-18T02:01:21.976Z",
+  "lastUpdated": "2026-12-19T02:01:08.463Z",
   "recentMatches": [
+    {
+      "id": "d6246e6f-b0b1-4608-a6a8-931ece30f40d",
+      "name": "Thailand vs Philippines, 2nd Match, Thailand T20I Tri-Series, 2026",
+      "matchType": "t20",
+      "status": "Thailand won by 5 wkts",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T06:30:00",
+      "teams": [
+        "Thailand",
+        "Philippines"
+      ],
+      "teamInfo": [
+        {
+          "name": "Philippines",
+          "shortname": "PHL",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
+        },
+        {
+          "name": "Thailand",
+          "shortname": "THAI",
+          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 121,
+          "w": 7,
+          "o": 20,
+          "inning": "philippines Inning 1"
+        },
+        {
+          "r": 122,
+          "w": 5,
+          "o": 17.3,
+          "inning": "Thailand,Philippines Inning 1"
+        }
+      ],
+      "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "ff71389b-754e-423d-a47b-ac9b25a863f3",
+      "name": "Thailand vs Singapore, 1st Match, Thailand T20I Tri-Series, 2026",
+      "matchType": "t20",
+      "status": "Singapore won by 2 runs",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T02:30:00",
+      "teams": [
+        "Thailand",
+        "Singapore"
+      ],
+      "teamInfo": [
+        {
+          "name": "Singapore",
+          "shortname": "SGP",
+          "img": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48"
+        },
+        {
+          "name": "Thailand",
+          "shortname": "THAI",
+          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 163,
+          "w": 9,
+          "o": 20,
+          "inning": "Singapore Inning 1"
+        },
+        {
+          "r": 161,
+          "w": 7,
+          "o": 20,
+          "inning": "Thailand Inning 1"
+        }
+      ],
+      "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "59dbb15c-ed9b-4e7e-ad3a-dfd8b10ac9a0",
+      "name": "Sri Lanka Women vs Australia Women, 2nd ODI, Australia Women tour of Sri Lanka, 2026",
+      "matchType": "odi",
+      "status": "No result due to rain",
+      "venue": "Rangiri Dambulla International Stadium, Dambulla",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T04:30:00",
+      "teams": [
+        "Sri Lanka Women",
+        "Australia Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Australia Women",
+          "shortname": "AUSW",
+          "img": "https://g.cricapi.com/iapi/7-637877070884402012.webp?w=48"
+        },
+        {
+          "name": "Sri Lanka Women",
+          "shortname": "SLW",
+          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 170,
+          "w": 1,
+          "o": 27.2,
+          "inning": "Australia Women Inning 1"
+        },
+        {
+          "r": 40,
+          "w": 3,
+          "o": 5.4,
+          "inning": "Sri Lanka Women Inning 1"
+        }
+      ],
+      "series_id": "cd958309-16e8-4643-b3c4-8e42b3a1c5c2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "95b52ae0-b651-459e-80cf-f822fa95841a",
+      "name": "Maldives vs Bahrain, 6th Match, Bhutan T20I Tri-Series, 2026",
+      "matchType": "t20",
+      "status": "Bahrain won by 71 runs",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T07:30:00",
+      "teams": [
+        "Maldives",
+        "Bahrain"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bahrain",
+          "shortname": "BHR",
+          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
+        },
+        {
+          "name": "Maldives",
+          "shortname": "MDV",
+          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 180,
+          "w": 4,
+          "o": 20,
+          "inning": "bahrain Inning 1"
+        },
+        {
+          "r": 109,
+          "w": 9,
+          "o": 20,
+          "inning": "Maldives,Bahrain Inning 1"
+        }
+      ],
+      "series_id": "05427068-3c74-49b1-80ef-ba47abcb5734",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "5af4be56-eabb-4ba7-9eaa-a59822b77002",
+      "name": "Bhutan vs Maldives, 5th Match, Bhutan T20I Tri-Series, 2026",
+      "matchType": "t20",
+      "status": "Bhutan won by 5 wkts",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T03:30:00",
+      "teams": [
+        "Bhutan",
+        "Maldives"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bhutan",
+          "shortname": "BHU",
+          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
+        },
+        {
+          "name": "Maldives",
+          "shortname": "MDV",
+          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 138,
+          "w": 9,
+          "o": 20,
+          "inning": "Maldives Inning 1"
+        },
+        {
+          "r": 141,
+          "w": 5,
+          "o": 19.3,
+          "inning": "Bhutan Inning 1"
+        }
+      ],
+      "series_id": "05427068-3c74-49b1-80ef-ba47abcb5734",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
     {
       "id": "7433f788-5153-4248-a7ec-ecf3ad91ab3b",
       "name": "Bahrain vs Bhutan, 4th Match, Bhutan T20I Tri-Series, 2026",
@@ -892,231 +1117,6 @@
           "w": 5,
           "o": 43,
           "inning": "Himachal Pradesh,Chandigarh Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "9440a994-f4f9-4b71-9e7b-03ce7d5d179c",
-      "name": "Saurashtra vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Saurashtra won by 5 wkts",
-      "venue": "KSCA Cricket (2) Ground, Alur",
-      "date": "2026-12-14",
-      "dateTimeGMT": "2026-12-14T03:30:00",
-      "teams": [
-        "Saurashtra",
-        "Jharkhand"
-      ],
-      "teamInfo": [
-        {
-          "name": "Jharkhand",
-          "shortname": "JHKD",
-          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
-        },
-        {
-          "name": "Saurashtra",
-          "shortname": "SAUR",
-          "img": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 284,
-          "w": 6,
-          "o": 50,
-          "inning": "Jharkhand Inning 1"
-        },
-        {
-          "r": 289,
-          "w": 5,
-          "o": 47.2,
-          "inning": "Saurashtra Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "9b64f49d-a2bd-44bd-9066-c3dada58a7ad",
-      "name": "Jammu and Kashmir vs Gujarat, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Gujarat won by 124 runs",
-      "venue": "KSCA Cricket Ground, Alur",
-      "date": "2026-12-14",
-      "dateTimeGMT": "2026-12-14T03:30:00",
-      "teams": [
-        "Jammu and Kashmir",
-        "Gujarat"
-      ],
-      "teamInfo": [
-        {
-          "name": "Gujarat",
-          "shortname": "GUJ",
-          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
-        },
-        {
-          "name": "Jammu and Kashmir",
-          "shortname": "JK",
-          "img": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 414,
-          "w": 6,
-          "o": 50,
-          "inning": "Gujarat Inning 1"
-        },
-        {
-          "r": 290,
-          "w": 10,
-          "o": 46.5,
-          "inning": "Jammu and Kashmir Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "e3b7108b-ba09-4b1b-879a-68ee5365c2fc",
-      "name": "Haryana vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Hyderabad won by 4 runs",
-      "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
-      "date": "2026-12-14",
-      "dateTimeGMT": "2026-12-14T03:30:00",
-      "teams": [
-        "Haryana",
-        "Hyderabad"
-      ],
-      "teamInfo": [
-        {
-          "name": "Haryana",
-          "shortname": "HAR",
-          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
-        },
-        {
-          "name": "Hyderabad",
-          "shortname": "HYD",
-          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 283,
-          "w": 10,
-          "o": 50,
-          "inning": "Hyderabad Inning 1"
-        },
-        {
-          "r": 279,
-          "w": 8,
-          "o": 50,
-          "inning": "Haryana Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "3c284155-d42a-4387-a46f-cf29fb24ee24",
-      "name": "Madhya Pradesh vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Andhra won by 4 wkts",
-      "venue": "Sanosara Cricket Ground B, Rajkot",
-      "date": "2026-12-14",
-      "dateTimeGMT": "2026-12-14T03:30:00",
-      "teams": [
-        "Madhya Pradesh",
-        "Andhra"
-      ],
-      "teamInfo": [
-        {
-          "name": "Andhra",
-          "shortname": "AP",
-          "img": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=48"
-        },
-        {
-          "name": "Madhya Pradesh",
-          "shortname": "MP",
-          "img": "https://g.cricapi.com/iapi/44-637897797618832180.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 259,
-          "w": 8,
-          "o": 50,
-          "inning": "Madhya Pradesh Inning 1"
-        },
-        {
-          "r": 263,
-          "w": 6,
-          "o": 49.3,
-          "inning": "Andhra Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "84ede10e-a5b7-4705-826c-230db6988f63",
-      "name": "Tamil Nadu vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Tamil Nadu won by 4 runs",
-      "venue": "Sanosara Cricket Ground A, Rajkot",
-      "date": "2026-12-14",
-      "dateTimeGMT": "2026-12-14T03:30:00",
-      "teams": [
-        "Tamil Nadu",
-        "Bihar"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bihar",
-          "shortname": "BIH",
-          "img": "https://g.cricapi.com/iapi/13-637897789593616439.png?w=48"
-        },
-        {
-          "name": "Tamil Nadu",
-          "shortname": "TN",
-          "img": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 422,
-          "w": 6,
-          "o": 50,
-          "inning": "Tamil Nadu Inning 1"
-        },
-        {
-          "r": 418,
-          "w": 8,
-          "o": 50,
-          "inning": "Bihar Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
