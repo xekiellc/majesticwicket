@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T02:01:07.600Z",
+  "lastUpdated": "2026-12-24T02:02:57.645Z",
   "recentMatches": [
     {
       "id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
@@ -130,186 +130,6 @@
         }
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "90446fda-cd46-4b8d-9c0a-053b2eba4ff4",
-      "name": "Thailand vs Singapore, 4th Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 6 wkts",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "date": "2026-12-19",
-      "dateTimeGMT": "2026-12-19T06:30:00",
-      "teams": [
-        "Thailand",
-        "Singapore"
-      ],
-      "teamInfo": [
-        {
-          "name": "Singapore",
-          "shortname": "SGP",
-          "img": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48"
-        },
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 146,
-          "w": 8,
-          "o": 20,
-          "inning": "singapore Inning 1"
-        },
-        {
-          "r": 149,
-          "w": 4,
-          "o": 18.4,
-          "inning": "Thailand,Singapore Inning 1"
-        }
-      ],
-      "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "7ec1b2d7-5ad9-473e-b5a4-8b3614d73a6b",
-      "name": "Philippines vs Singapore, 3rd Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Singapore won by 1 run",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "date": "2026-12-19",
-      "dateTimeGMT": "2026-12-19T02:30:00",
-      "teams": [
-        "Philippines",
-        "Singapore"
-      ],
-      "teamInfo": [
-        {
-          "name": "Philippines",
-          "shortname": "PHL",
-          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
-        },
-        {
-          "name": "Singapore",
-          "shortname": "SGP",
-          "img": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 163,
-          "w": 7,
-          "o": 20,
-          "inning": "singapore Inning 1"
-        },
-        {
-          "r": 162,
-          "w": 4,
-          "o": 20,
-          "inning": "Philippines,Singapore Inning 1"
-        }
-      ],
-      "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "e296002b-6f10-49ef-a2e2-424797af8565",
-      "name": "Bahrain vs Bhutan, Final, Bhutan T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Bahrain won by 44 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-19",
-      "dateTimeGMT": "2026-12-19T07:30:00",
-      "teams": [
-        "Bahrain",
-        "Bhutan"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bahrain",
-          "shortname": "BHR",
-          "img": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=48"
-        },
-        {
-          "name": "Bhutan",
-          "shortname": "BHU",
-          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 173,
-          "w": 5,
-          "o": 20,
-          "inning": "bahrain Inning 1"
-        },
-        {
-          "r": 129,
-          "w": 9,
-          "o": 20,
-          "inning": "Bahrain,Bhutan Inning 1"
-        }
-      ],
-      "series_id": "05427068-3c74-49b1-80ef-ba47abcb5734",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "c345a37e-a839-40f5-a96c-2edd0536c302",
-      "name": "Maldives vs Bhutan, Eliminator, Bhutan T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Bhutan won by 71 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "date": "2026-12-19",
-      "dateTimeGMT": "2026-12-19T03:30:00",
-      "teams": [
-        "Maldives",
-        "Bhutan"
-      ],
-      "teamInfo": [
-        {
-          "name": "Bhutan",
-          "shortname": "BHU",
-          "img": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=48"
-        },
-        {
-          "name": "Maldives",
-          "shortname": "MDV",
-          "img": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 169,
-          "w": 5,
-          "o": 20,
-          "inning": "Bhutan Inning 1"
-        },
-        {
-          "r": 98,
-          "w": 10,
-          "o": 17.2,
-          "inning": "Maldives Inning 1"
-        }
-      ],
-      "series_id": "05427068-3c74-49b1-80ef-ba47abcb5734",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -1037,44 +857,44 @@
       "matchEnded": true
     },
     {
-      "id": "6beebb7e-0448-4072-a3d6-8ce932564d26",
-      "name": "Gujarat vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Gujarat won by 24 runs",
-      "venue": "KSCA Cricket (2) Ground, Alur",
-      "date": "2026-12-19",
-      "dateTimeGMT": "2026-12-19T03:30:00",
+      "id": "cfc72c71-783f-481a-84bd-424bfd017429",
+      "name": "Sri Lanka Women U19 vs India Women U19, Final, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "India Women U19 won by 65 runs",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-20",
+      "dateTimeGMT": "2026-12-20T09:00:00",
       "teams": [
-        "Gujarat",
-        "Hyderabad"
+        "Sri Lanka Women U19",
+        "India Women U19"
       ],
       "teamInfo": [
         {
-          "name": "Gujarat",
-          "shortname": "GUJ",
-          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
+          "name": "India Women U19",
+          "shortname": "IND W-U19",
+          "img": "https://g.cricapi.com/iapi/3831-638101641377822973.webp?w=48"
         },
         {
-          "name": "Hyderabad",
-          "shortname": "HYD",
-          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
+          "name": "Sri Lanka Women U19",
+          "shortname": "SLW-U19",
+          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
         }
       ],
       "score": [
         {
-          "r": 289,
-          "w": 10,
-          "o": 49.5,
-          "inning": "gujarat Inning 1"
+          "r": 172,
+          "w": 4,
+          "o": 20,
+          "inning": "India Women U19 Inning 1"
         },
         {
-          "r": 265,
-          "w": 10,
-          "o": 47.3,
-          "inning": "Gujarat,Hyderabad Inning 1"
+          "r": 107,
+          "w": 9,
+          "o": 20,
+          "inning": "Sri Lanka Women U19 Inning 1"
         }
       ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "series_id": "307334d5-ea49-43fd-8d19-086303667623",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -1082,44 +902,224 @@
       "matchEnded": true
     },
     {
-      "id": "9868abbf-cdec-4f76-b5ec-718ac337a9b5",
-      "name": "Jammu and Kashmir vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Haryana won by 6 wkts",
-      "venue": "KSCA Cricket Ground, Alur",
-      "date": "2026-12-19",
-      "dateTimeGMT": "2026-12-19T03:30:00",
+      "id": "622bd9bd-3020-4f5a-a266-97a728c73dda",
+      "name": "India Women U19 vs Bangladesh Women U19, Semi Final 2 (A1 v B2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "India Women U19 won by 55 runs",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T09:00:00",
       "teams": [
-        "Jammu and Kashmir",
-        "Haryana"
+        "India Women U19",
+        "Bangladesh Women U19"
       ],
       "teamInfo": [
         {
-          "name": "Haryana",
-          "shortname": "HAR",
-          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
+          "name": "Bangladesh Women U19",
+          "shortname": "BANW-U19",
+          "img": "https://g.cricapi.com/iapi/4186-638101640087652963.png?w=48"
         },
         {
-          "name": "Jammu and Kashmir",
-          "shortname": "JK",
-          "img": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=48"
+          "name": "India Women U19",
+          "shortname": "IND W-U19",
+          "img": "https://g.cricapi.com/iapi/3831-638101641377822973.webp?w=48"
         }
       ],
       "score": [
         {
-          "r": 255,
-          "w": 9,
-          "o": 50,
-          "inning": "Jammu and Kashmir Inning 1"
+          "r": 141,
+          "w": 4,
+          "o": 20,
+          "inning": "india women u19 Inning 1"
         },
         {
-          "r": 257,
-          "w": 4,
-          "o": 42.1,
-          "inning": "Haryana Inning 1"
+          "r": 86,
+          "w": 10,
+          "o": 17.3,
+          "inning": "India Women U19,Bangladesh Women U19 Inning 1"
         }
       ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "series_id": "307334d5-ea49-43fd-8d19-086303667623",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "6a6b3f78-ab13-4799-969f-e893ee986ad1",
+      "name": "Sri Lanka Women U19 vs Pakistan Women U19, Semi Final 1 (B1 v A2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Sri Lanka Women U19 won by 6 wkts",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "date": "2026-12-18",
+      "dateTimeGMT": "2026-12-18T04:30:00",
+      "teams": [
+        "Sri Lanka Women U19",
+        "Pakistan Women U19"
+      ],
+      "teamInfo": [
+        {
+          "name": "Pakistan Women U19",
+          "shortname": "PAKW-U19",
+          "img": "https://g.cricapi.com/iapi/4217-638101636632423042.webp?w=48"
+        },
+        {
+          "name": "Sri Lanka Women U19",
+          "shortname": "SLW-U19",
+          "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 83,
+          "w": 8,
+          "o": 20,
+          "inning": "Pakistan Women U19 Inning 1"
+        },
+        {
+          "r": 87,
+          "w": 4,
+          "o": 13.3,
+          "inning": "Sri Lanka Women U19 Inning 1"
+        }
+      ],
+      "series_id": "307334d5-ea49-43fd-8d19-086303667623",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "364dca97-9ef1-4c65-98bc-0a0d09681e75",
+      "name": "Canada vs Uganda, 28th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Canada won by 96 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-21",
+      "dateTimeGMT": "2026-12-21T03:15:00",
+      "teams": [
+        "Canada",
+        "Uganda"
+      ],
+      "teamInfo": [
+        {
+          "name": "Canada",
+          "shortname": "CAN",
+          "img": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=48"
+        },
+        {
+          "name": "Uganda",
+          "shortname": "UGA",
+          "img": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 264,
+          "w": 9,
+          "o": 50,
+          "inning": "Canada Inning 1"
+        },
+        {
+          "r": 168,
+          "w": 10,
+          "o": 32.1,
+          "inning": "Uganda Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "1a672b20-c2b7-420d-bc4f-197b92e33144",
+      "name": "Nepal vs Kuwait, 27th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Nepal won by 210 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "date": "2026-12-21",
+      "dateTimeGMT": "2026-12-21T03:15:00",
+      "teams": [
+        "Nepal",
+        "Kuwait"
+      ],
+      "teamInfo": [
+        {
+          "name": "Kuwait",
+          "shortname": "KUW",
+          "img": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48"
+        },
+        {
+          "name": "Nepal",
+          "shortname": "NEP",
+          "img": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 279,
+          "w": 6,
+          "o": 50,
+          "inning": "Nepal Inning 1"
+        },
+        {
+          "r": 69,
+          "w": 10,
+          "o": 22.3,
+          "inning": "Kuwait Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "07772d08-ed7d-45ee-bda8-ec0653d46e43",
+      "name": "Italy vs Jersey, 26th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Jersey won by 19 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "date": "2026-12-20",
+      "dateTimeGMT": "2026-12-20T03:15:00",
+      "teams": [
+        "Italy",
+        "Jersey"
+      ],
+      "teamInfo": [
+        {
+          "name": "Italy",
+          "shortname": "ITA",
+          "img": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48"
+        },
+        {
+          "name": "Jersey",
+          "shortname": "JER",
+          "img": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 308,
+          "w": 4,
+          "o": 50,
+          "inning": "jersey Inning 1"
+        },
+        {
+          "r": 289,
+          "w": 10,
+          "o": 50,
+          "inning": "Italy,Jersey Inning 1"
+        }
+      ],
+      "series_id": "581a4fc9-e76b-4451-967d-9167f331c78f",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
