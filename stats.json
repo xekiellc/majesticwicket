@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T02:02:55.992Z",
+  "lastUpdated": "2027-01-02T02:02:49.453Z",
   "recentMatches": [
     {
       "id": "3422b63c-c85f-4a73-81c3-b387940fbd29",
@@ -1072,42 +1072,44 @@
       "matchEnded": true
     },
     {
-      "id": "b097ac4c-696c-4d4d-99a8-996741259746",
-      "name": "UP Kings vs Rajasthani Yodhas, Semi Final 1 (Q1 v Q4), Indian Softball Cricket League 2026",
+      "id": "4ac4194e-ebeb-415b-b740-56163a0f6f21",
+      "name": "South Africa Women vs India Women, 3rd T20I, India Women tour of South Africa, 2026",
       "matchType": "t20",
-      "status": "Rajasthani Yodhas won by 6 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-28",
-      "dateTimeGMT": "2026-12-28T13:30:00",
+      "status": "South Africa Women won by 7 wkts",
+      "venue": "Senwes Park, Potchefstroom",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T16:00:00",
       "teams": [
-        "UP Kings",
-        "Rajasthani Yodhas"
+        "South Africa Women",
+        "India Women"
       ],
       "teamInfo": [
         {
-          "name": "Rajasthani Yodhas",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "India Women",
+          "shortname": "INDW",
+          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
         },
         {
-          "name": "Up Kings",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "South Africa Women",
+          "shortname": "RSAW",
+          "img": "https://g.cricapi.com/iapi/83-637877067733114809.webp?w=48"
         }
       ],
       "score": [
         {
-          "r": 57,
+          "r": 134,
           "w": 7,
-          "o": 9,
-          "inning": "up kings Inning 1"
+          "o": 20,
+          "inning": "India Women Inning 1"
         },
         {
-          "r": 61,
-          "w": 4,
-          "o": 7.4,
-          "inning": "UP Kings,Rajasthani Yodhas Inning 1"
+          "r": 136,
+          "w": 3,
+          "o": 17.2,
+          "inning": "South Africa Women Inning 1"
         }
       ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "series_id": "6a3b3216-1fe2-4263-9345-5a25f2dde7fb",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
